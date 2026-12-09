@@ -1,0 +1,199 @@
+(a) rows 1083 events 64
+   13:00-13:45 (t-90..t-45)     sum|dmid|   17.19  share  12.0%  n moves >= 5c:  76  events with a >=5c move: 32
+   13:45-14:15 (t-45..t-15)     sum|dmid|   25.87  share  18.1%  n moves >= 5c: 121  events with a >=5c move: 40
+   14:15-14:30 (t-15..t)        sum|dmid|   16.65  share  11.7%  n moves >= 5c:  74  events with a >=5c move: 32
+   14:30-14:45                  sum|dmid|   12.70  share   8.9%  n moves >= 5c:  56  events with a >=5c move: 31
+   14:45-15:00                  sum|dmid|   13.91  share   9.7%  n moves >= 5c:  71  events with a >=5c move: 32
+   15:00-15:30                  sum|dmid|   13.15  share   9.2%  n moves >= 5c:  64  events with a >=5c move: 31
+   15:30-16:30                  sum|dmid|   15.15  share  10.6%  n moves >= 5c:  78  events with a >=5c move: 31
+   16:30-20:15                  sum|dmid|   28.31  share  19.8%  n moves >= 5c: 148  events with a >=5c move: 42
+   event-days with a >=5c move of a top-3 market in the 60 min AFTER the fast decision time: 78 | in the 45 min BEFORE: 91 | event-days total 361
+
+(b) fast-feed p_model vs mid at the fast decision time and vs the mid 5h45m later (kworb decision time), rows coherent at both times
+   m1    d_now             n=2212 weeks=47  -0.0083 (-0.0282..+0.0077)
+   m1    d_later           n=2212 weeks=47  +0.0033 (-0.0104..+0.0156)
+   m1    mid_now_vs_later  n=2212 weeks=47  +0.0115 (+0.0042..+0.0228)
+   m2    d_now             n=2212 weeks=47  -0.0111 (-0.0349..+0.0057)
+   m2    d_later           n=2212 weeks=47  +0.0005 (-0.0157..+0.0132)
+   m2    mid_now_vs_later  n=2212 weeks=47  +0.0115 (+0.0042..+0.0228)
+   m3    d_now             n=2212 weeks=47  -0.0053 (-0.0076..-0.0030)
+   m3    d_later           n=2212 weeks=47  +0.0062 (-0.0008..+0.0180)
+   m3    mid_now_vs_later  n=2212 weeks=47  +0.0115 (+0.0042..+0.0228)
+   rank  d_now             n=2212 weeks=47  +0.0321 (+0.0088..+0.0525)
+   rank  d_later           n=2212 weeks=47  +0.0436 (+0.0257..+0.0623)
+   rank  mid_now_vs_later  n=2212 weeks=47  +0.0115 (+0.0042..+0.0228)
+
+(c) coherent rows, BOTH feeds pooled, cluster = week (feeds are not independent samples)
+   m1    all                        n=5098 weeks=48  +0.0047 (-0.0135..+0.0204)
+   m1    ex week 2026-10-08         n=4968 weeks=47  +0.0096 (-0.0055..+0.0234)
+   m1    ex Dec-2025 holiday weeks  n=4542 weeks=43  +0.0129 (-0.0049..+0.0276)
+   m1    ex top2 events             n=4878 weeks=46  +0.0077 (-0.0105..+0.0231)
+   m1    fast ex week 2026-10-08       n=2370 weeks=47  +0.0045 (-0.0105..+0.0180)
+   m1    kworb ex week 2026-10-08       n=2598 weeks=47  +0.0142 (-0.0013..+0.0289)
+   m2    all                        n=5098 weeks=48  -0.0032 (-0.0253..+0.0138)
+   m2    ex week 2026-10-08         n=4968 weeks=47  +0.0043 (-0.0101..+0.0173)
+   m2    ex Dec-2025 holiday weeks  n=4542 weeks=43  +0.0034 (-0.0192..+0.0197)
+   m2    ex top2 events             n=4878 weeks=46  -0.0003 (-0.0223..+0.0164)
+   m2    fast ex week 2026-10-08       n=2370 weeks=47  +0.0005 (-0.0144..+0.0141)
+   m2    kworb ex week 2026-10-08       n=2598 weeks=47  +0.0077 (-0.0064..+0.0204)
+   m3    all                        n=5098 weeks=48  -0.0029 (-0.0068..+0.0029)
+   m3    ex week 2026-10-08         n=4968 weeks=47  -0.0052 (-0.0073..-0.0031)
+   m3    ex Dec-2025 holiday weeks  n=4542 weeks=43  -0.0025 (-0.0065..+0.0039)
+   m3    ex top2 events             n=4878 weeks=46  -0.0023 (-0.0060..+0.0036)
+   m3    fast ex week 2026-10-08       n=2370 weeks=47  -0.0056 (-0.0077..-0.0035)
+   m3    kworb ex week 2026-10-08       n=2598 weeks=47  -0.0049 (-0.0072..-0.0027)
+   rank  all                        n=5098 weeks=48  +0.0496 (+0.0285..+0.0702)
+   rank  ex week 2026-10-08         n=4968 weeks=47  +0.0545 (+0.0370..+0.0739)
+   rank  ex Dec-2025 holiday weeks  n=4542 weeks=43  +0.0450 (+0.0249..+0.0648)
+   rank  ex top2 events             n=4878 weeks=46  +0.0516 (+0.0307..+0.0718)
+   rank  fast ex week 2026-10-08       n=2370 weeks=47  +0.0511 (+0.0338..+0.0697)
+   rank  kworb ex week 2026-10-08       n=2598 weeks=47  +0.0575 (+0.0387..+0.0791)
+
+(d) calibration, coherent rows: rows vs distinct markets (event x song) vs events vs weeks per bin
+m1 fast
+              rows  markets  events  weeks  mean_p  win_rate  winner_markets
+bin                                                                         
+[0.0, 0.02)   1954      473      63     48  0.0019    0.0005               1
+[0.02, 0.05)    82       59      37     32  0.0319    0.0488               3
+[0.05, 0.1)     43       35      26     21  0.0698    0.0465               2
+[0.1, 0.2)      35       28      21     18  0.1520    0.1714               6
+[0.2, 0.3)      20       14      13     12  0.2523    0.0500               1
+[0.3, 0.5)      34       27      14     13  0.3791    0.3529              12
+[0.5, 0.7)      27       20      20     18  0.6267    0.8148              15
+[0.7, 0.9)      61       38      36     30  0.8263    0.8689              34
+[0.9, 0.98)    161       51      50     39  0.9525    0.9876              49
+[0.98, 1.0)     13        4       4      4  0.9850    1.0000               4
+m1 kworb
+              rows  markets  events  weeks  mean_p  win_rate  winner_markets
+bin                                                                         
+[0.0, 0.02)   2105      469      63     48  0.0021    0.0005               1
+[0.02, 0.05)   108       74      37     32  0.0304    0.0556               3
+[0.05, 0.1)     57       44      28     23  0.0695    0.0526               3
+[0.1, 0.2)      41       31      20     18  0.1440    0.1463               6
+[0.2, 0.3)      29       22      20     16  0.2477    0.0690               2
+[0.3, 0.5)      43       34      21     18  0.3786    0.3721              15
+[0.5, 0.7)      37       25      24     21  0.6212    0.8108              19
+[0.7, 0.9)      65       38      36     31  0.8283    0.8308              34
+[0.9, 0.98)    170       53      52     41  0.9523    0.9824              51
+[0.98, 1.0)     13        4       4      4  0.9850    1.0000               4
+m2 fast
+              rows  markets  events  weeks  mean_p  win_rate  winner_markets
+bin                                                                         
+[0.0, 0.02)   1987      476      63     48  0.0023    0.0000               0
+[0.02, 0.05)    60       44      32     26  0.0319    0.0167               1
+[0.05, 0.1)     30       28      22     19  0.0696    0.1000               3
+[0.1, 0.2)      31       25      20     17  0.1401    0.1290               3
+[0.2, 0.3)      28       22      15     12  0.2561    0.2500               5
+[0.3, 0.5)      25       17      13     12  0.3797    0.3600               6
+[0.5, 0.7)      31       22      20     19  0.6187    0.7097              15
+[0.7, 0.9)      53       37      36     29  0.8163    0.7925              31
+[0.9, 0.98)    163       53      53     41  0.9593    1.0000              53
+[0.98, 1.0)     22       11      11     11  0.9836    1.0000              11
+m2 kworb
+              rows  markets  events  weeks  mean_p  win_rate  winner_markets
+bin                                                                         
+[0.0, 0.02)   2143      475      63     48  0.0024    0.0000               0
+[0.02, 0.05)    82       56      35     29  0.0319    0.0122               1
+[0.05, 0.1)     43       37      27     21  0.0691    0.1163               3
+[0.1, 0.2)      43       32      25     20  0.1458    0.1163               3
+[0.2, 0.3)      29       25      19     16  0.2562    0.2069               5
+[0.3, 0.5)      34       23      16     13  0.3803    0.3824              10
+[0.5, 0.7)      40       26      25     23  0.6169    0.7250              18
+[0.7, 0.9)      58       38      37     29  0.8122    0.7414              32
+[0.9, 0.98)    173       55      55     42  0.9580    1.0000              55
+[0.98, 1.0)     23       12      12     12  0.9836    1.0000              12
+m3 fast
+              rows  markets  events  weeks  mean_p  win_rate  winner_markets
+bin                                                                         
+[0.0, 0.02)   2035      482      63     48  0.0017    0.0025               2
+[0.02, 0.05)    44       39      23     21  0.0291    0.0000               0
+[0.05, 0.1)     25       24      18     16  0.0715    0.0400               1
+[0.1, 0.2)      17       16      11     11  0.1539    0.1176               1
+[0.2, 0.3)      12       10       8      8  0.2450    0.4167               4
+[0.3, 0.5)      25       19      14     12  0.4018    0.4400               7
+[0.5, 0.7)      20       15      14     13  0.5895    0.4500               9
+[0.7, 0.9)      31       24      22     21  0.8305    0.7419              19
+[0.9, 0.98)     80       45      44     39  0.9568    0.9625              43
+[0.98, 1.0)    141       51      51     39  0.9897    0.9929              50
+m3 kworb
+              rows  markets  events  weeks  mean_p  win_rate  winner_markets
+bin                                                                         
+[0.0, 0.02)   2242      483      63     48  0.0017    0.0022               1
+[0.02, 0.05)    48       44      26     24  0.0312    0.0208               1
+[0.05, 0.1)     24       23      15     14  0.0716    0.0833               2
+[0.1, 0.2)      17       17      14     12  0.1423    0.1176               2
+[0.2, 0.3)      13       13      10     10  0.2467    0.3077               4
+[0.3, 0.5)      26       19      12     11  0.4048    0.3846               7
+[0.5, 0.7)      16       12      11     11  0.6135    0.4375               6
+[0.7, 0.9)      37       31      27     24  0.8331    0.7568              24
+[0.9, 0.98)    106       51      50     41  0.9585    0.9528              49
+[0.98, 1.0)    139       52      51     39  0.9889    0.9928              51
+
+(e) audit section 3 re-derived through baselines.audit_section3() (no logging)
+ days_known       lag  n  won  mean_price  edge_c  ci_lo_c  ci_hi_c  audit_n  audit_edge_c  edge_exec_net_c  exec_ci_lo_c  exec_ci_hi_c  n_tape_fill
+          1 D+1 15:00 17   16      0.7542 18.6971   6.2479  32.4501       17       18.7000          16.1291        5.0574       28.5054           11
+          1 D+1 20:00 23   19      0.7696  5.6457  -9.9860  21.0646       22        8.2000           2.9455      -12.5251       18.1894            7
+          1 D+2 00:00 25   21      0.7470  9.3000  -1.6140  20.9782       24       11.7000           7.1087       -4.1260       18.7117            5
+          2 D+1 15:00 29   24      0.8255  0.2086 -11.8835  10.6696       28       -0.6000          -1.6940      -13.6776        8.8362            8
+          2 D+1 20:00 33   27      0.8124  0.5758  -9.9320   9.7188       32       -0.1000          -1.1540      -11.8108        8.1159            9
+          2 D+2 00:00 31   28      0.8529  5.0355  -3.2366  12.6457       30        4.4000           3.5202       -4.8269       11.0116            8
+          3 D+1 15:00 35   30      0.8578 -0.0643 -10.2619   8.8072       34       -0.8000          -1.4099      -11.8315        7.6682           14
+          3 D+1 20:00 38   32      0.8557 -1.3645  -9.5807   5.1513       37       -1.8000          -3.0426      -11.4617        3.7534           13
+          3 D+2 00:00 37   31      0.8657 -2.7838 -10.9030   3.8677       36       -3.0000          -3.9016      -12.1595        2.7917           10
+          4 D+1 15:00 41   37      0.8996  0.2841  -5.5319   5.3062       40        0.1000          -1.0611       -6.7332        3.5753           17
+          4 D+1 20:00 45   41      0.8896  2.1489  -3.2124   7.6346       44        2.1000           0.9811       -4.3951        6.3237           15
+          4 D+2 00:00 45   41      0.8871  2.3978  -2.8411   7.7923       44        2.4000           0.8032       -4.6714        6.1729           14
+          5 D+1 15:00 45   43      0.9249  3.0644   0.8277   6.5912       44        3.0000           2.0267       -0.1858        5.1399           16
+          5 D+1 20:00 46   44      0.9269  2.9641   0.9858   5.8512       45        2.9000           2.0409        0.0282        4.7948           15
+          5 D+2 00:00 46   44      0.9296  2.6924   0.7303   5.5885       45        2.7000           1.8916       -0.1582        4.6996           14
+          6 D+1 15:00 46   46      0.9660  3.3967   1.0848   6.6958       45        3.3000           2.8612        0.6428        6.0924           14
+          6 D+1 20:00 45   44      0.9611  1.6700  -1.3868   5.1745       44        1.6000           1.1500       -2.1771        4.7698           12
+          6 D+2 00:00 44   43      0.9631  1.4159  -1.3218   4.8830       44        1.4000           0.8219       -2.1670        4.3031           10
+one row per week per cell: True
+day-1 15:00 cell rows:
+ event_id   week_key                         lead  p_lead  won  lead_is_fav  p_fav  exec_yes_buy  exec_source       e
+   235086 2026-03-05                dtmf|badbunny  0.2050    0        False 0.5550        0.1482         tape -0.2050
+  1082039 2026-10-01      patientzero|taylorswift  0.9885    1         True 0.9885        0.9920 no_tape_fill  0.0115
+  1045111 2026-09-24                bbywow|karolg  0.9855    1         True 0.9855        0.9890 no_tape_fill  0.0145
+   966683 2026-09-10                bbywow|karolg  0.9830    1         True 0.9830        0.9960         tape  0.0170
+  1242680 2026-10-29          housewife|tatemcrae  0.9810    1         True 0.9810        0.9897         tape  0.0190
+   438484 2026-05-07  beautyandabeat|justinbieber  0.9695    1         True 0.9695        0.9855 no_tape_fill  0.0305
+   315174 2026-04-02                     swim|bts  0.9620    1         True 0.9620        0.9780 no_tape_fill  0.0380
+   207860 2026-02-19                dtmf|badbunny  0.9550    1         True 0.9550        0.9795         tape  0.0450
+   341004 2026-04-09                     swim|bts  0.9520    1         True 0.9520        0.9797         tape  0.0480
+   119076 2026-01-01 thefateofophelia|taylorswift  0.9250    1         True 0.9250        0.9400         tape  0.0750
+  1121441 2026-10-08                bbywow|karolg  0.9150    1         True 0.9150        0.9310 no_tape_fill  0.0850
+   200458 2026-02-12                dtmf|badbunny  0.8450    1         True 0.8450        0.8553         tape  0.1550
+    81674 2025-11-20 thefateofophelia|taylorswift  0.8100    1         True 0.8100        0.8300         tape  0.1900
+   139458 2026-01-08           endofbeginning|djo  0.5550    1         True 0.5550        0.6757         tape  0.4450
+   111963 2025-12-25           lastchristmas|wham  0.3000    1        False 0.6800        0.3721         tape  0.7000
+    98168 2025-12-11 thefateofophelia|taylorswift  0.2650    1        False 0.6900        0.3300 no_tape_fill  0.7350
+   103466 2025-12-18 thefateofophelia|taylorswift  0.2250    1        False 0.7550        0.2854         tape  0.7750
+   all                        n=17 won=16 mid edge +18.7c (+6.2..+33.0) t-CI (+3.7..+33.7) | exec net +16.1c (+5.0..+29.1)
+   ex Dec-2025 holiday weeks  n=13 won=12 mid edge +6.9c (-0.3..+15.0) t-CI (-1.9..+15.7) | exec net +5.1c (-0.3..+11.4)
+   leader is favourite        n=13 won=13 mid edge +9.0c (+3.9..+16.2) t-CI (+1.8..+16.3) | exec net +6.8c (+2.6..+12.2)
+   leader not favourite       n=4 won=3 mid edge +50.1c (+3.0..+75.6) t-CI (-25.0..+125.2) | exec net +46.6c (+5.6..+69.3)
+   drop 2 best rows           n=15 won=14 mid edge +11.1c (+2.1..+22.4) t-CI (-0.6..+22.8) | exec net +9.0c (+1.5..+18.9)
+   drop 3 best rows           n=14 won=13 mid edge +6.9c (+0.3..+14.4) t-CI (-1.1..+15.0) | exec net +5.2c (+0.1..+10.9)
+   cell k=1 D+1 15:00: n=17 wins=16 edge +18.7c boot (+6.1..+33.4) t-test p=0.0176 Bonferroni x18 p=0.317  losses in cell=1
+   cell k=5 D+1 15:00: n=45 wins=43 edge +3.1c boot (+0.8..+6.4) t-test p=0.0463 Bonferroni x18 p=0.833  losses in cell=2
+   cell k=5 D+1 20:00: n=46 wins=44 edge +3.0c boot (+1.0..+5.7) t-test p=0.0254 Bonferroni x18 p=0.458  losses in cell=2
+   cell k=5 D+2 00:00: n=46 wins=44 edge +2.7c boot (+0.7..+5.5) t-test p=0.0418 Bonferroni x18 p=0.752  losses in cell=2
+   cell k=6 D+1 15:00: n=46 wins=46 edge +3.4c boot (+1.1..+6.6) t-test p=0.0247 Bonferroni x18 p=0.445  losses in cell=0
+   cells with bootstrap CI excluding zero: 5 of 18
+
+(f) cells with a CI in saved model outputs
+   models/m1_projection/out/trade_summary_all.csv          rows 256
+   models/m2_dynamics/out/trade_summary_*.csv              rows 287
+   models/m3_market_blend/trade_summary_all_runs.csv       rows 239
+   models/m1_projection/out/prob_metrics.csv               rows 52
+   models/m2_dynamics/out/prob_metrics.csv                 rows 52
+   models/m3_market_blend/prob_metrics.csv                 rows 52
+   models/m2_dynamics/out/segment_metrics.csv              rows 24
+   models/m3_market_blend/subhypotheses.csv                rows 4
+   models/m3_market_blend/nested_comparison.csv            rows 10
+   models/m3_market_blend/logloss_by_mid_bucket.csv        rows 10
+   backtest/out/baseline_*trade_summary.csv                rows 121
+   backtest/out/baseline_*prob_metrics.csv                 rows 104
+   backtest/out/baseline_audit_section3.csv                rows 18
+   comparisons_log rows 68 distinct (model, rule) = 34 numbers unique: True

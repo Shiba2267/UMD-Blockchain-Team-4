@@ -1,0 +1,209 @@
+event_id,family,rank,title,title_date,pm_source,pm_week_thu
+149487,billboard_hot100,1,Billboard Hot 100 #1 Song Week of January 17,2026-01-17,data_ext/pm/event_master.csv,2026-01-08
+160584,billboard_hot100,1,Billboard Hot 100 #1 Song Week of January 24,2026-01-24,data_ext/pm/event_master.csv,2026-01-15
+177269,billboard_hot100,1,Billboard Hot 100 #1 Song Week of January 31,2026-01-31,data_ext/pm/event_master.csv,2026-01-22
+190476,billboard_hot100,1,Billboard Hot 100 #1 Song Week of February 7,2026-02-07,data_ext/pm/event_master.csv,2026-01-29
+197625,billboard_hot100,1,Billboard Hot 100 #1 Song Week of February 14,2026-02-14,data_ext/pm/event_master.csv,2026-02-05
+204342,billboard_hot100,1,Billboard Hot 100 #1 Song Week of February 21,2026-02-21,data_ext/pm/event_master.csv,2026-02-12
+213309,billboard_hot100,1,Billboard Hot 100 #1 Song Week of February 28,2026-02-28,data_ext/pm/event_master.csv,2026-02-19
+228487,billboard_hot100,1,Billboard Hot 100 #1 Song Week of March 7,2026-03-07,data_ext/pm/event_master.csv,2026-02-26
+259144,billboard_hot100,1,Billboard Hot 100 #1 Song Week of March 21,2026-03-21,data_ext/pm/event_master.csv,2026-03-12
+280353,billboard_hot100,1,Billboard Hot 100 #1 Song Week of March 28,2026-03-28,data_ext/pm/event_master.csv,2026-03-19
+300613,billboard_hot100,1,Billboard Hot 100 #1 Song Week of April 4,2026-04-04,data_ext/pm/event_master.csv,2026-03-26
+326174,billboard_hot100,1,Billboard Hot 100 #1 Song Week of April 11,2026-04-11,data_ext/pm/event_master.csv,2026-04-02
+352054,billboard_hot100,1,Billboard Hot 100 #1 Song Week of April 18,2026-04-18,data_ext/pm/event_master.csv,2026-04-09
+364489,billboard_hot100,1,Billboard Hot 100 #1 Song Week of April 25,2026-04-25,data_ext/pm/event_master.csv,2026-04-16
+389532,billboard_hot100,1,Billboard Hot 100 #1 Song Week of May 2,2026-05-02,data_ext/pm/event_master.csv,2026-04-23
+413773,billboard_hot100,1,Billboard Hot 100 #1 Song Week of May 9,2026-05-09,data_ext/pm/event_master.csv,2026-04-30
+459302,billboard_hot100,1,Billboard Hot 100 #1 Song Week of May 16,2026-05-16,data_ext/pm/event_master.csv,2026-05-07
+482391,billboard_hot100,1,Billboard Hot 100 #1 Song Week of May 23,2026-05-23,data_ext/pm/event_master.csv,2026-05-14
+502156,billboard_hot100,1,Billboard Hot 100 #1 Song Week of May 30,2026-05-30,data_ext/pm/event_master.csv,2026-05-21
+514386,billboard_hot100,1,Billboard Hot 100 #1 Song Week of June 6,2026-06-06,data_ext/pm/event_master.csv,2026-05-28
+548760,billboard_hot100,1,Billboard Hot 100 #1 Song Week of June 13,2026-06-13,data_ext/pm/event_master.csv,2026-06-04
+563650,billboard_hot100,1,Billboard Hot 100 #1 Song Week of June 20,2026-06-20,data_ext/pm/event_master.csv,2026-06-11
+612687,billboard_hot100,1,Billboard Hot 100 #1 Song Week of June 27,2026-06-27,data_ext/pm/event_master.csv,2026-06-18
+630241,billboard_hot100,1,Billboard Hot 100 #1 Song Week of July 4,2026-07-04,data_ext/pm/event_master.csv,2026-06-25
+637600,billboard_hot100,1,Billboard Hot 100 #1 Song Week of July 11,2026-07-11,data_ext/pm/event_master.csv,2026-07-02
+662611,billboard_hot100,1,Billboard Hot 100 #1 Song Week of July 18,2026-07-18,data_ext/pm/event_master.csv,2026-07-09
+691840,billboard_hot100,1,Billboard Hot 100 #1 Song Week of July 25,2026-07-25,data_ext/pm/event_master.csv,2026-07-16
+715548,billboard_hot100,1,Billboard Hot 100 #1 Song Week of August 1,2026-08-01,data_ext/pm/event_master.csv,2026-07-23
+745779,billboard_hot100,1,Billboard Hot 100 #1 Song Week of August 8,2026-08-08,data_ext/pm/event_master.csv,2026-07-30
+793720,billboard_hot100,1,Billboard Hot 100 #1 Song Week of August 15,2026-08-15,data_ext/pm/event_master.csv,2026-08-06
+816059,billboard_hot100,1,Billboard Hot 100 #1 Song Week of August 22,2026-08-22,data_ext/pm/event_master.csv,2026-08-13
+850526,billboard_hot100,1,Billboard Hot 100 #1 Song Week of August 29,2026-08-29,data_ext/pm/event_master.csv,2026-08-20
+887123,billboard_hot100,1,Billboard Hot 100 #1 Song Week of September 5,2026-09-05,data_ext/pm/event_master.csv,2026-08-27
+928102,billboard_hot100,1,Billboard Hot 100 #1 Song Week of September 12,2026-09-12,data_ext/pm/event_master.csv,2026-09-03
+966709,billboard_hot100,1,Billboard Hot 100 #1 Song Week of September 19,2026-09-19,data_ext/pm/event_master.csv,2026-09-10
+1007187,billboard_hot100,1,Billboard Hot 100 #1 Song Week of September 26,2026-09-26,data_ext/pm/event_master.csv,2026-09-17
+1045131,billboard_hot100,1,Billboard Hot 100 #1 Song Week of October 3,2026-10-03,data_ext/pm/event_master.csv,2026-09-24
+1081956,billboard_hot100,1,Billboard Hot 100 #1 Song Week of October 10,2026-10-10,data_ext/pm/event_master.csv,2026-10-01
+1121489,billboard_hot100,1,Billboard Hot 100 #1 Song Week of October 17,2026-10-17,data_ext/pm/event_master.csv,2026-10-08
+1174230,billboard_hot100,1,Billboard Hot 100 #1 Song Week of October 24,2026-10-24,data_ext/pm/event_master.csv,2026-10-15
+1242690,billboard_hot100,1,Billboard Hot 100 #1 Song Week of November 7,2026-11-07,data_ext/pm/event_master.csv,2026-10-29
+1285853,billboard_hot100,1,Billboard Hot 100 #1 Song Week of November 14,2026-11-14,data_ext/pm/event_master.csv,2026-11-05
+1325991,billboard_hot100,1,Billboard Hot 100 #1 Song Week of November 21,2026-11-21,data_ext/pm/event_master.csv,2026-11-12
+1381011,billboard_hot100,1,Billboard Hot 100 #1 Song Week of November 28,2026-11-28,data_ext/pm/event_master.csv,2026-11-19
+1434476,billboard_hot100,1,Billboard Hot 100 #1 Song Week of December 5,2026-12-05,data_ext/pm/event_master.csv,2026-11-26
+1469998,billboard_hot100,1,Billboard Hot 100 #1 Song Week of December 12,2026-12-12,data_ext/pm/event_master.csv,2026-12-03
+378729,billboard_hot100,2,Billboard Hot 100 #2 Song Week of April 25,2026-04-25,data_ext/pm/event_master.csv,2026-04-16
+686250,billboard_hot100,2,Billboard Hot 100 #2 Song Week of July 18,2026-07-18,data_ext/pm/event_master.csv,2026-07-09
+691848,billboard_hot100,2,Billboard Hot 100 #2 Song Week of July 25,2026-07-25,data_ext/pm/event_master.csv,2026-07-16
+715549,billboard_hot100,2,Billboard Hot 100 #2 Song Week of August 1,2026-08-01,data_ext/pm/event_master.csv,2026-07-23
+745780,billboard_hot100,2,Billboard Hot 100 #2 Song Week of August 8,2026-08-08,data_ext/pm/event_master.csv,2026-07-30
+793721,billboard_hot100,2,Billboard Hot 100 #2 Song Week of August 15,2026-08-15,data_ext/pm/event_master.csv,2026-08-06
+816060,billboard_hot100,2,Billboard Hot 100 #2 Song Week of August 22,2026-08-22,data_ext/pm/event_master.csv,2026-08-13
+850536,billboard_hot100,2,Billboard Hot 100 #2 Song Week of August 29,2026-08-29,data_ext/pm/event_master.csv,2026-08-20
+887124,billboard_hot100,2,Billboard Hot 100 #2 Song Week of September 5,2026-09-05,data_ext/pm/event_master.csv,2026-08-27
+928103,billboard_hot100,2,Billboard Hot 100 #2 Song Week of September 12,2026-09-12,data_ext/pm/event_master.csv,2026-09-03
+966710,billboard_hot100,2,Billboard Hot 100 #2 Song Week of September 19,2026-09-19,data_ext/pm/event_master.csv,2026-09-10
+1007196,billboard_hot100,2,Billboard Hot 100 #2 Song Week of September 26,2026-09-26,data_ext/pm/event_master.csv,2026-09-17
+1045132,billboard_hot100,2,Billboard Hot 100 #2 Song Week of October 3,2026-10-03,data_ext/pm/event_master.csv,2026-09-24
+1081957,billboard_hot100,2,Billboard Hot 100 #2 Song Week of October 10,2026-10-10,data_ext/pm/event_master.csv,2026-10-01
+1121490,billboard_hot100,2,Billboard Hot 100 #2 Song Week of October 17,2026-10-17,data_ext/pm/event_master.csv,2026-10-08
+1207509,billboard_hot100,2,Billboard Hot 100 #2 Song Week of October 31,2026-10-31,data_ext/pm/event_master.csv,2026-10-22
+1242691,billboard_hot100,2,Billboard Hot 100 #2 Song Week of November 7,2026-11-07,data_ext/pm/event_master.csv,2026-10-29
+1285854,billboard_hot100,2,Billboard Hot 100 #2 Song Week of November 14,2026-11-14,data_ext/pm/event_master.csv,2026-11-05
+1325992,billboard_hot100,2,Billboard Hot 100 #2 Song Week of November 21,2026-11-21,data_ext/pm/event_master.csv,2026-11-12
+1381013,billboard_hot100,2,Billboard Hot 100 #2 Song Week of November 28,2026-11-28,data_ext/pm/event_master.csv,2026-11-19
+1434475,billboard_hot100,2,Billboard Hot 100 #2 Song Week of December 5,2026-12-05,data_ext/pm/event_master.csv,2026-11-26
+1469999,billboard_hot100,2,Billboard Hot 100 #2 Song Week of December 12,2026-12-12,data_ext/pm/event_master.csv,2026-12-03
+81674,spotify_global,1,#1 song on Spotify this week? (November 20),2025-11-20,data_ext/pm/event_master.csv,2025-11-20
+86363,spotify_global,1,#1 song on Spotify this week? (November 28),2025-11-28,data_ext/pm/event_master.csv,2025-11-27
+91286,spotify_global,1,#1 song on Spotify this week? (December 5),2025-12-05,data_ext/pm/event_master.csv,2025-12-04
+98168,spotify_global,1,#1 song on Spotify this week? (December 11),2025-12-11,data_ext/pm/event_master.csv,2025-12-11
+103466,spotify_global,1,#1 song on Spotify this week? (December 18),2025-12-18,data_ext/pm/event_master.csv,2025-12-18
+111963,spotify_global,1,#1 song on Spotify this week? (December 26),2025-12-26,data_ext/pm/event_master.csv,2025-12-25
+119076,spotify_global,1,#1 song on Spotify this week? (January 2),2026-01-02,data_ext/pm/event_master.csv,2026-01-01
+139458,spotify_global,1,#1 song on Spotify this week? (January 9),2026-01-09,data_ext/pm/event_master.csv,2026-01-08
+153446,spotify_global,1,#1 song on Spotify this week? (January 16),2026-01-16,data_ext/pm/event_master.csv,2026-01-15
+168335,spotify_global,1,#1 song on Spotify this week? (January 23),2026-01-23,data_ext/pm/event_master.csv,2026-01-22
+183450,spotify_global,1,#1 song on Spotify this week? (January 30),2026-01-30,data_ext/pm/event_master.csv,2026-01-29
+193651,spotify_global,1,#1 song on Spotify this week? (February 6),2026-02-06,data_ext/pm/event_master.csv,2026-02-05
+200458,spotify_global,1,#1 song on Spotify this week? (February 13),2026-02-13,data_ext/pm/event_master.csv,2026-02-12
+207860,spotify_global,1,#1 song on Spotify this week? (February 20),2026-02-20,data_ext/pm/event_master.csv,2026-02-19
+219337,spotify_global,1,#1 song on Spotify this week? (February 27),2026-02-27,data_ext/pm/event_master.csv,2026-02-26
+235086,spotify_global,1,#1 song on Spotify this week? (March 6),2026-03-06,data_ext/pm/event_master.csv,2026-03-05
+250298,spotify_global,1,#1 song on Spotify this week? (March 13),2026-03-13,data_ext/pm/event_master.csv,2026-03-12
+263701,spotify_global,1,#1 song on Spotify this week? (March 20),2026-03-20,data_ext/pm/event_master.csv,2026-03-19
+290185,spotify_global,1,#1 song on Spotify this week? (March 27),2026-03-27,data_ext/pm/event_master.csv,2026-03-26
+315174,spotify_global,1,#1 song on Spotify this week? (April 3),2026-04-03,data_ext/pm/event_master.csv,2026-04-02
+341004,spotify_global,1,#1 song on Spotify this week? (April 10),2026-04-10,data_ext/pm/event_master.csv,2026-04-09
+365062,spotify_global,1,#1 song on Spotify this week? (April 17),2026-04-17,data_ext/pm/event_master.csv,2026-04-16
+388959,spotify_global,1,#1 song on Spotify this week? (April 24),2026-04-24,data_ext/pm/event_master.csv,2026-04-23
+424188,spotify_global,1,#1 song on Spotify this week? (May 1),2026-05-01,data_ext/pm/event_master.csv,2026-04-30
+438484,spotify_global,1,#1 song on Spotify this week? (May 8),2026-05-08,data_ext/pm/event_master.csv,2026-05-07
+462491,spotify_global,1,#1 song on Spotify this week? (May 15),2026-05-15,data_ext/pm/event_master.csv,2026-05-14
+489418,spotify_global,1,#1 song on Spotify this week? (May 22),2026-05-22,data_ext/pm/event_master.csv,2026-05-21
+514357,spotify_global,1,#1 song on Spotify this week? (May 29),2026-05-29,data_ext/pm/event_master.csv,2026-05-28
+563394,spotify_global,1,#1 song on Spotify this week? (June 12),2026-06-12,data_ext/pm/event_master.csv,2026-06-11
+594126,spotify_global,1,#1 song on Spotify this week? (June 19),2026-06-19,data_ext/pm/event_master.csv,2026-06-18
+612701,spotify_global,1,#1 song on Spotify this week? (June 26),2026-06-26,data_ext/pm/event_master.csv,2026-06-25
+623495,spotify_global,1,#1 song on Spotify this week? (June 26),2026-06-26,data_ext/pm/event_master.csv,2026-06-25
+637598,spotify_global,1,#1 song this week? (July 3),2026-07-03,data_ext/pm/event_master.csv,2026-07-02
+691831,spotify_global,1,#1 song this week? (July 17),2026-07-17,data_ext/pm/event_master.csv,2026-07-16
+715509,spotify_global,1,#1 song this week? (July 24),2026-07-24,data_ext/pm/event_master.csv,2026-07-23
+745749,spotify_global,1,#1 Spotify song this week? (July 31),2026-07-31,data_ext/pm/event_master.csv,2026-07-30
+778685,spotify_global,1,#1 Spotify song this week? (August 7),2026-08-07,data_ext/pm/event_master.csv,2026-08-06
+816039,spotify_global,1,#1 Spotify song this week? (August 14),2026-08-14,data_ext/pm/event_master.csv,2026-08-13
+850506,spotify_global,1,#1 Spotify song this week? (August 21),2026-08-21,data_ext/pm/event_master.csv,2026-08-20
+887096,spotify_global,1,#1 Spotify song this week? (August 28),2026-08-28,data_ext/pm/event_master.csv,2026-08-27
+928092,spotify_global,1,#1 Spotify song this week? (September 4),2026-09-04,data_ext/pm/event_master.csv,2026-09-03
+966683,spotify_global,1,#1 Spotify song this week? (September 11),2026-09-11,data_ext/pm/event_master.csv,2026-09-10
+1007198,spotify_global,1,#1 Spotify song this week? (September 18),2026-09-18,data_ext/pm/event_master.csv,2026-09-17
+1045111,spotify_global,1,#1 Spotify song this week? (September 25),2026-09-25,data_ext/pm/event_master.csv,2026-09-24
+1082039,spotify_global,1,#1 Spotify song this week? (October 2),2026-10-02,data_ext/pm/event_master.csv,2026-10-01
+1121441,spotify_global,1,#1 Spotify song this week? (October 9),2026-10-09,data_ext/pm/event_master.csv,2026-10-08
+1179609,spotify_global,1,#1 Spotify song this week? (October 16),2026-10-16,data_ext/pm/event_master.csv,2026-10-15
+1242680,spotify_global,1,#1 Spotify song this week? (October 30),2026-10-30,data_ext/pm/event_master.csv,2026-10-29
+1289315,spotify_global,1,#1 Spotify song this week? (November 6),2026-11-06,data_ext/pm/event_master.csv,2026-11-05
+1325775,spotify_global,1,#1 Spotify song this week? (November 13),2026-11-13,data_ext/pm/event_master.csv,2026-11-12
+1380702,spotify_global,1,#1 Spotify song this week? (November 20),2026-11-20,data_ext/pm/event_master.csv,2026-11-19
+1434539,spotify_global,1,#1 Spotify song this week? (November 27),2026-11-27,data_ext/pm/event_master.csv,2026-11-26
+1469979,spotify_global,1,#1 Spotify song this week? (December 4),2026-12-04,data_ext/pm/event_master.csv,2026-12-03
+715524,spotify_global,2,#2 song this week? (July 24),2026-07-24,data_ext/pm/event_master.csv,2026-07-23
+745750,spotify_global,2,#2 Spotify song this week? (July 31),2026-07-31,data_ext/pm/event_master.csv,2026-07-30
+778686,spotify_global,2,#2 Spotify song this week? (August 7),2026-08-07,data_ext/pm/event_master.csv,2026-08-06
+816056,spotify_global,2,#2 Spotify song this week? (August 14),2026-08-14,data_ext/pm/event_master.csv,2026-08-13
+850510,spotify_global,2,#2 Spotify song this week? (August 21),2026-08-21,data_ext/pm/event_master.csv,2026-08-20
+887100,spotify_global,2,#2 Spotify song this week? (August 28),2026-08-28,data_ext/pm/event_master.csv,2026-08-27
+928093,spotify_global,2,#2 Spotify song this week? (September 4),2026-09-04,data_ext/pm/event_master.csv,2026-09-03
+966689,spotify_global,2,#2 Spotify song this week? (September 11),2026-09-11,data_ext/pm/event_master.csv,2026-09-10
+1007199,spotify_global,2,#2 Spotify song this week? (September 18),2026-09-18,data_ext/pm/event_master.csv,2026-09-17
+1045128,spotify_global,2,#2 Spotify song this week? (September 25),2026-09-25,data_ext/pm/event_master.csv,2026-09-24
+1082041,spotify_global,2,#2 Spotify song this week? (October 2),2026-10-02,data_ext/pm/event_master.csv,2026-10-01
+1121443,spotify_global,2,#2 Spotify song this week? (October 9),2026-10-09,data_ext/pm/event_master.csv,2026-10-08
+1179610,spotify_global,2,#2 Spotify song this week? (October 16),2026-10-16,data_ext/pm/event_master.csv,2026-10-15
+1242681,spotify_global,2,#2 Spotify song this week? (October 30),2026-10-30,data_ext/pm/event_master.csv,2026-10-29
+1289316,spotify_global,2,#2 Spotify song this week? (November 6),2026-11-06,data_ext/pm/event_master.csv,2026-11-05
+1325776,spotify_global,2,#2 Spotify song this week? (November 13),2026-11-13,data_ext/pm/event_master.csv,2026-11-12
+1380701,spotify_global,2,#2 Spotify song this week? (November 20),2026-11-20,data_ext/pm/event_master.csv,2026-11-19
+1434540,spotify_global,2,#2 Spotify song this week? (November 27),2026-11-27,data_ext/pm/event_master.csv,2026-11-26
+1469996,spotify_global,2,#2 Spotify song this week? (December 4),2026-12-04,data_ext/pm/event_master.csv,2026-12-03
+103491,spotify_us,1,#1 song on US Spotify this week? (December 18),2025-12-18,data_ext/pm/event_master.csv,2025-12-18
+111954,spotify_us,1,#1 song on US Spotify this week? (December 26),2025-12-26,data_ext/pm/event_master.csv,2025-12-25
+119077,spotify_us,1,#1 song on US Spotify this week? (January 2),2026-01-02,data_ext/pm/event_master.csv,2026-01-01
+139470,spotify_us,1,#1 song on US Spotify this week? (January 9),2026-01-09,data_ext/pm/event_master.csv,2026-01-08
+153451,spotify_us,1,#1 song on US Spotify this week? (January 16),2026-01-16,data_ext/pm/event_master.csv,2026-01-15
+168334,spotify_us,1,#1 song on US Spotify this week? (January 23),2026-01-23,data_ext/pm/event_master.csv,2026-01-22
+183425,spotify_us,1,#1 song on US Spotify this week? (January 30),2026-01-30,data_ext/pm/event_master.csv,2026-01-29
+193650,spotify_us,1,#1 song on US Spotify this week? (February 6),2026-02-06,data_ext/pm/event_master.csv,2026-02-05
+200474,spotify_us,1,#1 song on US Spotify this week? (February 13),2026-02-13,data_ext/pm/event_master.csv,2026-02-12
+207868,spotify_us,1,#1 song on US Spotify this week? (February 20),2026-02-20,data_ext/pm/event_master.csv,2026-02-19
+219336,spotify_us,1,#1 song on US Spotify this week? (February 27),2026-02-27,data_ext/pm/event_master.csv,2026-02-26
+235068,spotify_us,1,#1 song on US Spotify this week? (March 6),2026-03-06,data_ext/pm/event_master.csv,2026-03-05
+250197,spotify_us,1,#1 song on US Spotify this week? (March 13),2026-03-13,data_ext/pm/event_master.csv,2026-03-12
+263696,spotify_us,1,#1 song on US Spotify this week? (March 20),2026-03-20,data_ext/pm/event_master.csv,2026-03-19
+290176,spotify_us,1,#1 song on US Spotify this week? (March 27),2026-03-27,data_ext/pm/event_master.csv,2026-03-26
+315166,spotify_us,1,#1 song on US Spotify this week? (April 3),2026-04-03,data_ext/pm/event_master.csv,2026-04-02
+341053,spotify_us,1,#1 song on US Spotify this week? (April 10),2026-04-10,data_ext/pm/event_master.csv,2026-04-09
+365063,spotify_us,1,#1 song on US Spotify this week? (April 17),2026-04-17,data_ext/pm/event_master.csv,2026-04-16
+388969,spotify_us,1,#1 song on US Spotify this week? (April 24),2026-04-24,data_ext/pm/event_master.csv,2026-04-23
+424189,spotify_us,1,#1 song on US Spotify this week? (May 1),2026-05-01,data_ext/pm/event_master.csv,2026-04-30
+438485,spotify_us,1,#1 song on US Spotify this week? (May 8),2026-05-08,data_ext/pm/event_master.csv,2026-05-07
+462492,spotify_us,1,#1 song on US Spotify this week? (May 15),2026-05-15,data_ext/pm/event_master.csv,2026-05-14
+489426,spotify_us,1,#1 song on US Spotify this week? (May 22),2026-05-22,data_ext/pm/event_master.csv,2026-05-21
+514375,spotify_us,1,#1 song on US Spotify this week? (May 29),2026-05-29,data_ext/pm/event_master.csv,2026-05-28
+563409,spotify_us,1,#1 song on US Spotify this week? (June 12),2026-06-12,data_ext/pm/event_master.csv,2026-06-11
+594127,spotify_us,1,#1 song on US Spotify this week? (June 19),2026-06-19,data_ext/pm/event_master.csv,2026-06-18
+612700,spotify_us,1,#1 song on US Spotify this week? (June 26),2026-06-26,data_ext/pm/event_master.csv,2026-06-25
+637590,spotify_us,1,#1 song in the US this week? (July 3),2026-07-03,data_ext/pm/event_master.csv,2026-07-02
+691839,spotify_us,1,#1 song in the US this week? (July 17),2026-07-17,data_ext/pm/event_master.csv,2026-07-16
+715527,spotify_us,1,#1 song in the US this week? (July 24),2026-07-24,data_ext/pm/event_master.csv,2026-07-23
+745776,spotify_us,1,#1 Spotify song in the US this week? (July 31),2026-07-31,data_ext/pm/event_master.csv,2026-07-30
+778688,spotify_us,1,#1 Spotify song in the US this week? (August 7),2026-08-07,data_ext/pm/event_master.csv,2026-08-06
+818529,spotify_us,1,#1 Spotify song in the US this week? (August 14),2026-08-14,data_ext/pm/event_master.csv,2026-08-13
+850524,spotify_us,1,#1 Spotify song in the US this week? (August 21),2026-08-21,data_ext/pm/event_master.csv,2026-08-20
+887103,spotify_us,1,#1 Spotify song in the US this week? (August 28),2026-08-28,data_ext/pm/event_master.csv,2026-08-27
+928096,spotify_us,1,#1 Spotify song in the US this week? (September 4),2026-09-04,data_ext/pm/event_master.csv,2026-09-03
+966690,spotify_us,1,#1 Spotify song in the US this week? (September 11),2026-09-11,data_ext/pm/event_master.csv,2026-09-10
+1007200,spotify_us,1,#1 Spotify song in the US this week? (September 18),2026-09-18,data_ext/pm/event_master.csv,2026-09-17
+1045129,spotify_us,1,#1 Spotify song in the US this week? (September 25),2026-09-25,data_ext/pm/event_master.csv,2026-09-24
+1082032,spotify_us,1,#1 Spotify song in the US this week? (October 2),2026-10-02,data_ext/pm/event_master.csv,2026-10-01
+1121444,spotify_us,1,#1 Spotify song in the US this week? (October 9),2026-10-09,data_ext/pm/event_master.csv,2026-10-08
+1179607,spotify_us,1,#1 Spotify song in the US this week? (October 16),2026-10-16,data_ext/pm/event_master.csv,2026-10-15
+1207549,spotify_us,1,#1 Spotify song in the US this week? (October 23),2026-10-23,data_ext/pm/event_master.csv,2026-10-22
+1242678,spotify_us,1,#1 Spotify song in the US this week? (October 30),2026-10-30,data_ext/pm/event_master.csv,2026-10-29
+1289317,spotify_us,1,#1 Spotify song in the US this week? (November 6),2026-11-06,data_ext/pm/event_master.csv,2026-11-05
+1325777,spotify_us,1,#1 Spotify song in the US this week? (November 13),2026-11-13,data_ext/pm/event_master.csv,2026-11-12
+1380703,spotify_us,1,#1 Spotify song in the US this week? (November 20),2026-11-20,data_ext/pm/event_master.csv,2026-11-19
+1434538,spotify_us,1,#1 Spotify song in the US this week? (November 27),2026-11-27,data_ext/pm/event_master.csv,2026-11-26
+1469995,spotify_us,1,#1 Spotify song in the US this week? (December 4),2026-12-04,data_ext/pm/event_master.csv,2026-12-03
+715528,spotify_us,2,#2 song in the US this week? (July 24),2026-07-24,data_ext/pm/event_master.csv,2026-07-23
+745777,spotify_us,2,#2 Spotify song in the US this week? (July 31),2026-07-31,data_ext/pm/event_master.csv,2026-07-30
+778690,spotify_us,2,#2 Spotify song in the US this week? (August 7),2026-08-07,data_ext/pm/event_master.csv,2026-08-06
+818538,spotify_us,2,#2 Spotify song in the US this week? (August 14),2026-08-14,data_ext/pm/event_master.csv,2026-08-13
+850525,spotify_us,2,#2 Spotify song in the US this week? (August 21),2026-08-21,data_ext/pm/event_master.csv,2026-08-20
+887120,spotify_us,2,#2 Spotify song in the US this week? (August 28),2026-08-28,data_ext/pm/event_master.csv,2026-08-27
+928097,spotify_us,2,#2 Spotify song in the US this week? (September 4),2026-09-04,data_ext/pm/event_master.csv,2026-09-03
+966691,spotify_us,2,#2 Spotify song in the US this week? (September 11),2026-09-11,data_ext/pm/event_master.csv,2026-09-10
+1007201,spotify_us,2,#2 Spotify song in the US this week? (September 18),2026-09-18,data_ext/pm/event_master.csv,2026-09-17
+1045130,spotify_us,2,#2 Spotify song in the US this week? (September 25),2026-09-25,data_ext/pm/event_master.csv,2026-09-24
+1082037,spotify_us,2,#2 Spotify song in the US this week? (October 2),2026-10-02,data_ext/pm/event_master.csv,2026-10-01
+1121461,spotify_us,2,#2 Spotify song in the US this week? (October 9),2026-10-09,data_ext/pm/event_master.csv,2026-10-08
+1179608,spotify_us,2,#2 Spotify song in the US this week? (October 16),2026-10-16,data_ext/pm/event_master.csv,2026-10-15
+1242679,spotify_us,2,#2 Spotify song in the US this week? (October 30),2026-10-30,data_ext/pm/event_master.csv,2026-10-29
+1289318,spotify_us,2,#2 Spotify song in the US this week? (November 6),2026-11-06,data_ext/pm/event_master.csv,2026-11-05
+1325783,spotify_us,2,#2 Spotify song in the US this week? (November 13),2026-11-13,data_ext/pm/event_master.csv,2026-11-12
+1380704,spotify_us,2,#2 Spotify song in the US this week? (November 20),2026-11-20,data_ext/pm/event_master.csv,2026-11-19
+1434537,spotify_us,2,#2 Spotify song in the US this week? (November 27),2026-11-27,data_ext/pm/event_master.csv,2026-11-26
+1469997,spotify_us,2,#2 Spotify song in the US this week? (December 4),2026-12-04,data_ext/pm/event_master.csv,2026-12-03

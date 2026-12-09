@@ -1,0 +1,32 @@
+== m3 438484 fast 2 control
+seconds 54.5
+rows 10 max |p_model - stored| = 0.0
+== m3 438484 fast 2 perturb
+seconds 47.3
+rows 10 max |p_model - stored| = 0.0
+     10 438484 0.0
+      1 market_id d
+== m3 1121443 fast 6 control
+seconds 52.1
+rows 5 max |p_model - stored| = 0.0
+== m3 1121443 fast 6 perturb
+seconds 58.0
+rows 5 max |p_model - stored| = 0.0
+      5 1121443 0.0
+      1 market_id d
+== m3 250298 kworb 1 control
+seconds 52.7
+rows 10 max |p_model - stored| = 0.0
+== m3 250298 kworb 1 perturb
+seconds 50.1
+rows 10 max |p_model - stored| = 0.0
+     10 250298 0.0
+      1 market_id d
+== m3 111963 fast 4 control
+seconds 56.9
+rows 10 max |p_model - stored| = 0.0
+== m3 111963 fast 4 perturb
+seconds 51.2
+rows 10 max |p_model - stored| = 0.0
+     10 111963 0.0
+      1 market_id d

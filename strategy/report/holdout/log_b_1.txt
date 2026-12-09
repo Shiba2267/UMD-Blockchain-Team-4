@@ -1,0 +1,1 @@
+DONE m3_market_blend_base 6 events 677 rows 2 trades warnings []

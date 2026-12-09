@@ -1,0 +1,87 @@
+{
+ "built_at_utc": "2026-12-07T03:43:25+00:00",
+ "rows": 14254,
+ "tracks": 528,
+ "first_date": "2026-10-30",
+ "last_date": "2026-12-04",
+ "consistency": {
+  "cells_seen_in_2plus_files": 11849,
+  "cells_with_conflicting_streams": 0,
+  "cells_with_conflicting_rank": 0,
+  "suspect_streams_exceed_better_rank": 6,
+  "alias_rows_collapsed": 58,
+  "rank_conflicts_after_collapse": 0
+ },
+ "Global": {
+  "days": 36,
+  "rows": 7164,
+  "days_top50_complete": 36,
+  "days_top10_complete": 36,
+  "days_top100_contiguous": 33,
+  "days_top200_contiguous": 22,
+  "min_contiguous_depth": 64,
+  "median_contiguous_depth": 200.0,
+  "dup_rank_rows": 0,
+  "source_rows": {
+   "kworb_track_page": 7164
+  }
+ },
+ "US": {
+  "days": 36,
+  "rows": 7090,
+  "days_top50_complete": 35,
+  "days_top10_complete": 36,
+  "days_top100_contiguous": 29,
+  "days_top200_contiguous": 10,
+  "min_contiguous_depth": 20,
+  "median_contiguous_depth": 181.5,
+  "dup_rank_rows": 0,
+  "source_rows": {
+   "kworb_track_page": 7090
+  }
+ },
+ "validation_vs_spotify_daily_csv": {
+  "repo_rows_in_window": 1616,
+  "repo_days_in_window": 9,
+  "repo_first": "2026-10-30",
+  "repo_last": "2026-11-07",
+  "global_by_id_rows": 1616,
+  "global_by_id_streams_equal": 1616,
+  "global_by_id_rank_rows": 1420,
+  "global_by_id_rank_equal": 1420,
+  "global_by_rank_repo_rows": 1420,
+  "global_by_rank_found": 1420,
+  "global_by_rank_streams_equal": 1420,
+  "global_by_rank_same_track_id": 1406,
+  "us_by_id_rows": 729,
+  "us_by_id_streams_equal": 729,
+  "us_by_id_rank_equal": 729,
+  "us_by_rank_repo_rows": 729,
+  "us_by_rank_found": 729,
+  "us_by_rank_streams_equal": 729
+ },
+ "weekly_sum_check": [
+  {
+   "region": "Global",
+   "week_ending": "2026-12-03",
+   "weekly_rows": 200,
+   "with_7_dailies": 153,
+   "exact_equal": 150,
+   "within_0.1pct": 152,
+   "max_rel_diff": 0.009691148522107696,
+   "weekly_top50_with_7_dailies": 50,
+   "weekly_top10_with_7_dailies": 10
+  },
+  {
+   "region": "US",
+   "week_ending": "2026-12-03",
+   "weekly_rows": 200,
+   "with_7_dailies": 162,
+   "exact_equal": 159,
+   "within_0.1pct": 162,
+   "max_rel_diff": 0.0008498303159171273,
+   "weekly_top50_with_7_dailies": 50,
+   "weekly_top10_with_7_dailies": 10
+  }
+ ]
+}

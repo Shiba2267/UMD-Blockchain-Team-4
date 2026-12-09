@@ -1,0 +1,24 @@
+family,rank,week,last_wrong_pt,fav,fav_p,winner,winner_p_then,cross_hrs_before_res,cross_utc,winner_move_2h_at_cross,winner_min_since_Mon
+billboard_hot100,1,2026-05-02,T3_Mon12,Choosin' Texas - Ella Langley,0.72,Drop Dead - Olivia Rodrigo,0.285,172.63333333333333,2026-04-20 17:00:00,0.34,0.285
+billboard_hot100,1,2026-06-02,T5_Wed12,Choosin' Texas - Ella Langley,0.725,Janice STFU - Drake,0.3,131.205,2026-05-27 14:10:00,0.325,0.045
+billboard_hot100,1,2026-10-13,T3_Mon12,Choosin' Texas - Ella Langley,0.937,Patient Zero - Taylor Swift,0.0025,171.81166666666667,2026-10-05 15:50:00,0.48800000000000004,0.0025
+billboard_hot100,1,2026-11-04,T3_Mon12,Housewife - Tate McRae,0.5,Choosin' Texas - Ella Langley,0.42,174.21444444444444,2026-10-26 14:20:00,0.15499999999999997,0.23
+spotify_global,1,2025-12-12,T3_Mon12,All I Want For Christmas Is You - Mariah Carey,0.915,The Fate of Ophelia - Taylor Swift,0.0375,66.59944444444444,2025-12-09 22:50:00,0.022999999999999965,0.024
+spotify_global,1,2025-12-18,T3_Mon12,All I Want For Christmas Is You - Mariah Carey,0.55,The Fate of Ophelia - Taylor Swift,0.435,75.1686111111111,2025-12-16 15:50:00,0.47500000000000003,0.33
+spotify_global,1,2025-12-26,T3_Mon12,All I Want For Christmas Is You - Mariah Carey,0.725,Last Christmas - Wham!,0.235,4.945277777777778,2025-12-26 12:50:00,0.10000000000000003,0.225
+spotify_global,1,2026-03-06,T5_Wed12,"Stateside + Zara Larsson - PinkPantheress, Zara Larsson",0.805,Other,,,,,
+spotify_global,1,2026-03-13,T5_Wed12,"Stateside + Zara Larsson - PinkPantheress, Zara Larsson",0.825,American Girls - Harry Styles,0.0845,6.6002777777777775,2026-03-13 18:50:00,-0.08950000000000002,0.0245
+spotify_global,1,2026-03-20,T5_Wed12,"Stateside + Zara Larsson - PinkPantheress, Zara Larsson",0.78,Other,,,,,
+spotify_global,1,2026-06-13,T3_Mon12,Billie Jean - Michael Jackson,0.4875,hate that i made you love me - Ariana Grande,0.2855,102.40027777777777,2026-06-08 14:00:00,0.5115000000000001,0.26
+spotify_us,1,2026-03-27,T3_Mon12,Choosin' Texas - Ella Langley,0.444,Babydoll - Dominic Fike,0.415,99.0325,2026-03-23 15:00:00,0.25499999999999995,0.345
+spotify_us,1,2026-05-08,T5_Wed12,Choosin' Texas - Ella Langley,0.6295,Drop Dead - Olivia Rodrigo,0.3225,50.40833333333333,2026-05-06 14:00:00,0.6040000000000001,0.034
+spotify_us,1,2026-06-13,T5_Wed12,"I Knew It, I Knew You - Taylor Swift",0.475,Choosin' Texas - Ella Langley,0.4195,4.1175,2026-06-12 16:20:00,0.4815,0.0505
+spotify_us,1,2026-06-26,T3_Mon12,Choosin’ Texas - Ella Langley,0.6,Stupid Song - Olivia Rodrigo,0.31,98.65527777777778,2026-06-22 17:20:00,-0.020000000000000018,0.205
+billboard_hot100,2,2026-08-18,T5_Wed12,Boston - Stella Lefty,0.615,"I Knew It, I Knew You - Taylor Swift",0.235,102.01166666666667,2026-08-13 17:10:00,0.15000000000000002,0.145
+billboard_hot100,2,2026-10-13,T3_Mon12,Patient Zero - Taylor Swift,0.905,Choosin' Texas - Ella Langley,0.07,171.82,2026-10-05 15:50:00,0.73,0.07
+billboard_hot100,2,2026-11-04,T3_Mon12,Choosin' Texas - Ella Langley,0.595,Housewife - Tate McRae,0.175,170.38111111111112,2026-10-26 18:10:00,0.5,0.1
+billboard_hot100,2,2026-11-11,T5_Wed12,Housewife - Tate McRae,0.95,Thriller - Michael Jackson,0.031,93.21305555555556,2026-11-06 02:50:00,0.4724999999999999,0.0085
+spotify_global,2,2026-08-28,T3_Mon12,Earrings - Malcolm Todd,0.275,Loser - Tame Impala,0.245,99.65944444444445,2026-08-24 14:40:00,0.0050000000000000044,0.17
+spotify_global,2,2026-10-09,T5_Wed12,Patient Zero - Taylor Swift,0.9955,Nicole Kidman - ADÉLA,0.0045,26.244722222222222,2026-10-08 14:40:00,0.6115,0.002
+spotify_us,2,2026-09-11,T5_Wed12,Earrings - Malcolm Todd,0.895,"BbY WOW - KAROL G, Judeline, rusowsky",0.112,9.948333333333334,2026-09-11 06:40:00,0.181,0.0345
+spotify_us,2,2026-10-09,T3_Mon12,Choosin' Texas - Ella Langley,0.92,Nicole Kidman - ADÉLA,0.005,26.844444444444445,2026-10-08 14:40:00,0.46900000000000003,0.0045

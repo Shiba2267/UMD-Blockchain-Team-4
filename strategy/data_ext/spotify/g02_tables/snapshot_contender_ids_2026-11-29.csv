@@ -1,0 +1,182 @@
+label,track_id,title,artist,match,label_sources
+20 Cigarettes - Morgan Wallen,0YsIYFRoxkmEvbKCwTp0Tg,20 Cigarettes,Morgan Wallen,title+artist,markets.csv
+4 Raws - EsDeeKid,554qQSs9lpRVq6TlaaiIKT,4 Raws,EsDeeKid,title+artist,markets.csv
+9 to 5 - Dolly Parton,4w3tQBXhn5345eUXDGBWZG,9 to 5,Dolly Parton,title+artist,markets.csv
+AHH YEA - Playboi Carti,5tLZfwzwK8KxoBsNwbNFDI,AHH YEA,Playboi Carti,title+artist,"gamma_open,gap_fill"
+Ain't In LA - ADÉLA,6U9VpmP3dEinuezxCJ2Zg9,Ain't In LA,ADÉLA,title+artist,"gap_fill,markets.csv"
+Ain't in LA - ADELA,6U9VpmP3dEinuezxCJ2Zg9,Ain't In LA,ADÉLA,title+artist,markets.csv
+Aliens - BTS,5tg21NdePCn5m8F9BXOEeJ,Aliens,BTS,title+artist,markets.csv
+All I Want For Christmas Is You - Mariah Carey,0bYg9bo50gSsH3LtXe2SQn,All I Want for Christmas Is You,Mariah Carey,title+artist,"gamma_open,gap_fill,markets.csv"
+All I Want For Christmas Is You - Mariah Carey,5KdPyhcsQ5PvkvPBq6lLti,All I Want For Christmas Is You - Original Version,Mariah Carey,title+artist,"gamma_open,gap_fill,markets.csv"
+American Girls - Harry Styles,7gtG45ieyQzKtNKobfLd49,American Girls,Harry Styles,title+artist,markets.csv
+Aperture - Harry Styles,45Z3m6yazmAi4jZuW0tzW0,Aperture,Harry Styles,title+artist,markets.csv
+BAILE INoLVIDABLE - Bad Bunny,2lTm559tuIvatlT1u0JYG2,BAILE INoLVIDABLE,Bad Bunny,title+artist,markets.csv
+"Baby - Justin Bieber, Ludacris",6epn3r7S14KUqlReYr77hA,Baby,"Justin Bieber, Ludacris",title+artist,markets.csv
+Babydoll - Dominic Fike,7yNf9YjeO5JXUE3JEBgnYc,Babydoll,Dominic Fike,title+artist,markets.csv
+Babylon - Taylor Swift,2j7wI9QWrP8cjKDdOLVQTU,Babylon,Taylor Swift,title+artist,markets.csv
+Back To Friends - sombr,7qjZnBKE73H4Oxkopwulqe,back to friends,sombr,title+artist,markets.csv
+Bass Persuades - Miley Cyrus,2FZcjBYK4dTt48q94pJbJD,Bass Persuades,Miley Cyrus,title+artist,markets.csv
+"BbY WOW - KAROL G, Judeline, rusowsky",3h5T5JypYU7huFiVYhv1dr,BbY WOW,"KAROL G, Judeline, rusowsky",title+artist,"gamma_open,gap_fill,markets.csv"
+Be By You - Luke Combs,67Ar9BnEeB5FU5vQBYhbGe,Be By You,Luke Combs,title+artist,markets.csv
+Be Her - Ella Langley,13HD3tYTiz8oSRxWzXEq7g,Be Her,Ella Langley,title+artist,markets.csv
+Beat It - Michael Jackson,3BovdzfaX4jb5KFQwoPfAw,Beat It,Michael Jackson,title+artist,markets.csv
+Beauty And A Beat - Justin Bieber,6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,"Justin Bieber, Nicki Minaj",title+artist,markets.csv
+"Beauty And A Beat - Justin Bieber, Nicki Minaj",6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,"Justin Bieber, Nicki Minaj",title+artist,markets.csv
+Beauty and a Beat - Justin Bieber ft. Nicki Minaj,6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,"Justin Bieber, Nicki Minaj",title+artist,markets.csv
+"Beauty and a Beat - Justin Bieber, Nicki Minaj",6QFCMUUq1T2Vf5sFUXcuQ7,Beauty And A Beat,"Justin Bieber, Nicki Minaj",title+artist,markets.csv
+Been By Now - Morgan Wallen,3xwMjQriBVW0OGEvNKo9c0,Been By Now,Morgan Wallen,title+artist,"gap_fill,markets.csv"
+Been by Now - Morgan Wallen,3xwMjQriBVW0OGEvNKo9c0,Been By Now,Morgan Wallen,title+artist,"gap_fill,markets.csv"
+Billie Jean - Michael Jackson,7J1uxwnxfQLu4APicE5Rnj,Billie Jean,Michael Jackson,title+artist,markets.csv
+Body - Don Toliver,0FlcmZ13DGRmscCroro9GO,Body,Don Toliver,title+artist,markets.csv
+Body to Body - BTS,2rKkfc4VZ74FQDc1FF1Zo6,Body to Body,BTS,title+artist,markets.csv
+Boston - Stella Lefty,36idurZmYRjJ56KQ8JD9bN,Boston,STELLA LEFTY,title+artist,"gamma_open,gap_fill,markets.csv"
+Bottom of Your Boots - Ella Langley,0hv6276QhpMDnVJIMxEWPH,Bottom Of Your Boots,Ella Langley,title+artist,markets.csv
+CHANEL - Tyla,4VxTzYm00mg82MuoT35Ja7,CHANEL,Tyla,title+artist,markets.csv
+Choosin' Texas - Ella Langley,7scFxt9VhL4FJwuPSfRlfN,Choosin' Texas,Ella Langley,title+artist,"gamma_open,gap_fill,markets.csv"
+Choosin’ Texas - Ella Langley,7scFxt9VhL4FJwuPSfRlfN,Choosin' Texas,Ella Langley,title+artist,markets.csv
+Cleveland! - Taylor Swift,7uxkx8HPBYkJKcimOyggUM,Cleveland!,Taylor Swift,title+artist,markets.csv
+Come Over - BTS,6uvw8GFIqdqaJ4Nr3kN8Rs,Come Over,BTS,title+artist,markets.csv
+DAISIES - Justin Bieber,5BZsQlgw21vDOAjoqkNgKb,DAISIES,Justin Bieber,title+artist,markets.csv
+"Dai Dai - Shakira, Burna Boy",0kosUz0jePvjiz4ctmR6wL,Dai Dai,"Shakira, Burna Boy",title+artist,markets.csv
+Daisies - Justin Bieber,5BZsQlgw21vDOAjoqkNgKb,DAISIES,Justin Bieber,title+artist,markets.csv
+"Die With A Smile - Lady Gaga, Bruno Mars",7so0lgd0zP2Sbgs2d7a1SZ,Die With A Smile,"Lady Gaga, Bruno Mars",title+artist,markets.csv
+"Don't Chart (from GTAVI: The Album) - Cardi B, Grand Theft Auto VI",,,,unmatched,markets.csv
+Doors - Noah Kahan,3iU2qsthCTo5EeTE03l3Si,Doors,Noah Kahan,title+artist,markets.csv
+Dracula - JENNIE Remix - Tame Impala & JENNIE,5yvVYFDUpbnjcnRBgjwTzM,Dracula - JENNIE Remix,"Tame Impala, JENNIE",title+artist,markets.csv
+Dracula - JENNIE Remix - Tame Impala & JENNIE,1NXbNEAcPvY5G1xvfN57aA,Dracula,Tame Impala,title+artist,markets.csv
+Dracula - Tame Impala & JENNIE,5yvVYFDUpbnjcnRBgjwTzM,Dracula - JENNIE Remix,"Tame Impala, JENNIE",title+artist,"gamma_open,gap_fill,markets.csv"
+Dracula - Tame Impala & JENNIE,1NXbNEAcPvY5G1xvfN57aA,Dracula,Tame Impala,title+artist,"gamma_open,gap_fill,markets.csv"
+"Dracula - Tame Impala, JENNIE",5yvVYFDUpbnjcnRBgjwTzM,Dracula - JENNIE Remix,"Tame Impala, JENNIE",title+artist,markets.csv
+"Dracula - Tame Impala, JENNIE",1NXbNEAcPvY5G1xvfN57aA,Dracula,Tame Impala,title+artist,markets.csv
+Drake & Don Toliver - Solar Eclipse,4IAWZw00ZI9DLKDjesx86u,Solar Eclipse,Drake,fuzzy,markets.csv
+Drop Dead - Olivia Rodrigo,3fRCAPMMZ8l8P9YKI6OCzD,drop dead,Olivia Rodrigo,title+artist,markets.csv
+DtMF - Bad Bunny,3sK8wGT43QFpWrvNQsrQya,DtMF,Bad Bunny,title+artist,markets.csv
+E85 - Don Toliver,3B4cjvGlPvyBLNG3AzEgkZ,E85,Don Toliver,title+artist,markets.csv
+Earrings - Malcolm Todd,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,title+artist,markets.csv
+Earrings - Malcom Todd,0eAuGrXyGFYwur9ARUe7LJ,Earrings,Malcolm Todd,fuzzy,markets.csv
+Elizabeth Taylor - Taylor Swift,1jgTiNob5cVyXeJ3WgX5bL,Elizabeth Taylor,Taylor Swift,title+artist,markets.csv
+End of August - Noah Kahan,4fEUmNN8KK5sNqvKjBstKg,End of August,Noah Kahan,title+artist,markets.csv
+End of Beginning - Djo,3qhlB30KknSejmIvZZLjOD,End of Beginning,Djo,title+artist,markets.csv
+EoO - Bad Bunny,6J5kc12BW5HuP3d7C3vvx8,EoO,Bad Bunny,title+artist,markets.csv
+Every Breath You Take - The Police,1JSTJqkT5qHq8MDJnJbRE1,Every Breath You Take,The Police,title+artist,markets.csv
+Every Breath You Take - The Police,5C0LFQARavkPpn7JgA4sLk,Every Breath You Take - Remastered 2003,The Police,title+artist,markets.csv
+Expectations - Olivia Rodrigo & Chappell Roan,4bkClAuofJULiaIZsuL3gT,expectations,Olivia Rodrigo,title+artist,"gap_fill,markets.csv"
+Expectations - Olivia Rodrigo & Chappell Roan,3XmwAZpIMNpTJy8faw3ajD,expectations,"Olivia Rodrigo, Chappell Roan",title+artist,"gap_fill,markets.csv"
+FDO - Pooh Shiesty,5YbDA37CN0YcgZXF6L2cBX,FDO,Pooh Shiesty,title+artist,markets.csv
+FYA - BTS,0KmrKOdScRDVYwWS8hkkdv,FYA,BTS,title+artist,markets.csv
+Father - Kanye West ft. Travis Scott,5pfn68duSmBKo4FhYknOms,FATHER,Kanye West,title+artist,markets.csv
+"Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wizard",4HCOHRCSQelz2GPX8iTamO,Flower In A Hurricane,"Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",title+artist,"gamma_open,gap_fill"
+"Flower In A Hurricane - Tame Impala, SZA, King Gizzard & the Lizard Wizard",4HCOHRCSQelz2GPX8iTamO,Flower In A Hurricane,"Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",title+artist,"gamma_open,gap_fill"
+Folded - Kehlani,0bxPRWprUVpQK0UFcddkrA,Folded,Kehlani,title+artist,markets.csv
+Ghostbusters - Ray Parker Jr.,569uHYIB0X324FZOBEhvit,Ghostbusters,Ray Parker Jr.,title+artist,gap_fill
+Go Easy - Dua Lipa,7koaKeYj2Xkw1vItkRUlX4,Go Easy (from GTAVI: The Album),"Dua Lipa, Grand Theft Auto VI",title+artist,"gamma_open,gap_fill"
+Golden - HUNTR/X,1CPZ5BxNNd0n0nF4Orb9JS,Golden,"HUNTR/X, EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",title+artist,markets.csv
+"Golden - HUNTR/X: EJAE, Audrey Nuna & REI AMI",1CPZ5BxNNd0n0nF4Orb9JS,Golden,"HUNTR/X, EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",title+artist,markets.csv
+Golden by HUNTR/X,1CPZ5BxNNd0n0nF4Orb9JS,Golden,"HUNTR/X, EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",fuzzy,markets.csv
+Hate Sleeping Alone - Drake,,,,unmatched,gap_fill
+Hate That I Made You Love Me - Ariana Grande,3iy2QuCtCzpWnR6tia39AB,hate that i made you love me,Ariana Grande,title+artist,markets.csv
+"Here You Come, There You Go - Gracie Abrams",2zUjgk6YpHn78MCzkj4R5B,"Here You Come, There You Go",Gracie Abrams,title+artist,markets.csv
+Hit The Wall - Gracie Abrams,1U90UBmMrQTx9GNweUA4LZ,Hit the Wall,Gracie Abrams,title+artist,markets.csv
+Hooligan - BTS,20dAJsyno9ZoBLJtqgQnUI,Hooligan,BTS,title+artist,markets.csv
+Housewife - Tate McRae,2sFepQNyl1WjpROruP8bJ0,Housewife,Tate McRae,title+artist,"gamma_open,gap_fill,markets.csv"
+"I Can't Love You Anymore - Ella Langley, Morgan Wallen",61rwYQu9An4QWrcCUyFUyq,I Can't Love You Anymore,"Ella Langley, Morgan Wallen",title+artist,markets.csv
+I Got Better - Morgan Wallen,4gfrYDtaRmp6HPvN80V2ob,I Got Better,Morgan Wallen,title+artist,markets.csv
+I Just Might - Bruno Mars,6f68Ac5tt5BQOpwr0BV9oN,I Just Might,Bruno Mars,title+artist,markets.csv
+"I Knew It, I Knew You - Taylor Swift",5uPaqMMt59KGrdKIitDRqa,"I Knew It, I Knew You",Taylor Swift,title+artist,markets.csv
+I Thought I Saw Your Face Today - She & Him,0myRViRgmQ3J8izICXEAVO,I Thought I Saw Your Face Today,She & Him,title+artist,markets.csv
+I Thought I saw Your Face Today - She & Him,0myRViRgmQ3J8izICXEAVO,I Thought I Saw Your Face Today,She & Him,title+artist,markets.csv
+It's the Most Wonderful Time of the Year - Andy Williams,1IcR6RlgvDczfvoWJSSY2A,It's the Most Wonderful Time of the Year,Andy Williams,title+artist,markets.csv
+Janice STFU - Drake,514joG57v4yKTsfQmz7stz,Janice STFU,Drake,title+artist,markets.csv
+Jingle Bell Rock - Bobby Helms,7vQbuQcyTflfCIOu3Uzzya,Jingle Bell Rock,Bobby Helms,title+artist,"gamma_open,gap_fill,markets.csv"
+Jolene - Dolly Parton,5fdhThPDe6jQQDqCyWrdAn,Jolene,Dolly Parton,title+artist,markets.csv
+LA CANCIÓN - Bad Bunny,0fea68AdmYNygeTGI4RC18,LA CANCIÓN,J Balvin,manual,markets.csv
+LA CANCIÓN - Bad Bunny ,0fea68AdmYNygeTGI4RC18,LA CANCIÓN,J Balvin,manual,markets.csv
+Last Christmas - Wham!,2FRnf9qhLbvw8fu4IBXx78,Last Christmas,Wham!,title+artist,"gamma_open,gap_fill,markets.csv"
+Last Thing You Need - Morgan Wallen,5qGziX9216V8hKJjGg8RtH,Last Thing You Need (from GTAVI: The Album),"Morgan Wallen, Grand Theft Auto VI",title+artist,markets.csv
+Lemon Pound Cake - Afroman,,,,unmatched,markets.csv
+Let It Snow! Let It Snow! Let It Snow! - Dean Martin,2uFaJJtFpPDc5Pa95XzTvg,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,title+artist,markets.csv
+Lies - Zach Bryan Featuring Lana Del Rey,4EVSMqqVEehvyyOBmjNTlA,Lies,"Zach Bryan, Lana Del Rey",title+artist,markets.csv
+Lies - Zach Bryan feat. Lana Del Rey,4EVSMqqVEehvyyOBmjNTlA,Lies,"Zach Bryan, Lana Del Rey",title+artist,"gap_fill,markets.csv"
+"Lies - Zach Bryan, Lana Del Rey",4EVSMqqVEehvyyOBmjNTlA,Lies,"Zach Bryan, Lana Del Rey",title+artist,markets.csv
+Like Animals - BTS,2IFND3phjzIG1RcPnHh2hP,Like Animals,BTS,title+artist,markets.csv
+Loser - Tame Impala,7bxaFZ1O3cHkgLKMsdC3xR,Loser,Tame Impala,title+artist,markets.csv
+Lush Life - Zara Larsson,1rIKgCH4H52lrvDcz50hS8,Lush Life,Zara Larsson,title+artist,markets.csv
+MORNING DEW (DONK) - Beyonce,4ZYlzwjjAJrflwWg4DJTlT,MORNING DEW (DONK),Beyoncé,title+artist,markets.csv
+Make Them Cry - Drake,55wlsNYqcfiQsHuX8l0jmF,Make Them Cry,Drake,title+artist,markets.csv
+Man I Need - Olivia Dean,1qbmS6ep2hbBRaEZFpn7BX,Man I Need,Olivia Dean,title+artist,markets.csv
+Man I Need by Olivia Dean,1qbmS6ep2hbBRaEZFpn7BX,Man I Need,Olivia Dean,fuzzy,markets.csv
+Mr. Brightside - The Killers,003vvx7Niy0yvhvHt4a68B,Mr. Brightside,The Killers,title+artist,markets.csv
+Mutt - Leon Thomas,2uvE4L5ZsYKpv8hbK4TIOt,MUTT,Leon Thomas,title+artist,markets.csv
+Mutt - Leon Thomas,3riRdhyMDfEQz5nKrxfbwv,MUTT,Leon Thomas,title+artist,markets.csv
+NORMAL - BTS,4B4Q7zfd0aHcuhQBfCRnH5,NORMAL,BTS,title+artist,markets.csv
+NUEVAYoL - Bad Bunny,5TFD2bmFKGhoCRbX61nXY5,NUEVAYoL,Bad Bunny,title+artist,markets.csv
+Nicole Kidman - ADELA,70cHKK8bHAfJrOGVnfRG9J,Nicole Kidman,ADÉLA,title+artist,"gap_fill,markets.csv"
+Nicole Kidman - ADÉLA,70cHKK8bHAfJrOGVnfRG9J,Nicole Kidman,ADÉLA,title+artist,"gamma_open,gap_fill,markets.csv"
+Oh Yeah? - Steve Lacy,22NHkFYbgxB2Zirj29Gbp8,oh yeah?,Steve Lacy,title+artist,markets.csv
+Opalite - Taylor Swift,3yWuTOYDztXjZxdE2cIRUa,Opalite,Taylor Swift,title+artist,markets.csv
+Opalite by Taylor Swift,3yWuTOYDztXjZxdE2cIRUa,Opalite,Taylor Swift,fuzzy,markets.csv
+Ordinary - Alex Warren,2RkZ5LkEzeHGRsmDqKwmaJ,Ordinary,Alex Warren,title+artist,markets.csv
+Ordinary by Alex Warren,2RkZ5LkEzeHGRsmDqKwmaJ,Ordinary,Alex Warren,fuzzy,markets.csv
+Patient Zero - Taylor Swift,11hcBLPtbMp4aQI6zGQLub,Patient Zero,Taylor Swift,title+artist,"gap_fill,markets.csv"
+Petal - Ariana Grande,70pVCVMGjmIWPbWXDwf11e,petal,Ariana Grande,title+artist,markets.csv
+Pink Clouding - Taylor Swift,3gyJbNBTRVRdZDA1yO3clm,Pink Clouding,Taylor Swift,title+artist,markets.csv
+Pop It - Gunna,3LVkyYg0PSo8XInTPKKhZM,pop it,Gunna,title+artist,markets.csv
+Porch Light - Noah Kahan,7N3d1hsZZpmmnovfAtnVFU,Porch Light,Noah Kahan,title+artist,markets.csv
+Potential - sombr,4cpHvqL4dvporE8JlQwkec,Potential,sombr,title+artist,markets.csv
+RHYNO - Travis Scott,2QrLrUqdSg5njDVEqq5QFp,RHYNO (from GTAVI: The Album),Travis Scott,title+artist,"gamma_open,gap_fill"
+Raindance (feat. Tems) - Dave & Tems,3oTuTpF1F3A7rEC6RKsMRz,Raindance,"Dave, Tems",title+artist,markets.csv
+"Raindance (feat. Tems) - Dave, Tems",3oTuTpF1F3A7rEC6RKsMRz,Raindance,"Dave, Tems",title+artist,markets.csv
+Ran To Atlanta - Drake,3DK90400cDlV5WUJPraMph,Ran To Atlanta,Drake,title+artist,markets.csv
+"Ran to Atlanta - Drake, Future & Molly Santana",3DK90400cDlV5WUJPraMph,Ran To Atlanta,Drake,title+artist,markets.csv
+Risk It All - Bruno Mars,5y2ijHECwFYWqcAHKTZgzD,Risk It All,Bruno Mars,title+artist,markets.csv
+Rockin' Around The Christmas Tree - Brenda Lee,2EjXfH91m7f8HiJN1yQg97,Rockin' Around The Christmas Tree,Brenda Lee,title+artist,"gamma_open,gap_fill,markets.csv"
+Rockin' Around The Christmas Tree - Brenda Lee,09OojFvtrM9YRzRjnXqJjA,Rockin' Around the Christmas Tree - Rerecorded Version,Brenda Lee,title+artist,"gamma_open,gap_fill,markets.csv"
+SWIM - BTS,68lbSrXDORS51pmyjZv712,SWIM,BTS,title+artist,markets.csv
+SaWaDiKa - LISA,1VWiDyYTrqQhhmnWANWkFa,SaWaDiKa,LISA,title+artist,markets.csv
+Santa Tell Me - Ariana Grande,0lizgQ7Qw35od7CYaoMBZb,Santa Tell Me,Ariana Grande,title+artist,markets.csv
+Santa Tell Me - Ariana Grande,6V2JPFiAeqfZjM3A8VNr5q,Santa Tell Me - Naughty Version,Ariana Grande,title+artist,markets.csv
+"She Did It Again - Tyla, Zara Larsson",3jucj0h0tajme6rUEadmWN,SHE DID IT AGAIN,Tyla,title+artist,markets.csv
+So Easy (To Fall In Love) - Olivia Dean,6sGIMrtIzQjdzNndVxe397,So Easy (To Fall In Love),Olivia Dean,title+artist,markets.csv
+So Easy (To Fall in Love) - Olivia Dean,6sGIMrtIzQjdzNndVxe397,So Easy (To Fall In Love),Olivia Dean,title+artist,markets.csv
+Solar Eclipse - Drake & Don Toliver,4IAWZw00ZI9DLKDjesx86u,Solar Eclipse,Drake,title+artist,markets.csv
+Stateside + Zara Larsson - Pink Pantheress & Zara Larsson,1DwscornXpj8fmOmYVlqZt,Stateside + Zara Larsson,"PinkPantheress, Zara Larsson",title+artist,markets.csv
+Stateside + Zara Larsson - PinkPantheress & Zara Larsson,1DwscornXpj8fmOmYVlqZt,Stateside + Zara Larsson,"PinkPantheress, Zara Larsson",title+artist,markets.csv
+"Stateside + Zara Larsson - PinkPantheress, Zara Larsson",1DwscornXpj8fmOmYVlqZt,Stateside + Zara Larsson,"PinkPantheress, Zara Larsson",title+artist,markets.csv
+Stateside - PinkPantheress & Zara Larsson,1DwscornXpj8fmOmYVlqZt,Stateside + Zara Larsson,"PinkPantheress, Zara Larsson",fuzzy,markets.csv
+Stateside - PinkPantheress With Zara Larsson,1DwscornXpj8fmOmYVlqZt,Stateside + Zara Larsson,"PinkPantheress, Zara Larsson",fuzzy,markets.csv
+Stateside - PinkPantheress with Zara Larsson,1DwscornXpj8fmOmYVlqZt,Stateside + Zara Larsson,"PinkPantheress, Zara Larsson",fuzzy,markets.csv
+Stop The Wedding! - Ashe,7MOO89Qv9AV7VZkt5mcqA8,Stop The Wedding!,Ashe,title+artist,"gamma_open,gap_fill,markets.csv"
+Stupid Song - Olivia Rodrigo,49j6SvuvWfbEKZKzsHCdLJ,stupid song,Olivia Rodrigo,title+artist,"gamma_open,gap_fill,markets.csv"
+Take Me Home (4 Christmas) - Olivia Rodrigo,4UjYZS6Jbt3lee27qmiNOu,take me home (4 christmas),Olivia Rodrigo,title+artist,"gap_fill,markets.csv"
+Tarantino - LISA,3bgnrHHwyYRtz3ykzAVImy,Tarantino,LISA,title+artist,markets.csv
+The Christmas Song (Merry Christmas To You) - Nat King Cole,4cqLCCMzG6GQ9Bch2PBzFp,The Christmas Song (Merry Christmas To You) - Remastered 1999,Nat King Cole,title+artist,markets.csv
+The Christmas Song (Merry Christmas To You) - Nat King Cole,4PS1e8f2LvuTFgUs1Cn3ON,The Christmas Song (Merry Christmas To You),Nat King Cole,title+artist,markets.csv
+The Cure - Olivia Rodrigo,55pBIZO1cqoldeqpp5WR7H,the cure,Olivia Rodrigo,title+artist,markets.csv
+The Fate Of Ophelia - Taylor Swift,53iuhJlwXhSER5J2IYYv1W,The Fate of Ophelia,Taylor Swift,title+artist,markets.csv
+The Fate of Ophelia - Taylor Swift,53iuhJlwXhSER5J2IYYv1W,The Fate of Ophelia,Taylor Swift,title+artist,markets.csv
+The Fate of Ophelia by Taylor Swift,53iuhJlwXhSER5J2IYYv1W,The Fate of Ophelia,Taylor Swift,fuzzy,markets.csv
+The Great Divide - Noah Kahan,4ck9vo0gEmjVHWUb5q2rYe,The Great Divide,Noah Kahan,title+artist,markets.csv
+The One That Got Away - Katy Perry,2009X8GyWTqyxIdzAEYW6N,The One That Got Away,Katy Perry,title+artist,markets.csv
+Thriller - Michael Jackson,2LlQb7Uoj1kKyGhlkBf9aC,Thriller,Michael Jackson,title+artist,"gap_fill,markets.csv"
+Thriller - Michael Jackson,0wQy2OO7jKjm0OOmA7gv3f,Thriller - 2003 Edit,Michael Jackson,title+artist,"gap_fill,markets.csv"
+Thriller - Michael Jackson,2SrGtpbPh7czhWKGmXk8Aw,Thriller (Steve Aoki Midnight Hour Remix),Michael Jackson,title+artist,"gap_fill,markets.csv"
+Tití Me Preguntó - Bad Bunny,1IHWl5LamUGEuP4ozKQSXZ,Tití Me Preguntó,Bad Bunny,title+artist,markets.csv
+VOY A LLeVARTE PA PR - Bad Bunny,59D4DOkspUbWyMmbAPQkxZ,VOY A LLeVARTE PA PR,Bad Bunny,title+artist,markets.csv
+WHERE IS MY HUSBAND! - RAYE,55lijDD6OAjLFFUHU9tcDm,WHERE IS MY HUSBAND!,RAYE,title+artist,markets.csv
+What You Saying - Lil Uzi Vert,7cjoZVmWe2xsGR4wcXiV2v,What You Saying,Lil Uzi Vert,title+artist,markets.csv
+Where Is My Husband! - RAYE,55lijDD6OAjLFFUHU9tcDm,WHERE IS MY HUSBAND!,RAYE,title+artist,markets.csv
+Wonderwall Remastered - Oasis,5qqabIl2vWzo9ApSC317sa,Wonderwall - Remastered,Oasis,title+artist,markets.csv
+Wonderwall Remastered - Oasis,79RUMZfMNMpqZnswovvTqv,Wonderwall,Oasis,title+artist,markets.csv
+back to friends - sombr,7qjZnBKE73H4Oxkopwulqe,back to friends,sombr,title+artist,markets.csv
+back to friends by sombr,7qjZnBKE73H4Oxkopwulqe,back to friends,sombr,fuzzy,markets.csv
+expectations - Olivia Rodrigo & Chappell Roan,4bkClAuofJULiaIZsuL3gT,expectations,Olivia Rodrigo,title+artist,markets.csv
+expectations - Olivia Rodrigo & Chappell Roan,3XmwAZpIMNpTJy8faw3ajD,expectations,"Olivia Rodrigo, Chappell Roan",title+artist,markets.csv
+"expectations - Olivia Rodrigo, Chappell Roan",4bkClAuofJULiaIZsuL3gT,expectations,Olivia Rodrigo,title+artist,"gap_fill,markets.csv"
+"expectations - Olivia Rodrigo, Chappell Roan",3XmwAZpIMNpTJy8faw3ajD,expectations,"Olivia Rodrigo, Chappell Roan",title+artist,"gap_fill,markets.csv"
+hate that i made you love me - Ariana Grande,3iy2QuCtCzpWnR6tia39AB,hate that i made you love me,Ariana Grande,title+artist,markets.csv
+honeybee - Olivia Rodrigo,4kX7xkopoXZCfE1D6fNwl2,honeybee,Olivia Rodrigo,title+artist,markets.csv
+i hate that i made you love me - Ariana Grande,3iy2QuCtCzpWnR6tia39AB,hate that i made you love me,Ariana Grande,fuzzy,markets.csv
+iloveitiloveitiloveit - Bella Kay,5IMpnpD0tQVcqWlVIgtAtV,iloveitiloveitiloveit,Bella Kay,title+artist,markets.csv
+stupid song - Olivia Rodrigo,49j6SvuvWfbEKZKzsHCdLJ,stupid song,Olivia Rodrigo,title+artist,"gamma_open,gap_fill,markets.csv"
+take me home (4 christmas) - Olivia Rodrigo,4UjYZS6Jbt3lee27qmiNOu,take me home (4 christmas),Olivia Rodrigo,title+artist,"gap_fill,markets.csv"
+the cure - Olivia Rodrigo,55pBIZO1cqoldeqpp5WR7H,the cure,Olivia Rodrigo,title+artist,"gamma_open,gap_fill,markets.csv"

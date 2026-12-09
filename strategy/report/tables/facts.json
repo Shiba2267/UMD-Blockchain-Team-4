@@ -1,0 +1,82 @@
+{
+ "train_events": 64,
+ "train_weeks": 48,
+ "train_other": 2,
+ "train_late_chart": 1,
+ "train_fee_events": 41,
+ "train_taker_usd": 1680580.0,
+ "train_contested_usd_median_post": 627.42,
+ "train_contested_usd_median_pre": 2221.64,
+ "top2_events": [
+  {
+   "event_id": 111963,
+   "event_title": "#1 song on Spotify this week? (December 26)",
+   "taker_usd": 231298.95
+  },
+  {
+   "event_id": 183450,
+   "event_title": "#1 song on Spotify this week? (January 30)",
+   "taker_usd": 155946.31
+  }
+ ],
+ "grid_rows": 7311,
+ "grid_coherent_rows": 5098,
+ "grid_events": 64,
+ "weekly_m1_projection": {
+  "n_better": 19,
+  "n_weeks": 48,
+  "top2": [
+   {
+    "week_key": "2026-10-08",
+    "contribution_to_pooled_diff": -0.00458234600713344
+   },
+   {
+    "week_key": "2025-12-11",
+    "contribution_to_pooled_diff": -0.003432496354379167
+   }
+  ]
+ },
+ "weekly_m2_dynamics": {
+  "n_better": 23,
+  "n_weeks": 48,
+  "top2": [
+   {
+    "week_key": "2026-10-08",
+    "contribution_to_pooled_diff": -0.007405580781825742
+   },
+   {
+    "week_key": "2025-12-11",
+    "contribution_to_pooled_diff": -0.003610607718374465
+   }
+  ]
+ },
+ "weekly_m3_market_blend": {
+  "n_better": 41,
+  "n_weeks": 48,
+  "top2": [
+   {
+    "week_key": "2026-10-08",
+    "contribution_to_pooled_diff": 0.0022232098700365904
+   },
+   {
+    "week_key": "2025-12-25",
+    "contribution_to_pooled_diff": -0.0006443156412914411
+   }
+  ]
+ },
+ "capacity_stake_range_usd": [
+  32.58897900110024,
+  237.0340622510513
+ ],
+ "median_stake_range_usd": [
+  1.88555,
+  16.7875
+ ],
+ "comparisons_log": {
+  "rows": 366,
+  "v1_rows": 68,
+  "v2_train_rows": 288,
+  "holdout_rows": 10,
+  "v2_train_intervals": 36660.0
+ }
+}

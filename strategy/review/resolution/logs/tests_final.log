@@ -1,0 +1,13 @@
+PASS test_streams_known_no_future_cells  (120772 stream cells checked)
+PASS test_streams_known_random_times
+PASS test_history_strictly_before_week_and_knowable
+PASS test_grid_is_point_in_time_and_has_no_outcomes
+PASS test_holdout_scoring_raises
+PASS test_holdout_data_is_sealed_everywhere
+PASS test_mid_baseline_scores_equal_to_market
+PASS test_pit_review_fixes
+PASS test_timing_scenarios_keep_the_information_set
+PASS test_cost_table_has_no_holdout_books_and_is_frozen
+PASS test_fills_reprice_from_raw_tape_yes_and_no  (119 Yes and 97 No tape positions repriced)
+PASS test_no_interval_below_ten_weeks
+12/12 tests passed

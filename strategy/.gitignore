@@ -1,0 +1,50 @@
+# strategy/.gitignore
+# Keeps code, the report, the audit and the BUILT datasets in git (about 200 MB) and leaves raw downloads,
+# interim caches and logs on the machine that pulled them (about 2.1 GB). Sizes and reasons per folder:
+# GITIGNORE_PROPOSAL.txt. Everything ignored here is rebuilt by scripts/gapfill/ except where noted there.
+
+# 1. Raw downloads (HTML pages, JSON responses, Wayback captures)
+data_ext/*/raw/
+data_ext/spotify/raw_kworb/
+data_ext/spotify/official/raw/
+data_ext/live/raw_probe/
+
+# 2. Interim and working files
+data_ext/spotify/interim/
+data_ext/xwalk/work/
+data_ext/spotify/_backup_*/
+
+# 3. Probe folders of the audit phase
+data_ext/probe_*/
+data_ext/gamma_event_samples/
+data_ext/livefetch_test/
+
+# 4. Large or superseded derived files
+#    The backtest reads prices_1m/spotify_global.parquet, so that one file stays in git.
+data_ext/pm/prices_1m/*
+!data_ext/pm/prices_1m/spotify_global.parquet
+data_ext/derived/
+data_ext/tape_all.parquet
+data_ext/tape_enriched.parquet
+data_ext/tape_enriched_roles.parquet
+data_ext/03_taker_flags.parquet
+# contains wallet addresses
+data_ext/03_wallet_leaderboard.csv
+data_ext/pm/wallet_followup_oos.csv
+
+# 5. Generated clutter
+__pycache__/
+*.pyc
+logs/
+!review/resolution/logs/
+data_ext/live/collector.log
+data_ext/live/state/
+report/build/sizes.json
+report/build/build_log.txt
+
+# 6. Secrets (never commit, never print)
+*token*.txt
+.env
+
+# 7. Pickled caches
+*.pkl

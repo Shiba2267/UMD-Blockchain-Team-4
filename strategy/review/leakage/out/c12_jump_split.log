@@ -1,0 +1,257 @@
+event-days: 384  with a single 5-minute mid move >= 10c between 12:00 and 24:00 UTC: 154 in 51 events
+time of that move (UTC hour bins):
+jump_h
+(12.0, 14.0]     46
+(14.0, 14.25]    12
+(14.25, 14.5]    12
+(14.5, 14.75]     7
+(14.75, 15.0]     5
+(15.0, 15.5]      4
+(15.5, 16.0]      2
+(16.0, 17.0]     17
+(17.0, 18.0]      7
+(18.0, 20.0]     15
+(20.0, 20.25]     2
+(20.25, 24.0]    25
+cls    jump_AFTER_decision  jump_before_decision  no_jump_day
+feed                                                         
+fast                    75                    70          216
+kworb                   22                   129          217
+===== m1_projection coherent rows: log loss model - mid (negative = model better), week-clustered 95% CI
+  fast ALL rows n=2430 diff=-0.0019 (-0.0231..+0.0151)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.0959 (-0.0162..+0.2156)  share of total sum=-2.76
+     jump_AFTER_decision    rows=  232 decisions=  30 weeks= 17 diff=-0.0614 (-0.1688..+0.0075)  share of total sum=+3.06
+     jump_before_decision   rows=  300 decisions=  33 weeks= 21 diff=+0.0100 (-0.0301..+0.0589)  share of total sum=-0.65
+     no_jump_day            rows= 1764 decisions= 201 weeks= 45 diff=-0.0036 (-0.0145..+0.0047)  share of total sum=+1.35
+     EXCLUDING jump_AFTER   rows= 2198 diff=+0.0044 (-0.0111..+0.0179)
+  kworb ALL rows n=2668 diff=+0.0108 (-0.0060..+0.0259)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.0958 (-0.0121..+0.2163)  share of total sum=+0.45
+     jump_AFTER_decision    rows=   55 decisions=   7 weeks=  6 diff=+0.0448 (-0.0007..+0.1242)  share of total sum=+0.09
+     jump_before_decision   rows=  653 decisions=  77 weeks= 31 diff=+0.0207 (-0.0180..+0.0633)  share of total sum=+0.47
+     no_jump_day            rows= 1826 decisions= 208 weeks= 46 diff=-0.0000 (-0.0112..+0.0080)  share of total sum=-0.00
+     EXCLUDING jump_AFTER   rows= 2613 diff=+0.0101 (-0.0068..+0.0256)
+===== m2_dynamics coherent rows: log loss model - mid (negative = model better), week-clustered 95% CI
+  fast ALL rows n=2430 diff=-0.0081 (-0.0324..+0.0108)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.0325 (-0.0544..+0.1338)  share of total sum=-0.22
+     jump_AFTER_decision    rows=  232 decisions=  30 weeks= 17 diff=-0.0521 (-0.1778..+0.0277)  share of total sum=+0.61
+     jump_before_decision   rows=  300 decisions=  33 weeks= 21 diff=-0.0003 (-0.0401..+0.0431)  share of total sum=+0.00
+     no_jump_day            rows= 1764 decisions= 201 weeks= 45 diff=-0.0068 (-0.0198..+0.0025)  share of total sum=+0.61
+     EXCLUDING jump_AFTER   rows= 2198 diff=-0.0035 (-0.0215..+0.0104)
+  kworb ALL rows n=2668 diff=+0.0012 (-0.0182..+0.0179)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.0325 (-0.0574..+0.1318)  share of total sum=+1.35
+     jump_AFTER_decision    rows=   55 decisions=   7 weeks=  6 diff=+0.0216 (+0.0017..+0.0394)  share of total sum=+0.37
+     jump_before_decision   rows=  653 decisions=  77 weeks= 31 diff=+0.0069 (-0.0324..+0.0428)  share of total sum=+1.39
+     no_jump_day            rows= 1826 decisions= 208 weeks= 46 diff=-0.0037 (-0.0177..+0.0053)  share of total sum=-2.11
+     EXCLUDING jump_AFTER   rows= 2613 diff=+0.0008 (-0.0182..+0.0172)
+===== m3_market_blend coherent rows: log loss model - mid (negative = model better), week-clustered 95% CI
+  fast ALL rows n=2430 diff=-0.0049 (-0.0073..-0.0023)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.0074 (-0.0052..+0.0223)  share of total sum=-0.08
+     jump_AFTER_decision    rows=  232 decisions=  30 weeks= 17 diff=-0.0251 (-0.0423..-0.0125)  share of total sum=+0.49
+     jump_before_decision   rows=  300 decisions=  33 weeks= 21 diff=-0.0068 (-0.0142..+0.0022)  share of total sum=+0.17
+     no_jump_day            rows= 1764 decisions= 201 weeks= 45 diff=-0.0028 (-0.0053..+0.0009)  share of total sum=+0.42
+     EXCLUDING jump_AFTER   rows= 2198 diff=-0.0027 (-0.0056..+0.0011)
+  kworb ALL rows n=2668 diff=-0.0011 (-0.0065..+0.0076)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.0092 (-0.0046..+0.0268)  share of total sum=-0.44
+     jump_AFTER_decision    rows=   55 decisions=   7 weeks=  6 diff=-0.0060 (-0.0106..-0.0015)  share of total sum=+0.12
+     jump_before_decision   rows=  653 decisions=  77 weeks= 31 diff=-0.0036 (-0.0170..+0.0208)  share of total sum=+0.83
+     no_jump_day            rows= 1826 decisions= 208 weeks= 46 diff=-0.0008 (-0.0036..+0.0036)  share of total sum=+0.49
+     EXCLUDING jump_AFTER   rows= 2613 diff=-0.0009 (-0.0064..+0.0080)
+===== baseline_rank_rule coherent rows: log loss model - mid (negative = model better), week-clustered 95% CI
+  fast ALL rows n=2430 diff=+0.0453 (+0.0233..+0.0658)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.2176 (+0.0999..+0.3516)  share of total sum=+0.26
+     jump_AFTER_decision    rows=  232 decisions=  30 weeks= 17 diff=+0.0381 (-0.0600..+0.1268)  share of total sum=+0.08
+     jump_before_decision   rows=  300 decisions=  33 weeks= 21 diff=+0.0620 (-0.0086..+0.1412)  share of total sum=+0.17
+     no_jump_day            rows= 1764 decisions= 201 weeks= 45 diff=+0.0303 (+0.0150..+0.0439)  share of total sum=+0.49
+     EXCLUDING jump_AFTER   rows= 2198 diff=+0.0461 (+0.0293..+0.0638)
+  kworb ALL rows n=2668 diff=+0.0535 (+0.0321..+0.0752)
+     dk0                    rows=  134 decisions=  16 weeks= 14 diff=+0.2176 (+0.0993..+0.3647)  share of total sum=+0.20
+     jump_AFTER_decision    rows=   55 decisions=   7 weeks=  6 diff=+0.1756 (+0.0255..+0.3616)  share of total sum=+0.07
+     jump_before_decision   rows=  653 decisions=  77 weeks= 31 diff=+0.0689 (+0.0139..+0.1319)  share of total sum=+0.32
+     no_jump_day            rows= 1826 decisions= 208 weeks= 46 diff=+0.0323 (+0.0164..+0.0462)  share of total sum=+0.41
+     EXCLUDING jump_AFTER   rows= 2613 diff=+0.0509 (+0.0304..+0.0712)
+===== trades (threshold 0.05) split by class
+--- m1_projection
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                   18     3   55.829  205.049  0.007
+      jump_AFTER_decision    5     2  294.760  236.833  0.101
+      jump_before_decision  13     3 -145.060  340.988 -0.101
+      no_jump_day           12     5  104.945  109.458  0.158
+kworb dk0                   18     3   55.829  205.049  0.007
+      jump_AFTER_decision    1     1    0.116    0.883  0.116
+      jump_before_decision  26     6  -27.997  444.768  0.028
+      no_jump_day            6     1  -31.570   60.834 -0.024
+        n  pnl_usd    pps
+feed                     
+fast   48  310.474  0.025
+kworb  51   -3.622  0.016
+     feed  event_id                                  label  days_known    decision_time_utc jump_hhmm    jump   p_model     mid     price   exec_source  cost_usd    won     pnl_usd
+22   fast    778686           Dai Dai - Shakira, Burna Boy           6  2026-08-06 14:30:00     16:40  0.3650  0.667574  0.4650  0.510000  no_tape_fill   25.0000  False  -25.122500
+26   fast    887100                Earrings - Malcolm Todd           3  2026-08-24 14:30:00     14:45  0.3000  0.454586  0.3750  0.098058          tape    9.8538  False   -9.942676
+35   fast   1082041            Patient Zero - Taylor Swift           1  2026-09-26 14:30:00     17:20  0.3300  0.113576  0.0300  0.054500  no_tape_fill    2.0000  False   -2.018910
+36   fast   1082041  BbY WOW - KAROL G, Judeline, rusowsky           3  2026-09-28 14:30:00     16:25  0.1540  0.693903  0.4800  0.534277          tape   99.9792   True   86.685174
+39   fast   1121443                  Nicole Kidman - ADÉLA           6  2026-10-08 14:30:00     14:45  0.3955  0.841853  0.1955  0.289126          tape  100.0000   True  245.159075
+94  kworb   1289316  BbY WOW - KAROL G, Judeline, rusowsky           5  2026-11-04 20:15:00     20:35  0.1285  0.957244  0.9860  0.883000          tape    0.8830   True    0.115967
+--- m1_projection quote
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                   19     4   56.140  207.329  0.012
+      jump_AFTER_decision    5     3  403.798  169.960  0.188
+      jump_before_decision  15     5 -144.365  366.555 -0.053
+      no_jump_day           11     4   93.795  105.608  0.105
+kworb dk0                   19     4   56.140  207.329  0.012
+      jump_before_decision  27     6  -29.006  445.768  0.024
+      no_jump_day            7     2  -27.127  111.834 -0.009
+        n  pnl_usd    pps
+feed                     
+fast   50  409.368  0.031
+kworb  53    0.007  0.016
+    feed  event_id                                  label  days_known    decision_time_utc jump_hhmm    jump   p_model     mid     price   exec_source  cost_usd    won     pnl_usd
+25  fast    778686           Dai Dai - Shakira, Burna Boy           6  2026-08-06 14:30:00     16:40  0.3650  0.667574  0.4650  0.510000  no_tape_fill  25.00000  False  -25.122500
+37  fast   1082041            Patient Zero - Taylor Swift           1  2026-09-26 14:30:00     17:20  0.3300  0.113576  0.0300  0.054500  no_tape_fill   2.00000  False   -2.018910
+38  fast   1082041  BbY WOW - KAROL G, Judeline, rusowsky           3  2026-09-28 14:30:00     16:25  0.1540  0.693903  0.4800  0.534277          tape  99.97920   True   86.685174
+41  fast   1121443                  Nicole Kidman - ADÉLA           5  2026-10-07 14:30:00     15:10  0.4855  0.112772  0.0045  0.101234          tape  38.73109   True  343.510808
+49  fast   1325776                 Housewife - Tate McRae           3  2026-11-09 14:30:00     14:35  0.1825  0.837398  0.7600  0.850000          tape   4.25000   True    0.743625
+--- m2_dynamics
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                   13     4  132.257  165.508  0.142
+      jump_AFTER_decision    5     1  -24.538  111.454 -0.032
+      jump_before_decision  11     5   74.803  319.418  0.032
+      no_jump_day           12     5   24.751  183.404  0.043
+kworb dk0                   13     4  132.257  165.508  0.142
+      jump_AFTER_decision    2     1  -25.062   25.883 -0.088
+      jump_before_decision  27     7  -47.329  489.944  0.020
+      no_jump_day            9     2  -31.389   83.038 -0.040
+        n  pnl_usd    pps
+feed                     
+fast   41  207.273  0.062
+kworb  51   28.477  0.036
+     feed  event_id                                  label  days_known    decision_time_utc jump_hhmm    jump   p_model    mid     price   exec_source  cost_usd    won    pnl_usd
+18   fast    778686           Dai Dai - Shakira, Burna Boy           6  2026-08-06 14:30:00     16:40  0.3650  0.629679  0.465  0.510000  no_tape_fill   25.0000  False -25.122500
+24   fast    887100                Earrings - Malcolm Todd           3  2026-08-24 14:30:00     14:45  0.3000  0.283587  0.375  0.098058          tape    9.8538  False  -9.942676
+25   fast    887100                    Loser - Tame Impala           3  2026-08-24 14:30:00     14:45  0.3000  0.425306  0.220  0.285000  no_tape_fill   25.0000   True  62.540548
+30   fast   1082041            Patient Zero - Taylor Swift           1  2026-09-26 14:30:00     17:20  0.3300  0.110412  0.030  0.054500  no_tape_fill    2.0000  False  -2.018910
+36   fast   1289315  BbY WOW - KAROL G, Judeline, rusowsky           3  2026-11-02 14:30:00     23:40  0.1650  0.399180  0.310  0.204959          tape   49.6000  False -49.994340
+84  kworb   1289315  BbY WOW - KAROL G, Judeline, rusowsky           3  2026-11-02 20:15:00     23:40  0.1650  0.392254  0.225  0.290000  no_tape_fill   25.0000  False -25.177500
+86  kworb   1289316  BbY WOW - KAROL G, Judeline, rusowsky           5  2026-11-04 20:15:00     20:35  0.1285  0.953692  0.986  0.883000          tape    0.8830   True   0.115967
+--- m2_dynamics quote
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                   13     4  132.257  165.508  0.142
+      jump_AFTER_decision    3     1   35.399   52.000  0.048
+      jump_before_decision  12     6   49.066  495.355  0.038
+      no_jump_day           12     4    0.305  271.204  0.008
+kworb dk0                   13     4  132.257  165.508  0.142
+      jump_AFTER_decision    1     0  -25.178   25.000 -0.292
+      jump_before_decision  26     7  -46.602  489.224  0.025
+      no_jump_day            9     2  -32.436   84.066 -0.041
+        n  pnl_usd    pps
+feed                     
+fast   40  217.027  0.063
+kworb  49   28.041  0.038
+     feed  event_id                                  label  days_known    decision_time_utc jump_hhmm   jump   p_model    mid   price   exec_source  cost_usd    won    pnl_usd
+19   fast    778686           Dai Dai - Shakira, Burna Boy           6  2026-08-06 14:30:00     16:40  0.365  0.629679  0.465  0.5100  no_tape_fill      25.0  False -25.122500
+25   fast    887100                    Loser - Tame Impala           3  2026-08-24 14:30:00     14:45  0.300  0.425306  0.220  0.2850  no_tape_fill      25.0   True  62.540548
+30   fast   1082041            Patient Zero - Taylor Swift           1  2026-09-26 14:30:00     17:20  0.330  0.110412  0.030  0.0545  no_tape_fill       2.0  False  -2.018910
+82  kworb   1289315  BbY WOW - KAROL G, Judeline, rusowsky           3  2026-11-02 20:15:00     23:40  0.165  0.392254  0.225  0.2900  no_tape_fill      25.0  False -25.177500
+--- baseline_rank_rule
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                    8     1  -41.491  108.406 -0.009
+      jump_AFTER_decision   11     5  139.324  218.189  0.142
+      jump_before_decision  12     5  -31.968  561.509 -0.060
+      no_jump_day            7     4  309.479   65.156  0.301
+kworb dk0                    8     1  -41.491  108.406 -0.009
+      jump_AFTER_decision    1     0   -3.133    3.102 -0.004
+      jump_before_decision  22    11   30.397  592.918  0.111
+      no_jump_day            7     3  354.818   65.510  0.265
+        n  pnl_usd    pps
+feed                     
+fast   38  375.343  0.076
+kworb  38  340.591  0.111
+     feed  event_id                                  label  days_known    decision_time_utc jump_hhmm    jump  p_model     mid     price   exec_source   cost_usd    won    pnl_usd
+5    fast    111963                 Last Christmas - Wham!           1  2025-12-20 14:30:00     18:05  0.1300    0.850  0.2550  0.308710          tape   4.349999   True   9.740909
+13   fast    365062                             SWIM - BTS           3  2026-04-13 14:30:00     15:25  0.1350    0.850  0.7450  0.756000  no_tape_fill  25.000000   True   8.068783
+16   fast    778686                  Petal - Ariana Grande           6  2026-08-06 14:30:00     16:40  0.3650    0.700  0.4700  0.515000  no_tape_fill  25.000000   True  23.422439
+19   fast    887100                    Loser - Tame Impala           1  2026-08-22 14:30:00     16:40  0.2400    0.700  0.2650  0.330000  no_tape_fill  25.000000   True  50.590076
+20   fast    887100                Earrings - Malcolm Todd           3  2026-08-24 14:30:00     14:45  0.3000    0.700  0.3750  0.098058          tape   9.853800  False  -9.942676
+25   fast   1082041              Cleveland! - Taylor Swift           2  2026-09-27 14:30:00     22:05  0.1900    0.700  0.0450  0.069500  no_tape_fill   2.000000  False  -2.018610
+26   fast   1082041  BbY WOW - KAROL G, Judeline, rusowsky           3  2026-09-28 14:30:00     16:25  0.1540    0.700  0.4800  0.534277          tape  99.979200   True  86.685174
+32   fast   1121443            Patient Zero - Taylor Swift           6  2026-10-08 14:30:00     14:45  0.3955    0.700  0.7640  0.243330          tape  19.802200  False -19.952037
+34   fast   1289316                    Ain't In LA - ADÉLA           5  2026-11-04 14:30:00     20:35  0.1285    0.054  0.0015  0.003500  no_tape_fill   3.101960  False  -3.132871
+35   fast   1289316               Stop The Wedding! - Ashe           5  2026-11-04 14:30:00     20:35  0.1285    0.054  0.0015  0.003500  no_tape_fill   3.101960  False  -3.132871
+36   fast   1325775                 Housewife - Tate McRae           1  2026-11-07 14:30:00     14:45  0.4800    0.850  0.8150  0.560000          tape   1.000000  False  -1.004400
+71  kworb   1289316                    Ain't In LA - ADÉLA           5  2026-11-04 20:15:00     20:35  0.1285    0.054  0.0015  0.003500  no_tape_fill   3.101960  False  -3.132871
+--- baseline_rank_rule quote
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                    8     1  -41.491  108.406 -0.009
+      jump_AFTER_decision    9     5  160.280  197.387  0.264
+      jump_before_decision  13     6  -28.303  577.509 -0.041
+      no_jump_day            7     4  309.479   65.156  0.301
+kworb dk0                    8     1  -41.491  108.406 -0.009
+      jump_AFTER_decision    1     0   -3.133    3.102 -0.004
+      jump_before_decision  23    11   15.397  607.918  0.068
+      no_jump_day            7     3  354.818   65.510  0.265
+        n  pnl_usd    pps
+feed                     
+fast   37  399.964  0.105
+kworb  39  325.591  0.086
+     feed  event_id                                  label  days_known    decision_time_utc jump_hhmm    jump  p_model     mid     price   exec_source   cost_usd    won    pnl_usd
+5    fast    111963                 Last Christmas - Wham!           1  2025-12-20 14:30:00     18:05  0.1300    0.850  0.2550  0.308710          tape   4.349999   True   9.740909
+13   fast    365062                             SWIM - BTS           3  2026-04-13 14:30:00     15:25  0.1350    0.850  0.7450  0.756000  no_tape_fill  25.000000   True   8.068783
+17   fast    778686                  Petal - Ariana Grande           6  2026-08-06 14:30:00     16:40  0.3650    0.700  0.4700  0.515000  no_tape_fill  25.000000   True  23.422439
+20   fast    887100                    Loser - Tame Impala           1  2026-08-22 14:30:00     16:40  0.2400    0.700  0.2650  0.330000  no_tape_fill  25.000000   True  50.590076
+21   fast    887100                Earrings - Malcolm Todd           3  2026-08-24 14:30:00     14:45  0.3000    0.700  0.3750  0.098058          tape   9.853800  False  -9.942676
+26   fast   1082041              Cleveland! - Taylor Swift           2  2026-09-27 14:30:00     22:05  0.1900    0.700  0.0450  0.069500  no_tape_fill   2.000000  False  -2.018610
+27   fast   1082041  BbY WOW - KAROL G, Judeline, rusowsky           3  2026-09-28 14:30:00     16:25  0.1540    0.700  0.4800  0.534277          tape  99.979200   True  86.685174
+34   fast   1289316                    Ain't In LA - ADÉLA           5  2026-11-04 14:30:00     20:35  0.1285    0.054  0.0015  0.003500  no_tape_fill   3.101960  False  -3.132871
+35   fast   1289316               Stop The Wedding! - Ashe           5  2026-11-04 14:30:00     20:35  0.1285    0.054  0.0015  0.003500  no_tape_fill   3.101960  False  -3.132871
+71  kworb   1289316                    Ain't In LA - ADÉLA           5  2026-11-04 20:15:00     20:35  0.1285    0.054  0.0015  0.003500  no_tape_fill   3.101960  False  -3.132871
+--- m3_market_blend
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                    1     1   22.104   45.100  0.329
+      jump_AFTER_decision    7     4  235.028  205.656  0.063
+      jump_before_decision   7     5   13.939  318.330  0.032
+      no_jump_day            6     6   54.630  266.050  0.255
+kworb dk0                    1     1   22.104   45.100  0.329
+      jump_AFTER_decision    2     2   10.205   25.883  0.201
+      jump_before_decision  16    13  145.690  447.150  0.050
+      no_jump_day            3     3   15.902   74.760  0.174
+        n  pnl_usd    pps
+feed                     
+fast   21  325.700  0.120
+kworb  22  193.901  0.094
+     feed  event_id                                  label  days_known    decision_time_utc jump_hhmm    jump   p_model     mid     price   exec_source  cost_usd    won     pnl_usd
+10   fast    887100                Earrings - Malcolm Todd           3  2026-08-24 14:30:00     14:45  0.3000  0.424039  0.3750  0.098058          tape    9.8538  False   -9.942676
+12   fast    966689                Earrings - Malcolm Todd           5  2026-09-09 14:30:00     16:35  0.1210  0.785637  0.7050  0.716000  no_tape_fill   25.0000   True    9.845201
+14   fast   1082041  BbY WOW - KAROL G, Judeline, rusowsky           2  2026-09-27 14:30:00     22:05  0.1900  0.868537  0.7750  0.786000  no_tape_fill   25.0000   True    6.753116
+15   fast   1121443                  Nicole Kidman - ADÉLA           6  2026-10-08 14:30:00     14:45  0.3955  0.583544  0.1955  0.289126          tape  100.0000   True  245.159075
+16   fast   1121443            Patient Zero - Taylor Swift           6  2026-10-08 14:30:00     14:45  0.3955  0.393190  0.7640  0.243330          tape   19.8022  False  -19.952037
+18   fast   1325775                 Housewife - Tate McRae           1  2026-11-07 14:30:00     14:45  0.4800  0.770175  0.8150  0.560000          tape    1.0000  False   -1.004400
+20   fast   1325776                 Housewife - Tate McRae           4  2026-11-10 14:30:00     16:45  0.2550  0.915570  0.8450  0.856000  no_tape_fill   25.0000   True    4.169607
+39  kworb   1289315                 Housewife - Tate McRae           3  2026-11-02 20:15:00     23:40  0.1650  0.786280  0.7000  0.711000  no_tape_fill   25.0000   True   10.089494
+40  kworb   1289316  BbY WOW - KAROL G, Judeline, rusowsky           5  2026-11-04 20:15:00     20:35  0.1285  0.990156  0.9860  0.883000          tape    0.8830   True    0.115967
+--- m3_market_blend quote
+                             n  wins  pnl_usd     cost    pps
+feed  cls                                                    
+fast  dk0                    1     1   22.104   45.100  0.329
+      jump_AFTER_decision    4     4  272.299  154.250  0.377
+      jump_before_decision   8     6 -127.522  266.797 -0.050
+      no_jump_day            3     3   25.680  150.000  0.182
+kworb dk0                    1     1   22.104   45.100  0.329
+      jump_AFTER_decision    1     1   10.089   25.000  0.287
+      jump_before_decision  15    12  144.847  443.000  0.043
+      no_jump_day            4     4   20.345  125.760  0.150
+        n  pnl_usd    pps
+feed                     
+fast   16  192.560  0.124
+kworb  21  197.385  0.088
+     feed  event_id                                  label  days_known    decision_time_utc jump_hhmm    jump   p_model     mid     price   exec_source  cost_usd   won     pnl_usd
+1    fast    103466     The Fate of Ophelia - Taylor Swift           4  2025-12-16 14:30:00     16:00  0.3200  0.800198  0.5150  0.560000  no_tape_fill     25.00  True   19.642857
+12   fast   1082041  BbY WOW - KAROL G, Judeline, rusowsky           2  2026-09-27 14:30:00     22:05  0.1900  0.868537  0.7750  0.786000  no_tape_fill     25.00  True    6.753116
+13   fast   1121443                  Nicole Kidman - ADÉLA           6  2026-10-08 14:30:00     14:45  0.3955  0.583544  0.1955  0.289126          tape    100.00  True  245.159075
+15   fast   1325776                 Housewife - Tate McRae           3  2026-11-09 14:30:00     14:35  0.1825  0.869213  0.7600  0.850000          tape      4.25  True    0.743625
+34  kworb   1289315                 Housewife - Tate McRae           3  2026-11-02 20:15:00     23:40  0.1650  0.786280  0.7000  0.711000  no_tape_fill     25.00  True   10.089494

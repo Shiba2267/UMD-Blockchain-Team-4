@@ -1,0 +1,65 @@
+{
+ "frozen_at_utc": "2026-12-08 02:05",
+ "scope": "Polymarket spotify_global weekly #1 and #2 song events",
+ "primary_conclusion": "NO TRADE. On 64 training events / 48 weeks no model is distinguishable from the market mid and no rule has a P&L distinguishable from zero; what the tape would fill is $30-240 per model per year.",
+ "candidate_rule": {
+  "label": "EXPLORATORY, UNPROVEN (training interval includes zero; primary trading cell has 4 trades in 4 weeks)",
+  "model": "m3_market_blend",
+  "model_call": {"function": "models/m3_market_blend/model.py::predict", "variant": "full", "lam": 10.0, "approx_policy": "keep"},
+  "parameters_fitted_on": "training events only (is_holdout False), resolution_time_utc < decision time, tracking week ended before the event's tracking Friday",
+  "markets": ["rank 1 (#1 song)", "rank 2 (#2 song)"],
+  "feed_for_verdict": "kworb",
+  "feed_reported_as_upper_bound_only": "fast",
+  "timing_for_verdict": "base (kworb: D+1 20:15 UTC for days_known 1..6; days_known 0: Saturday 12:00 UTC)",
+  "timing_sensitivity": "late (kworb D+2 02:00 UTC, fast 17:00 UTC)",
+  "decision_times": "every grid row, days_known 0..6",
+  "rule": {
+   "threshold": 0.05,
+   "trigger_on": "quote",
+   "side": "yes",
+   "stake_usd": 100.0,
+   "participation": 0.25,
+   "net_of_fee": false,
+   "allow_no_tape_fill": false,
+   "no_tape_fill_cap_usd": 25.0,
+   "fallback_min_mid": 0.05,
+   "after_first_print_fill": false,
+   "require_coherent": true,
+   "days_known": null,
+   "feeds": null,
+   "min_price": 0.0,
+   "max_price": 1.0,
+   "one_position_per": "market"
+  },
+  "rule_is": "backtest.evaluate.PRIMARY_RULE = Rule() with all defaults",
+  "fees": "taker fee shares*0.01*p*(1-p) on fee-flagged events, charged by the harness in P&L",
+  "holding": "to resolution; no exits",
+  "caps": "max $100 cost per market per event per feed; fills = 25% of each later taker fill inside the limit p_model-0.05 during 60 minutes after the decision; no print, no trade; no event or weekly cap beyond that (never binding in training: total stake $118 in 48 weeks)"
+ },
+ "holdout_run": {
+  "unlock": "I_AM_THE_FROZEN_HOLDOUT_RUN",
+  "events": "all is_holdout spotify_global events that are resolved when the run starts",
+  "evaluate_calls_in_order": [
+   {"n": 1, "model": "m3_market_blend", "timing": "base", "rule": "PRIMARY_RULE", "role": "VERDICT (kworb trading cell + pooled forecast cell); fast = upper bound"},
+   {"n": 2, "model": "m3_market_blend", "timing": "late", "rule": "PRIMARY_RULE", "role": "timing sensitivity, reported, also used in the support test"},
+   {"n": 3, "model": "m1_projection", "timing": "base", "rule": "PRIMARY_RULE", "role": "reference only, not in the verdict"},
+   {"n": 4, "model": "m2_dynamics", "timing": "base", "rule": "PRIMARY_RULE", "role": "reference only, not in the verdict"},
+   {"n": 5, "model": "baseline_mid (p_model = mid)", "timing": "base", "rule": "PRIMARY_RULE", "role": "sanity: zero difference, zero trades"}
+  ],
+  "no_other_calls": true,
+  "seed": 20261206,
+  "n_boot": 2000
+ },
+ "verdict_criteria": {
+  "D": "log loss(m3) - log loss(mid), coherent rows, both feeds pooled, base timing; per tracking week and overall",
+  "PNL": "kworb feed, base timing, PRIMARY_RULE: total P&L in dollars net of fees",
+  "candidate_supported": "ALL of: D < 0 overall; D < 0 in every scored week; PNL > 0 with at least 3 positions in at least 2 weeks; PNL still > 0 without the largest market; kworb late-timing P&L >= 0",
+  "candidate_contradicted": "ANY of: D > 0 overall with D > 0 in at least 2 weeks; PNL < 0 with at least 3 positions",
+  "candidate_inconclusive": "everything else, including fewer than 3 kworb positions (the expected case: 4 positions in 48 training weeks)",
+  "primary_conclusion_contradicted": "only if candidate_supported",
+  "primary_conclusion_stands": "otherwise (stands, not proven: 3 weeks cannot prove efficiency either)",
+  "statistical_note": "with 3 scored weeks no interval is printed (harness needs >= 10 weeks) and the smallest possible two-sided sign-flip p is 0.25; no holdout result can be called significant"
+ },
+ "comparisons_before_freeze": {"comparisons_log_rows": 356, "v2_evaluate_calls": 144, "v2_intervals": 36660, "holdout_rows": 0},
+ "code_hashes_file": "strategy/report/_hashes_at_freeze.json"
+}

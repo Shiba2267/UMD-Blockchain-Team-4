@@ -1,0 +1,3 @@
+DONE m1_projection_base 6 events 677 rows 5 trades warnings []
+DONE m2_dynamics_base 6 events 677 rows 6 trades warnings []
+DONE baseline_mid_base 6 events 677 rows 0 trades warnings []

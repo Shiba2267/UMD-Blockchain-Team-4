@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, r"C:/Users/Sheam/Blockchain Project/UMD-Blockchain-Team-4/strategy")
+import pandas as pd, numpy as np
+pd.set_option("display.width",250); pd.set_option("display.max_columns",60); pd.set_option("display.max_rows",200)
+from backtest import data, pit, grid
+ev = data.load_events()
+print(ev[["event_id","rank","title_date","tracking_week_fri","tracking_week_thu","first_price_time_utc","resolution_time_utc","other_won","late_chart_flag","other_cause","n_named_markets","fee_regime"]].sort_values("tracking_week_fri").to_string())
+g = grid.load_grid()
+print(g.shape); print(g.dtypes)
+print(g.groupby(["feed","days_known"]).agg(n=("market_id","size"),ev=("event_id","nunique"),coh=("coherent","mean")))
+t = pd.Timestamp("2026-06-01 12:00")
+h = pit.daily_history(t, "fast")
+print(h.dtypes); print(h.head(5).to_string())
+print(h.flag.value_counts())
+print(h.groupby("stream_date").size().describe())
+print(h.stream_date.min(), h.stream_date.max())
+w = pit.weekly_history(t); print(w.dtypes); print(w.tail(3).to_string())
+e = ev.sort_values("tracking_week_fri").iloc[30]
+sk = pit.streams_known(e.event_id, e.tracking_week_fri+pd.Timedelta(days=3,hours=14,minutes=30), "fast")
+print(sk.head(30).to_string()); print(sk.flag.value_counts()); print(sk[sk.is_listed].to_string())
+out = data.load_outcomes(); print(out.head().to_string())
+mk = data.load_markets(); print(mk[mk.event_id==e.event_id][["market_id","label","song_key","tradable_from_utc","won"]].to_string())

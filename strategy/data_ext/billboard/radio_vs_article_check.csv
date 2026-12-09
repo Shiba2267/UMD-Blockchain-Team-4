@@ -1,0 +1,59 @@
+﻿chart_date,tracking_week_thu,song,billboard_airplay_audience_m,billboard_airplay_pct,kworb_aud_thu-1,kworb_aud_thu+0,kworb_n_name_matches_thu,kworb_pos_thu,kworb_aud_thu+1,kworb_aud_thu+2,kworb_aud_thu+3,kworb_aud_thu_prev_week,ratio_bb_over_kworb_thu-1,ratio_bb_over_kworb_thu+0,ratio_bb_over_kworb_thu+1,ratio_bb_over_kworb_thu+2,ratio_bb_over_kworb_thu+3,kworb_pct_thu_vs_prev_thu,source,quality
+2025-10-04,2025-09-25,Golden,33.9,11.0,,,0,,,,,,,,,,,,radio_daily.parquet x article_components.csv,song_not_on_kworb_page_that_day
+2025-10-11,2025-10-02,Golden,38.3,13.0,40.36,40.57,1,11.0,41.01,41.72,42.61,,0.949,0.944,0.934,0.918,0.899,,radio_daily.parquet x article_components.csv,ok
+2025-10-18,2025-10-09,The Fate Of Ophelia,38.5,,31.15,36.3,1,16.0,42.1,42.1,39.23,,1.236,1.061,0.914,0.914,0.981,,radio_daily.parquet x article_components.csv,ok
+2025-10-25,2025-10-16,The Fate Of Ophelia,42.2,10.0,41.96,45.2,1,8.0,46.48,47.84,49.3,36.3,1.006,0.934,0.908,0.882,0.856,24.5,radio_daily.parquet x article_components.csv,ok
+2025-11-01,2025-10-23,The Fate Of Ophelia,49.4,17.0,52.32,53.49,1,5.0,55.42,56.35,57.13,45.2,0.944,0.924,0.891,0.877,0.865,18.3,radio_daily.parquet x article_components.csv,ok
+2025-11-08,2025-10-30,The Fate Of Ophelia,54.5,10.0,59.75,60.42,1,5.0,61.57,62.22,63.34,53.49,0.912,0.902,0.885,0.876,0.86,13.0,radio_daily.parquet x article_components.csv,ok
+2025-11-15,2025-11-06,The Fate Of Ophelia,59.2,9.0,65.79,66.65,1,5.0,67.28,67.88,67.87,60.42,0.9,0.888,0.88,0.872,0.872,10.3,radio_daily.parquet x article_components.csv,ok
+2025-11-22,2025-11-13,The Fate Of Ophelia,62.2,5.0,68.92,69.55,1,4.0,69.99,70.56,70.99,66.65,0.902,0.894,0.889,0.882,0.876,4.4,radio_daily.parquet x article_components.csv,ok
+2025-11-29,2025-11-20,The Fate Of Ophelia,62.8,1.0,71.32,71.25,1,3.0,71.13,70.96,71.27,69.55,0.881,0.881,0.883,0.885,0.881,2.4,radio_daily.parquet x article_components.csv,ok
+2025-12-06,2025-11-27,The Fate Of Ophelia,62.1,-1.0,71.65,70.71,1,2.0,70.66,70.46,69.61,71.25,0.867,0.878,0.879,0.881,0.892,-0.8,radio_daily.parquet x article_components.csv,ok
+2025-12-13,2025-12-04,All I Want For Christmas Is You,22.4,37.0,,,0,,,,,,,,,,,,radio_daily.parquet x article_components.csv,song_not_on_kworb_page_that_day
+2025-12-20,2025-12-11,All I Want For Christmas Is You,22.6,1.0,,,0,,,,,,,,,,,,radio_daily.parquet x article_components.csv,song_not_on_kworb_page_that_day
+2025-12-27,2025-12-18,All I Want For Christmas Is You,28.0,24.0,,,0,,,,,,,,,,,,radio_daily.parquet x article_components.csv,song_not_on_kworb_page_that_day
+2026-01-03,2025-12-25,All I Want For Christmas Is You,38.3,37.0,,,0,,,,,,,,,,,,radio_daily.parquet x article_components.csv,song_not_on_kworb_page_that_day
+2026-01-10,2026-01-01,The Fate Of Ophelia,60.7,12.0,66.23,67.23,1,3.0,68.97,69.32,70.18,63.19,0.917,0.903,0.88,0.876,0.865,6.4,radio_daily.parquet x article_components.csv,ok
+2026-01-17,2026-01-08,The Fate Of Ophelia,62.1,2.0,69.37,70.11,1,3.0,67.95,67.36,66.93,67.23,0.895,0.886,0.914,0.922,0.928,4.3,radio_daily.parquet x article_components.csv,ok
+2026-01-24,2026-01-15,I Just Might,32.6,,25.08,29.65,1,26.0,34.57,30.31,33.05,,1.3,1.099,0.943,1.076,0.986,,radio_daily.parquet x article_components.csv,ok
+2026-01-31,2026-01-22,I Just Might,40.8,,40.39,42.55,1,13.0,44.22,45.73,47.09,29.65,1.01,0.959,0.923,0.892,0.866,43.5,radio_daily.parquet x article_components.csv,ok
+2026-02-07,2026-01-29,Aperture,27.1,,20.24,24.78,1,40.0,27.97,24.6,25.81,,1.339,1.094,0.969,1.102,1.05,,radio_daily.parquet x article_components.csv,ok
+2026-02-14,2026-02-05,Choosin' Texas,34.4,8.0,43.47,44.17,1,8.0,45.07,45.79,46.49,41.76,0.791,0.779,0.763,0.751,0.74,5.8,radio_daily.parquet x article_components.csv,ok
+2026-02-21,2026-02-12,DTMF,5.3,56.0,,,0,,,,,,,,,,,,radio_daily.parquet x article_components.csv,song_not_on_kworb_page_that_day
+2026-02-28,2026-02-19,Opalite,58.9,17.0,65.93,67.09,1,3.0,67.87,68.42,68.97,56.69,0.893,0.878,0.868,0.861,0.854,18.3,radio_daily.parquet x article_components.csv,ok
+2026-03-07,2026-02-26,Choosin' Texas,41.8,5.0,52.36,52.65,1,8.0,55.79,55.71,56.1,50.77,0.798,0.794,0.749,0.75,0.745,3.7,radio_daily.parquet x article_components.csv,ok
+2026-03-14,2026-03-05,I Just Might,72.5,6.0,79.03,79.16,1,1.0,80.11,80.8,81.53,74.72,0.917,0.916,0.905,0.897,0.889,5.9,radio_daily.parquet x article_components.csv,ok
+2026-03-21,2026-03-12,Choosin' Texas,44.7,1.0,59.07,59.14,1,5.0,59.48,59.65,59.55,58.13,0.757,0.756,0.752,0.749,0.751,1.7,radio_daily.parquet x article_components.csv,ok
+2026-03-28,2026-03-19,Choosin' Texas,43.6,-3.0,58.77,58.74,1,5.0,58.42,58.42,58.36,59.14,0.742,0.742,0.746,0.746,0.747,-0.7,radio_daily.parquet x article_components.csv,ok
+2026-04-04,2026-03-26,Swim,25.8,,17.67,20.53,1,31.0,22.96,19.08,18.96,,1.46,1.257,1.124,1.352,1.361,,radio_daily.parquet x article_components.csv,ok
+2026-04-11,2026-04-02,Choosin' Texas,43.2,0.0,58.78,58.92,1,4.0,59.11,59.11,59.11,58.32,0.735,0.733,0.731,0.731,0.731,1.0,radio_daily.parquet x article_components.csv,ok
+2026-04-18,2026-04-09,Choosin' Texas,42.4,-2.0,14.71,14.85,1,50.0,14.98,15.22,15.37,58.92,2.882,2.855,2.83,2.786,2.759,-74.8,radio_daily.parquet x article_components.csv,ok
+2026-04-25,2026-04-16,Choosin' Texas,42.5,0.0,15.72,15.92,1,46.0,16.03,16.02,16.22,14.85,2.704,2.67,2.651,2.653,2.62,7.2,radio_daily.parquet x article_components.csv,ok
+2026-05-02,2026-04-23,Drop Dead,23.8,,19.46,22.76,1,27.0,25.99,22.15,22.58,,1.223,1.046,0.916,1.074,1.054,,radio_daily.parquet x article_components.csv,ok
+2026-05-09,2026-04-30,Choosin' Texas,44.7,1.0,19.16,19.53,1,37.0,19.85,20.23,20.73,17.07,2.333,2.289,2.252,2.21,2.156,14.4,radio_daily.parquet x article_components.csv,ok
+2026-05-16,2026-05-07,Choosin' Texas,47.8,7.0,21.91,22.39,1,30.0,22.78,22.95,23.14,19.53,2.182,2.135,2.098,2.083,2.066,14.6,radio_daily.parquet x article_components.csv,ok
+2026-05-23,2026-05-14,Choosin' Texas,48.1,1.0,24.18,24.18,1,25.0,24.56,24.88,25.14,22.39,1.989,1.989,1.958,1.933,1.913,8.0,radio_daily.parquet x article_components.csv,ok
+2026-05-30,2026-05-21,Janice STFU,2.1,,,,0,,,,,,,,,,,,radio_daily.parquet x article_components.csv,song_not_on_kworb_page_that_day
+2026-06-06,2026-05-28,Janice STFU,7.3,240.0,2.85,7.9,1,70.0,7.9,9.17,10.02,,2.561,0.924,0.924,0.796,0.729,,radio_daily.parquet x article_components.csv,ok
+2026-06-13,2026-06-04,Hate That I Made You Love Me,18.9,,11.48,13.5,1,54.0,19.24,15.34,15.43,,1.646,1.4,0.982,1.232,1.225,,radio_daily.parquet x article_components.csv,ok
+2026-06-20,2026-06-11,"I Knew It, I Knew You",46.7,,43.91,49.53,1,5.0,55.58,42.0,41.52,,1.064,0.943,0.84,1.112,1.125,,radio_daily.parquet x article_components.csv,ok
+2026-06-27,2026-06-18,"I Knew It, I Knew You",40.1,-14.0,46.44,48.01,1,6.0,49.03,50.35,51.5,49.53,0.863,0.835,0.818,0.796,0.779,-3.1,radio_daily.parquet x article_components.csv,ok
+2026-07-04,2026-06-25,Choosin' Texas,48.2,0.0,31.31,31.3,1,18.0,31.3,31.57,31.63,30.41,1.539,1.54,1.54,1.527,1.524,2.9,radio_daily.parquet x article_components.csv,ok
+2026-07-11,2026-07-02,Choosin' Texas,49.7,3.0,32.11,32.42,1,18.0,32.54,32.65,32.72,31.3,1.548,1.533,1.527,1.522,1.519,3.6,radio_daily.parquet x article_components.csv,ok
+2026-07-18,2026-07-09,Choosin' Texas,50.8,2.0,33.17,33.52,1,17.0,34.05,34.47,34.84,32.42,1.532,1.516,1.492,1.474,1.458,3.4,radio_daily.parquet x article_components.csv,ok
+2026-07-25,2026-07-16,Choosin' Texas,51.0,1.0,35.52,35.61,1,16.0,35.48,35.16,35.26,33.52,1.436,1.432,1.437,1.451,1.446,6.2,radio_daily.parquet x article_components.csv,ok
+2026-08-01,2026-07-23,Choosin' Texas,51.9,2.0,35.61,35.73,1,15.0,35.92,36.31,36.54,35.61,1.457,1.453,1.445,1.429,1.42,0.3,radio_daily.parquet x article_components.csv,ok
+2026-08-08,2026-07-30,Choosin' Texas,52.3,1.0,36.75,36.69,1,14.0,36.88,36.83,36.87,35.73,1.423,1.425,1.418,1.42,1.418,2.7,radio_daily.parquet x article_components.csv,ok
+2026-08-15,2026-08-06,Choosin' Texas,54.5,4.0,37.9,38.52,1,13.0,38.88,,39.88,36.69,1.438,1.415,1.402,,1.367,5.0,radio_daily.parquet x article_components.csv,ok
+2026-08-22,2026-08-13,Choosin' Texas,54.6,0.0,40.37,40.43,1,12.0,40.74,41.03,40.91,38.52,1.352,1.35,1.34,1.331,1.335,5.0,radio_daily.parquet x article_components.csv,ok
+2026-08-29,2026-08-20,Choosin' Texas,55.7,2.0,41.55,41.64,1,12.0,42.1,42.51,42.83,40.43,1.341,1.338,1.323,1.31,1.3,3.0,radio_daily.parquet x article_components.csv,ok
+2026-09-05,2026-08-27,Choosin' Texas,56.8,2.0,43.76,43.88,1,9.0,43.93,43.92,44.23,41.64,1.298,1.294,1.293,1.293,1.284,5.4,radio_daily.parquet x article_components.csv,ok
+2026-09-12,2026-09-03,Choosin' Texas,58.1,2.0,44.34,44.5,1,8.0,44.76,44.72,44.5,43.88,1.31,1.306,1.298,1.299,1.306,1.4,radio_daily.parquet x article_components.csv,ok
+2026-09-19,2026-09-10,Choosin' Texas,56.9,-2.0,44.63,44.84,1,8.0,44.81,45.05,45.38,44.5,1.275,1.269,1.27,1.263,1.254,0.8,radio_daily.parquet x article_components.csv,ok
+2026-09-26,2026-09-17,Choosin' Texas,58.3,2.0,45.48,45.13,1,7.0,45.32,45.12,45.07,44.84,1.282,1.292,1.286,1.292,1.294,0.6,radio_daily.parquet x article_components.csv,ok
+2026-10-03,2026-09-24,Choosin' Texas,57.9,-1.0,44.78,45.03,1,6.0,44.94,45.25,45.09,45.13,1.293,1.286,1.288,1.28,1.284,-0.2,radio_daily.parquet x article_components.csv,ok
+2026-10-10,2026-10-01,Patient Zero,28.5,,24.49,27.68,1,23.0,31.14,23.05,23.96,,1.164,1.03,0.915,1.236,1.189,,radio_daily.parquet x article_components.csv,ok
+2026-10-17,2026-10-08,Patient Zero,26.1,-9.0,27.4,28.69,1,20.0,29.37,29.79,30.37,27.68,0.953,0.91,0.889,0.876,0.859,3.6,radio_daily.parquet x article_components.csv,ok
+2026-10-24,2026-10-15,Patient Zero,28.2,8.0,31.46,31.45,1,16.0,31.97,31.68,31.97,28.69,0.896,0.897,0.882,0.89,0.882,9.6,radio_daily.parquet x article_components.csv,ok
+2026-10-31,2026-10-22,Choosin' Texas,58.6,0.0,46.34,46.26,1,6.0,46.5,46.4,46.54,45.53,1.265,1.267,1.26,1.263,1.259,1.6,radio_daily.parquet x article_components.csv,ok
+2026-11-07,2026-10-29,Choosin' Texas,57.8,-1.0,46.34,46.24,1,7.0,46.34,46.03,45.51,46.26,1.247,1.25,1.247,1.256,1.27,-0.0,radio_daily.parquet x article_components.csv,ok

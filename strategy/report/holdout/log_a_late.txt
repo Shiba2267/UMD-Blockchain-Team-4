@@ -1,0 +1,3 @@
+holdout events 8 resolved 6 [1380702, 1380701, 1434539, 1434540, 1469979, 1469996]
+holdout grid rows 866 resolved+tradable 677
+m3_market_blend late: 677 rows, 6 events, grid rows 677, matched 677, 96 s

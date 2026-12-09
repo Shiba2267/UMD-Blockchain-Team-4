@@ -1,0 +1,16 @@
+model,timing,comparison,n_rows,n_weeks,logloss_diff,lo,hi,p_value,median_hours_later
+m3_market_blend,base,model(fast time) - mid(kworb time),184,3,0.017655237476773777,,,0.5,5.75
+m3_market_blend,base,mid(fast time) - mid(kworb time),184,3,0.04285826361876994,,,0.25,5.75
+m3_market_blend,base,"model(fast time) - mid(fast time), same rows",184,3,-0.02520302614199616,,,0.25,5.75
+m3_market_blend,late,model(fast time) - mid(kworb time),194,3,-0.007276400505475003,,,0.75,9.0
+m3_market_blend,late,mid(fast time) - mid(kworb time),194,3,-0.00046025490705296497,,,1.0,9.0
+m3_market_blend,late,"model(fast time) - mid(fast time), same rows",194,3,-0.006816145598422037,,,0.25,9.0
+m1_projection,base,model(fast time) - mid(kworb time),184,3,0.003545268829067725,,,1.0,5.75
+m1_projection,base,mid(fast time) - mid(kworb time),184,3,0.04285826361876994,,,0.25,5.75
+m1_projection,base,"model(fast time) - mid(fast time), same rows",184,3,-0.03931299478970222,,,0.5,5.75
+m2_dynamics,base,model(fast time) - mid(kworb time),184,3,0.005861442360457364,,,0.75,5.75
+m2_dynamics,base,mid(fast time) - mid(kworb time),184,3,0.04285826361876994,,,0.25,5.75
+m2_dynamics,base,"model(fast time) - mid(fast time), same rows",184,3,-0.03699682125831257,,,0.75,5.75
+baseline_mid,base,model(fast time) - mid(kworb time),184,3,0.04285826361876994,,,0.25,5.75
+baseline_mid,base,mid(fast time) - mid(kworb time),184,3,0.04285826361876994,,,0.25,5.75
+baseline_mid,base,"model(fast time) - mid(fast time), same rows",184,3,0.0,,,,5.75

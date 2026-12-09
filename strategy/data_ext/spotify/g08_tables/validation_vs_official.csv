@@ -1,0 +1,12 @@
+flag,src_grp,n,exact,within_0p5pct,within_2pct,within_5pct,within_10pct,median_abs_rel_err,p90_abs_rel_err,max_abs_rel_err,source
+derived_approx,ALL,8807.0,0.0,646.0,2496.0,5340.0,7837.0,0.03868560887640759,0.10355157118891384,0.5387687927801303,us_daily_reconstructed_free.parquet vs spotify/official/raw
+derived_approx,weekly_residual_equal,7009.0,0.0,513.0,2020.0,4318.0,6304.0,0.03779538928389277,0.10036375615645815,0.5387687927801303,us_daily_reconstructed_free.parquet vs spotify/official/raw
+derived_approx,weekly_residual_interp,1798.0,0.0,133.0,476.0,1022.0,1533.0,0.04285481309632945,0.11804661352816832,0.37956568173727306,us_daily_reconstructed_free.parquet vs spotify/official/raw
+derived_exact,ALL,94.0,94.0,94.0,94.0,94.0,94.0,0.0,0.0,0.0,us_daily_reconstructed_free.parquet vs spotify/official/raw
+derived_exact,chart_7day_change,85.0,85.0,85.0,85.0,85.0,85.0,0.0,0.0,0.0,us_daily_reconstructed_free.parquet vs spotify/official/raw
+derived_exact,weekly_minus_6,9.0,9.0,9.0,9.0,9.0,9.0,0.0,0.0,0.0,us_daily_reconstructed_free.parquet vs spotify/official/raw
+observed,ALL,8248.0,8242.0,8244.0,8244.0,8244.0,8244.0,0.0,0.0,0.6725024294506583,us_daily_reconstructed_free.parquet vs spotify/official/raw
+observed,kworb_live_track_page,4214.0,4211.0,4211.0,4211.0,4211.0,4211.0,0.0,0.0,0.6725024294506583,us_daily_reconstructed_free.parquet vs spotify/official/raw
+observed,kworb_live_us_daily,182.0,182.0,182.0,182.0,182.0,182.0,0.0,0.0,0.0,us_daily_reconstructed_free.parquet vs spotify/official/raw
+observed,team_spotify_daily_csv,2743.0,2741.0,2743.0,2743.0,2743.0,2743.0,0.0,0.0,0.0007869706165250875,us_daily_reconstructed_free.parquet vs spotify/official/raw
+observed,wayback_kworb_us_daily,1109.0,1108.0,1108.0,1108.0,1108.0,1108.0,0.0,0.0,0.4342965965303765,us_daily_reconstructed_free.parquet vs spotify/official/raw

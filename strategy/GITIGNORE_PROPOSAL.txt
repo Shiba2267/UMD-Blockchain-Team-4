@@ -1,0 +1,95 @@
+# GITIGNORE_PROPOSAL.txt
+#
+# PROPOSAL ONLY. This is not a .gitignore and nothing reads it. No .gitignore was created and git was not run.
+# To adopt it, review the list, then copy the pattern lines into strategy/.gitignore.
+#
+# Sizes measured 2026-12-08 UTC by report/build/folder_sizes.py (os.walk over strategy/).
+# strategy/ total: 2,326 MB in 50,427 files. data_ext/ alone: 2,289 MB in 49,564 files.
+# The patterns below remove about 2,186 MB and 49,400 files, leaving about 140 MB. All of it is re-downloadable or re-buildable
+# with scripts/gapfill/ (see the README.md of each data_ext/ subfolder), except where a note says otherwise.
+# Paths are relative to strategy/.
+
+# ---------------------------------------------------------------------------------------------------------
+# 1. Raw downloads (HTML pages, JSON responses, Wayback captures)                    size MB    files
+# ---------------------------------------------------------------------------------------------------------
+data_ext/spotify/raw/                                                            #    452.5    2,546
+data_ext/billboard/raw/                                                          #    441.0    1,206   (out of scope family)
+data_ext/spotify/raw_kworb/                                                      #    244.1    1,524   NOTE 1
+data_ext/holiday/raw/                                                            #    243.8    1,046
+data_ext/calendar/raw/                                                           #    110.0    1,221
+data_ext/pm/raw/                                                                 #    105.9    2,964
+data_ext/apple/raw/                                                              #     77.3    1,546   (out of scope family)
+data_ext/kalshi/raw/                                                             #     23.0   18,734   (out of scope family)
+data_ext/live/raw_probe/                                                         #      9.3       16
+data_ext/spotify/official/raw/                                                   #      5.5      194   NOTE 2
+data_ext/live/raw/                                                               #      1.2       39
+data_ext/xwalk/raw/                                                              #      0.2        3
+
+# ---------------------------------------------------------------------------------------------------------
+# 2. Interim and working files (parsed caches, candidate tables, backups)
+# ---------------------------------------------------------------------------------------------------------
+data_ext/spotify/interim/                                                        #     52.5   17,414
+data_ext/xwalk/work/                                                             #      9.4       15
+data_ext/spotify/_backup_20261201_build/                                         #      8.6       36
+
+# ---------------------------------------------------------------------------------------------------------
+# 3. Probe folders of the audit phase (raw captures used once by reports 03, 07-10)
+# ---------------------------------------------------------------------------------------------------------
+data_ext/probe_spotify/                                                          #     44.3      243
+data_ext/probe_billboard/                                                        #     35.5      163
+data_ext/probe_polymarket/                                                       #     17.0       38
+data_ext/probe_top_traders/                                                      #     14.8      185
+data_ext/probe_leading/                                                          #     13.0       46
+
+# ---------------------------------------------------------------------------------------------------------
+# 4. Large derived files that the gapfill scripts rebuild (decide per file; listed because of GitHub's
+#    100 MB per-file limit and repository size)
+# ---------------------------------------------------------------------------------------------------------
+data_ext/pm/prices_1m/                                                           #    183.5        5   1-minute mids; rebuilt by g09_a/g09_b
+data_ext/derived/                                                                #     30.3        4
+data_ext/tape_all.parquet                                                        #     12.6        1   superseded by pm/tape_all_roles.parquet
+data_ext/tape_enriched.parquet                                                   #     19.1        1   superseded
+data_ext/tape_enriched_roles.parquet                                             #     19.8        1   superseded
+data_ext/03_taker_flags.parquet                                                  #      7.1        1
+data_ext/03_wallet_leaderboard.csv                                               #      3.3        1   contains wallet addresses
+
+# ---------------------------------------------------------------------------------------------------------
+# 5. Generated clutter
+# ---------------------------------------------------------------------------------------------------------
+**/__pycache__/                                                                  #      0.9       75
+**/logs/                                                                         #      0.9      102   run logs under data_ext/*/logs and review/resolution/logs; NOTE 3
+data_ext/live/collector.log
+data_ext/live/state/
+report/build/sizes.json
+report/build/build_log.txt
+
+# ---------------------------------------------------------------------------------------------------------
+# 6. Secrets (never commit, never print)
+# ---------------------------------------------------------------------------------------------------------
+*token*.txt
+.env
+# A charts.spotify.com token file exists OUTSIDE this repository (one directory above it). It is not under
+# strategy/ and must stay out of the repo. Its contents were not read for this proposal.
+
+# ---------------------------------------------------------------------------------------------------------
+# KEEP IN GIT (do not ignore): small, and the report's numbers depend on them
+# ---------------------------------------------------------------------------------------------------------
+#   audit/ (10 MB)            backtest/ incl. backtest/out/ (2.8 MB)     models/ (14.7 MB)
+#   review/ (6.6 MB)          report/ incl. figures, tables, holdout     scripts/, collectors/
+#   data_ext/pm/*.csv, *.parquet except prices_1m/ (about 38 MB: event_master, market_master, markets_all,
+#       prices_10m_all, tape_all_roles, resolutions)
+#   data_ext/spotify/*.parquet, *.csv, g0*_tables/ (about 18 MB: the daily panels and the weekly Top 200)
+#   data_ext/xwalk/*.csv      data_ext/history/ (1.5 MB)     data_ext/holiday/*.parquet, *.csv (11.6 MB)
+#   data_ext/calendar/*.csv   data_ext/live/books/, publication_log.csv   every README.md
+#
+# NOTE 1  data_ext/spotify/raw_kworb/ holds kworb track pages for a ROLLING 31-day window. Pages for stream days
+#         2026-10-30..11-03 are no longer on the live site and cannot be downloaded again. Ignore the folder in
+#         git, but back it up elsewhere (zip to shared storage) before deleting anything.
+# NOTE 2  data_ext/spotify/official/raw/ was pulled with a personal token; the files are small but can only be
+#         re-pulled with a fresh token. Same advice: keep out of git, keep a backup.
+# NOTE 3  review/resolution/logs/tests_final.log is cited by the report as evidence that the 12 tests passed.
+#         If **/logs/ is adopted, add an exception line:  !review/resolution/logs/
+# NOTE 4  The backtest reads the 1-minute mids (data_ext/pm/prices_1m/spotify_global.parquet) when building the
+#         decision grid. If prices_1m/ is ignored, a fresh clone must run g09_a_pull_1m.py and
+#         g09_b_build_1m.py before stage 2, or the grid falls back to the 10-minute series and numbers move.
+# NOTE 5  Wayback captures under */raw/ are re-downloadable in principle, but only at 5 s spacing (hours).

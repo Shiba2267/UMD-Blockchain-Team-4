@@ -1,0 +1,4 @@
+family,chart_rank,kalshi_events,kalshi_weeks,first_week_thu,last_week_thu,weeks_matched_to_polymarket,weeks_predating_polymarket,predating_settled_with_listed_winner,predating_with_volume,pm_first_week_thu
+billboard_hot100,1.0,199,199,2022-02-03,2026-12-03,46,151,148,150,2026-01-08
+billboard_hot100,2.0,82,82,2025-05-15,2026-12-03,22,48,47,48,2026-04-16
+spotify_us,1.0,72,72,2025-01-30,2026-07-02,27,44,37,32,2025-12-18

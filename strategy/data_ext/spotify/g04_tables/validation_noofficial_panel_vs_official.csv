@@ -1,0 +1,9 @@
+flag,method,n_cells,n_exact,agreement_rate,within_0_1pct,within_1pct,within_5pct,median_abs_rel,p90_abs_rel,max_abs_rel
+derived_approx,weekly_remainder_spread_by_interpolation_x_market_day_factor,133.0,0.0,0.0,6.0,80.0,125.0,0.008643154529903637,0.03356511312998797,0.7285389175869788
+derived_exact,derived_7day_total,76.0,76.0,1.0,76.0,76.0,76.0,0.0,0.0,0.0
+derived_exact,kworb_7day_total_minus_6_days,216.0,215.0,0.9953703703703703,215.0,215.0,215.0,0.0,0.0,0.7200065483478877
+derived_exact,kworb_total_difference_minus_known_days,50.0,50.0,1.0,50.0,50.0,50.0,0.0,0.0,0.0
+derived_exact,next_day_page_minus_change,1714.0,1714.0,1.0,1714.0,1714.0,1714.0,0.0,0.0,0.0
+derived_exact,next_week_page_minus_7day_change,751.0,751.0,1.0,751.0,751.0,751.0,0.0,0.0,0.0
+derived_exact,weekly_total_minus_6_days,227.0,227.0,1.0,227.0,227.0,227.0,0.0,0.0,0.0
+observed,observed,13603.0,13588.0,0.9988973020657208,13599.0,13602.0,13602.0,0.0,0.0,0.35354272294411276

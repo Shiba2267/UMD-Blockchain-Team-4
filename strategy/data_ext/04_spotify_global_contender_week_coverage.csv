@@ -1,0 +1,535 @@
+market_id,rank,thu,label,won,last,vol,days_present,days_window
+683177,1,2025-11-20,The Fate of Ophelia by Taylor Swift,1.0,1.0,17112.25,7,7
+683179,1,2025-11-20,Man I Need by Olivia Dean,0.0,0.0,7228.43,7,7
+683178,1,2025-11-20,Golden by HUNTR/X,0.0,0.0,6987.04,7,7
+683181,1,2025-11-20,Opalite by Taylor Swift,0.0,0.0,5854.18,7,7
+683182,1,2025-11-20,Ordinary by Alex Warren,0.0,0.0,5203.5,7,7
+683180,1,2025-11-20,back to friends by sombr,0.0,0.0,4693.25,7,7
+707133,1,2025-12-04,The Fate of Ophelia - Taylor Swift,1.0,1.0,21300.63,7,7
+707137,1,2025-12-04,Opalite - Taylor Swift,0.0,0.0,14549.82,7,7
+707139,1,2025-12-04,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,7348.27,7,7
+707138,1,2025-12-04,Ordinary - Alex Warren,0.0,0.0,4825.65,7,7
+707135,1,2025-12-04,Man I Need - Olivia Dean,0.0,0.0,3329.21,7,7
+707136,1,2025-12-04,back to friends - sombr,0.0,0.0,3152.53,7,7
+707134,1,2025-12-04,Golden - HUNTR/X,0.0,0.0,1990.72,7,7
+836979,1,2025-12-11,All I Want For Christmas Is You - Mariah Carey,0.0,0.0,21122.53,7,7
+836978,1,2025-12-11,The Fate of Ophelia - Taylor Swift,1.0,1.0,18139.85,3,7
+836980,1,2025-12-11,Last Christmas - Wham!,0.0,0.0,10732.27,7,7
+836982,1,2025-12-11,Rockin' Around The Christmas Tree - Brenda Lee,0.0,0.0,9884.98,7,7
+836986,1,2025-12-11,Ordinary - Alex Warren,0.0,0.0,6526.58,7,7
+836985,1,2025-12-11,Jingle Bell Rock - Bobby Helms,0.0,0.0,5693.79,7,7
+836981,1,2025-12-11,Golden - HUNTR/X,0.0,0.0,5387.14,7,7
+836987,1,2025-12-11,Santa Tell Me - Ariana Grande,0.0,0.0,4858.43,7,7
+836984,1,2025-12-11,back to friends - sombr,0.0,0.0,3838.71,7,7
+836983,1,2025-12-11,Man I Need - Olivia Dean,0.0,0.0,3818.83,7,7
+920358,1,2025-12-18,The Fate of Ophelia - Taylor Swift,1.0,1.0,26465.8,7,7
+920359,1,2025-12-18,All I Want For Christmas Is You - Mariah Carey,0.0,0.0,23559.0,7,7
+920360,1,2025-12-18,Last Christmas - Wham!,0.0,0.0,8559.06,7,7
+920367,1,2025-12-18,Santa Tell Me - Ariana Grande,0.0,0.0,7356.28,7,7
+920365,1,2025-12-18,Jingle Bell Rock - Bobby Helms,0.0,0.0,5065.9,7,7
+920362,1,2025-12-18,Rockin' Around The Christmas Tree - Brenda Lee,0.0,0.0,3941.88,7,7
+920363,1,2025-12-18,Man I Need - Olivia Dean,0.0,0.0,3572.41,7,7
+920364,1,2025-12-18,back to friends - sombr,0.0,0.0,3572.35,7,7
+920361,1,2025-12-18,Golden - HUNTR/X,0.0,0.0,3547.65,7,7
+920366,1,2025-12-18,Ordinary - Alex Warren,0.0,0.0,3019.07,7,7
+972970,1,2025-12-25,Last Christmas - Wham!,1.0,1.0,128796.61,7,7
+972969,1,2025-12-25,All I Want For Christmas Is You - Mariah Carey,0.0,0.0,122382.3,7,7
+972968,1,2025-12-25,The Fate of Ophelia - Taylor Swift,0.0,0.0,66762.92,7,7
+972972,1,2025-12-25,Rockin' Around The Christmas Tree - Brenda Lee,0.0,0.0,20553.59,7,7
+972977,1,2025-12-25,Santa Tell Me - Ariana Grande,0.0,0.0,12543.49,7,7
+972975,1,2025-12-25,Jingle Bell Rock - Bobby Helms,0.0,0.0,11921.55,7,7
+972976,1,2025-12-25,Ordinary - Alex Warren,0.0,0.0,11446.59,7,7
+972974,1,2025-12-25,back to friends - sombr,0.0,0.0,9274.63,7,7
+972973,1,2025-12-25,Man I Need - Olivia Dean,0.0,0.0,8948.39,7,7
+972971,1,2025-12-25,Golden - HUNTR/X,0.0,0.0,7923.25,7,7
+1002439,1,2026-01-01,The Fate of Ophelia - Taylor Swift,1.0,1.0,26915.35,7,7
+1002441,1,2026-01-01,Last Christmas - Wham!,0.0,0.0,20771.08,6,7
+1002440,1,2026-01-01,All I Want For Christmas Is You - Mariah Carey,0.0,0.0,19672.01,5,7
+1002447,1,2026-01-01,Ordinary - Alex Warren,0.0,0.0,19371.72,7,7
+1002448,1,2026-01-01,Santa Tell Me - Ariana Grande,0.0,0.0,18862.88,3,7
+1002443,1,2026-01-01,Rockin' Around The Christmas Tree - Brenda Lee,0.0,0.0,18326.34,3,7
+1002446,1,2026-01-01,Jingle Bell Rock - Bobby Helms,0.0,0.0,18247.55,3,7
+1002444,1,2026-01-01,Man I Need - Olivia Dean,0.0,0.0,5796.22,7,7
+1002445,1,2026-01-01,back to friends - sombr,0.0,0.0,5612.3,7,7
+1002442,1,2026-01-01,Golden - HUNTR/X,0.0,0.0,3994.99,7,7
+1089882,1,2026-01-08,End of Beginning - Djo,1.0,1.0,28594.82,7,7
+1089889,1,2026-01-08,Ordinary - Alex Warren,0.0,0.0,28276.57,3,7
+1089887,1,2026-01-08,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,24297.34,3,7
+1089880,1,2026-01-08,The Fate of Ophelia - Taylor Swift,0.0,0.0,23231.35,3,7
+1089885,1,2026-01-08,WHERE IS MY HUSBAND! - RAYE,0.0,0.0,20366.06,7,7
+1089884,1,2026-01-08,back to friends - sombr,0.0,0.0,14760.47,7,7
+1089891,1,2026-01-08,CHANEL - Tyla,0.0,0.0,12070.17,3,7
+1089893,1,2026-01-08,Every Breath You Take - The Police,0.0,0.0,6342.28,3,7
+1089881,1,2026-01-08,Golden - HUNTR/X,0.0,0.0,5957.72,3,7
+1089883,1,2026-01-08,Man I Need - Olivia Dean,0.0,0.0,5381.28,3,7
+1143604,1,2026-01-15,End of Beginning - Djo,1.0,1.0,26932.14,7,7
+1143602,1,2026-01-15,The Fate of Ophelia - Taylor Swift,0.0,0.0,16330.33,5,7
+1143603,1,2026-01-15,Golden - HUNTR/X,0.0,0.0,10702.43,5,7
+1143609,1,2026-01-15,Ordinary - Alex Warren,0.0,0.0,8920.92,5,7
+1143606,1,2026-01-15,back to friends - sombr,0.0,0.0,7194.37,7,7
+1143608,1,2026-01-15,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,6498.11,5,7
+1143610,1,2026-01-15,Lush Life - Zara Larsson,0.0,0.0,3504.16,5,7
+1143607,1,2026-01-15,WHERE IS MY HUSBAND! - RAYE,0.0,0.0,2594.96,7,7
+1143611,1,2026-01-15,Every Breath You Take - The Police,0.0,0.0,2433.1,5,7
+1143605,1,2026-01-15,Man I Need - Olivia Dean,0.0,0.0,1373.98,7,7
+1198833,1,2026-01-22,End of Beginning - Djo,1.0,1.0,15841.83,7,7
+1198838,1,2026-01-22,I Just Might - Bruno Mars,0.0,0.0,12876.86,7,7
+1198835,1,2026-01-22,back to friends - sombr,0.0,0.0,6700.67,7,7
+1198839,1,2026-01-22,Lush Life - Zara Larsson,0.0,0.0,6395.25,5,7
+1198836,1,2026-01-22,WHERE IS MY HUSBAND! - RAYE,0.0,0.0,5752.2,5,7
+1198831,1,2026-01-22,The Fate of Ophelia - Taylor Swift,0.0,0.0,2945.92,5,7
+1198840,1,2026-01-22,"Die With A Smile - Lady Gaga, Bruno Mars",0.0,0.0,2876.0,7,7
+1198832,1,2026-01-22,Golden - HUNTR/X,0.0,0.0,2040.79,5,7
+1198837,1,2026-01-22,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,1829.29,5,7
+1198834,1,2026-01-22,Man I Need - Olivia Dean,0.0,0.0,1455.97,7,7
+1249720,1,2026-01-29,End of Beginning - Djo,1.0,1.0,197999.21,7,7
+1249725,1,2026-01-29,I Just Might - Bruno Mars,0.0,0.0,29006.01,7,7
+1249724,1,2026-01-29,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,25831.74,7,7
+1249727,1,2026-01-29,"Die With A Smile - Lady Gaga, Bruno Mars",0.0,0.0,23466.12,7,7
+1249718,1,2026-01-29,The Fate of Ophelia - Taylor Swift,0.0,0.0,22664.73,7,7
+1249721,1,2026-01-29,Man I Need - Olivia Dean,0.0,0.0,19843.16,7,7
+1249722,1,2026-01-29,back to friends - sombr,0.0,0.0,17472.58,7,7
+1249726,1,2026-01-29,Lush Life - Zara Larsson,0.0,0.0,17238.61,7,7
+1249719,1,2026-01-29,Golden - HUNTR/X,0.0,0.0,10804.07,7,7
+1249723,1,2026-01-29,WHERE IS MY HUSBAND! - RAYE,0.0,0.0,4045.54,7,7
+1299394,1,2026-02-05,End of Beginning - Djo,1.0,1.0,21062.64,7,7
+1299397,1,2026-02-05,WHERE IS MY HUSBAND! - RAYE,0.0,0.0,7337.22,7,7
+1299396,1,2026-02-05,back to friends - sombr,0.0,0.0,6391.64,7,7
+1299399,1,2026-02-05,I Just Might - Bruno Mars,0.0,0.0,6231.2,7,7
+1299400,1,2026-02-05,Lush Life - Zara Larsson,0.0,0.0,5864.57,7,7
+1299401,1,2026-02-05,Aperture - Harry Styles,0.0,0.0,4856.51,7,7
+1299392,1,2026-02-05,The Fate of Ophelia - Taylor Swift,0.0,0.0,4229.36,7,7
+1299393,1,2026-02-05,Golden - HUNTR/X,0.0,0.0,3690.94,7,7
+1299395,1,2026-02-05,Man I Need - Olivia Dean,0.0,0.0,3297.38,7,7
+1299398,1,2026-02-05,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,2777.67,7,7
+1345628,1,2026-02-12,DtMF - Bad Bunny,1.0,1.0,29645.42,7,7
+1345619,1,2026-02-12,The Fate of Ophelia - Taylor Swift,0.0,0.0,6198.99,7,7
+1345625,1,2026-02-12,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,3969.12,7,7
+1345622,1,2026-02-12,Man I Need - Olivia Dean,0.0,0.0,3835.07,7,7
+1345626,1,2026-02-12,I Just Might - Bruno Mars,0.0,0.0,3586.09,7,7
+1345621,1,2026-02-12,End of Beginning - Djo,0.0,0.0,3559.67,7,7
+1345623,1,2026-02-12,back to friends - sombr,0.0,0.0,3091.19,7,7
+1345627,1,2026-02-12,BAILE INoLVIDABLE - Bad Bunny,0.0,0.0,3019.3,7,7
+1345620,1,2026-02-12,Golden - HUNTR/X,0.0,0.0,2400.41,7,7
+1345624,1,2026-02-12,WHERE IS MY HUSBAND! - RAYE,0.0,0.0,2334.9,7,7
+1373198,1,2026-02-19,DtMF - Bad Bunny,1.0,1.0,16005.15,7,7
+1373200,1,2026-02-19,NUEVAYoL - Bad Bunny,0.0,0.0,7103.09,7,7
+1373204,1,2026-02-19,Man I Need - Olivia Dean,0.0,0.0,6914.41,7,7
+1373203,1,2026-02-19,The Fate of Ophelia - Taylor Swift,0.0,0.0,6710.85,7,7
+1373207,1,2026-02-19,back to friends - sombr,0.0,0.0,5288.57,7,7
+1373199,1,2026-02-19,BAILE INoLVIDABLE - Bad Bunny,0.0,0.0,5067.36,7,7
+1373205,1,2026-02-19,Tití Me Preguntó - Bad Bunny,0.0,0.0,4637.42,7,7
+1373206,1,2026-02-19,VOY A LLeVARTE PA PR - Bad Bunny,0.0,0.0,4416.64,7,7
+1373201,1,2026-02-19,EoO - Bad Bunny,0.0,0.0,3826.26,7,7
+1373202,1,2026-02-19,End of Beginning - Djo,0.0,0.0,3814.81,7,7
+1402716,1,2026-02-26,Tití Me Preguntó - Bad Bunny,0.0,0.0,7115.31,7,7
+1402718,1,2026-02-26,back to friends - sombr,0.0,0.0,4887.08,7,7
+1402709,1,2026-02-26,DtMF - Bad Bunny,1.0,1.0,4546.41,7,7
+1402714,1,2026-02-26,The Fate of Ophelia - Taylor Swift,0.0,0.0,4456.67,7,7
+1402711,1,2026-02-26,NUEVAYoL - Bad Bunny,0.0,0.0,3380.06,7,7
+1402710,1,2026-02-26,BAILE INoLVIDABLE - Bad Bunny,0.0,0.0,2917.04,7,7
+1402715,1,2026-02-26,Man I Need - Olivia Dean,0.0,0.0,2725.19,7,7
+1402713,1,2026-02-26,End of Beginning - Djo,0.0,0.0,1102.23,7,7
+1402717,1,2026-02-26,VOY A LLeVARTE PA PR - Bad Bunny,0.0,0.0,598.2,7,7
+1402712,1,2026-02-26,EoO - Bad Bunny,0.0,0.0,485.39,7,7
+1516231,1,2026-03-12,American Girls - Harry Styles,1.0,1.0,14559.11,7,7
+1516227,1,2026-03-12,Man I Need - Olivia Dean,0.0,0.0,4021.19,7,7
+1516230,1,2026-03-12,back to friends - sombr,0.0,0.0,4010.69,7,7
+1663337,1,2026-03-26,DtMF - Bad Bunny,0.0,0.0,71315.84,7,7
+1663334,1,2026-03-26,Babydoll - Dominic Fike,0.0,0.0,45461.7,7,7
+1663345,1,2026-03-26,SWIM - BTS,1.0,1.0,30188.03,7,7
+1663335,1,2026-03-26,"Stateside + Zara Larsson - PinkPantheress, Zara Larsson",0.0,0.0,11200.46,7,7
+1663338,1,2026-03-26,Man I Need - Olivia Dean,0.0,0.0,9905.44,7,7
+1663336,1,2026-03-26,Risk It All - Bruno Mars,0.0,0.0,6235.03,7,7
+1663339,1,2026-03-26,End of Beginning - Djo,0.0,0.0,5010.91,7,7
+1663341,1,2026-03-26,American Girls - Harry Styles,0.0,0.0,4889.25,7,7
+1663342,1,2026-03-26,The Fate of Ophelia - Taylor Swift,0.0,0.0,4633.64,4,7
+1663340,1,2026-03-26,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,3720.19,4,7
+1663346,1,2026-03-26,Body to Body - BTS,0.0,0.0,2386.56,7,7
+1746779,1,2026-04-02,SWIM - BTS,1.0,1.0,25861.06,7,7
+1746778,1,2026-04-02,Babydoll - Dominic Fike,0.0,0.0,2063.76,7,7
+1746799,1,2026-04-02,Stateside + Zara Larsson - Pink Pantheress & Zara Larsson,0.0,0.0,1998.18,7,7
+1746777,1,2026-04-02,Risk It All - Bruno Mars,0.0,0.0,1970.04,7,7
+1746794,1,2026-04-02,Aliens - BTS,0.0,0.0,1667.01,7,7
+1746795,1,2026-04-02,Like Animals - BTS,0.0,0.0,1570.98,5,7
+1746781,1,2026-04-02,Hooligan - BTS,0.0,0.0,1566.44,7,7
+1746787,1,2026-04-02,FYA - BTS,0.0,0.0,1057.89,7,7
+1746788,1,2026-04-02,NORMAL - BTS,0.0,0.0,1037.86,7,7
+1746780,1,2026-04-02,Body to Body - BTS,0.0,0.0,983.79,7,7
+1850765,1,2026-04-09,Like Animals - BTS,0.0,0.0,3946.2,7,7
+1850758,1,2026-04-09,Babydoll - Dominic Fike,0.0,0.0,3617.34,7,7
+1850759,1,2026-04-09,SWIM - BTS,1.0,1.0,3451.38,7,7
+1850761,1,2026-04-09,Hooligan - BTS,0.0,0.0,1883.38,7,7
+1850762,1,2026-04-09,FYA - BTS,0.0,0.0,1779.38,7,7
+1850764,1,2026-04-09,"Raindance (feat. Tems) - Dave, Tems",0.0,0.0,1684.99,7,7
+1850760,1,2026-04-09,Body to Body - BTS,0.0,0.0,1627.35,7,7
+1850763,1,2026-04-09,NORMAL - BTS,0.0,0.0,1591.92,7,7
+1850757,1,2026-04-09,Risk It All - Bruno Mars,0.0,0.0,1118.15,7,7
+1850766,1,2026-04-09,Stateside + Zara Larsson - Pink Pantheress & Zara Larsson,0.0,0.0,845.43,7,7
+1939218,1,2026-04-16,SWIM - BTS,1.0,1.0,3504.57,7,7
+1939221,1,2026-04-16,Stateside + Zara Larsson - PinkPantheress & Zara Larsson,0.0,0.0,2062.93,7,7
+1939225,1,2026-04-16,Dracula - JENNIE Remix - Tame Impala & JENNIE,0.0,0.0,2060.91,7,7
+1939219,1,2026-04-16,Babydoll - Dominic Fike,0.0,0.0,1308.53,7,7
+1939220,1,2026-04-16,Risk It All - Bruno Mars,0.0,0.0,1178.83,7,7
+1939222,1,2026-04-16,Raindance (feat. Tems) - Dave & Tems,0.0,0.0,1105.48,7,7
+1939227,1,2026-04-16,DtMF - Bad Bunny,0.0,0.0,874.01,7,7
+1939226,1,2026-04-16,So Easy (To Fall In Love) - Olivia Dean,0.0,0.0,594.64,7,7
+1939224,1,2026-04-16,Man I Need - Olivia Dean,0.0,0.0,465.41,7,7
+1939223,1,2026-04-16,End of Beginning - Djo,0.0,0.0,345.04,7,7
+2006643,1,2026-04-23,"Beauty and a Beat - Justin Bieber, Nicki Minaj",1.0,1.0,1674.57,7,7
+2006642,1,2026-04-23,Drop Dead - Olivia Rodrigo,0.0,0.0,1448.29,7,7
+2006635,1,2026-04-23,Babydoll - Dominic Fike,0.0,0.0,988.52,7,7
+2006634,1,2026-04-23,SWIM - BTS,0.0,0.0,966.53,7,7
+2006641,1,2026-04-23,Dracula - JENNIE Remix - Tame Impala & JENNIE,0.0,0.0,913.19,7,7
+2006637,1,2026-04-23,Stateside + Zara Larsson - PinkPantheress & Zara Larsson,0.0,0.0,912.1,7,7
+2006639,1,2026-04-23,End of Beginning - Djo,0.0,0.0,617.43,7,7
+2006636,1,2026-04-23,Risk It All - Bruno Mars,0.0,0.0,600.0,7,7
+2006640,1,2026-04-23,Potential - sombr,0.0,0.0,572.04,4,7
+2006638,1,2026-04-23,"She Did It Again - Tyla, Zara Larsson",0.0,0.0,570.78,5,7
+2096901,1,2026-04-30,"Beauty and a Beat - Justin Bieber, Nicki Minaj",1.0,1.0,1664.16,7,7
+2096900,1,2026-04-30,Drop Dead - Olivia Rodrigo,0.0,0.0,1546.66,7,7
+2096895,1,2026-04-30,Stateside + Zara Larsson - PinkPantheress & Zara Larsson,0.0,0.0,438.82,7,7
+2096892,1,2026-04-30,SWIM - BTS,0.0,0.0,409.24,7,7
+2096897,1,2026-04-30,End of Beginning - Djo,0.0,0.0,371.43,3,7
+2096899,1,2026-04-30,DAISIES - Justin Bieber,0.0,0.0,340.29,7,7
+2096896,1,2026-04-30,"Baby - Justin Bieber, Ludacris",0.0,0.0,336.6,7,7
+2096898,1,2026-04-30,Potential - sombr,0.0,0.0,336.33,1,7
+2096894,1,2026-04-30,Risk It All - Bruno Mars,0.0,0.0,335.29,7,7
+2096893,1,2026-04-30,Babydoll - Dominic Fike,0.0,0.0,290.27,7,7
+2096902,1,2026-04-30,Billie Jean - Michael Jackson,0.0,0.0,10.0,7,7
+2133747,1,2026-05-07,"Beauty and a Beat - Justin Bieber, Nicki Minaj",1.0,1.0,2509.5,5,7
+2133746,1,2026-05-07,Drop Dead - Olivia Rodrigo,0.0,0.0,1999.17,7,7
+2133738,1,2026-05-07,SWIM - BTS,0.0,0.0,1964.89,7,7
+2133740,1,2026-05-07,Risk It All - Bruno Mars,0.0,0.0,1559.62,7,7
+2133743,1,2026-05-07,Billie Jean - Michael Jackson,0.0,0.0,1061.03,7,7
+2133744,1,2026-05-07,Potential - sombr,0.0,0.0,597.87,0,7
+2133742,1,2026-05-07,"Baby - Justin Bieber, Ludacris",0.0,0.0,581.05,7,7
+2133739,1,2026-05-07,Babydoll - Dominic Fike,0.0,0.0,387.81,7,7
+2133741,1,2026-05-07,Stateside + Zara Larsson - PinkPantheress & Zara Larsson,0.0,0.0,379.91,7,7
+2133745,1,2026-05-07,DAISIES - Justin Bieber,0.0,0.0,376.06,7,7
+2190207,1,2026-05-14,"Beauty and a Beat - Justin Bieber, Nicki Minaj",1.0,1.0,5326.03,7,7
+2190203,1,2026-05-14,Billie Jean - Michael Jackson,0.0,0.0,1075.6,7,7
+2190205,1,2026-05-14,DAISIES - Justin Bieber,0.0,0.0,915.59,7,7
+2190206,1,2026-05-14,Drop Dead - Olivia Rodrigo,0.0,0.0,865.82,7,7
+2190199,1,2026-05-14,Babydoll - Dominic Fike,0.0,0.0,760.66,7,7
+2190201,1,2026-05-14,Stateside + Zara Larsson - PinkPantheress & Zara Larsson,0.0,0.0,756.89,7,7
+2190198,1,2026-05-14,SWIM - BTS,0.0,0.0,752.76,7,7
+2190202,1,2026-05-14,"Baby - Justin Bieber, Ludacris",0.0,0.0,707.63,7,7
+2190204,1,2026-05-14,Potential - sombr,0.0,0.0,704.5,0,7
+2190200,1,2026-05-14,Risk It All - Bruno Mars,0.0,0.0,688.26,7,7
+2272106,1,2026-05-21,Billie Jean - Michael Jackson,1.0,1.0,6162.47,7,7
+2272110,1,2026-05-21,"Beauty and a Beat - Justin Bieber, Nicki Minaj",0.0,0.0,1875.91,7,7
+2272108,1,2026-05-21,Make Them Cry - Drake,0.0,0.0,1693.17,7,7
+2272107,1,2026-05-21,Potential - sombr,0.0,0.0,1278.63,0,7
+2272101,1,2026-05-21,SWIM - BTS,0.0,0.0,925.83,7,7
+2272103,1,2026-05-21,"Ran to Atlanta - Drake, Future & Molly Santana",0.0,0.0,854.02,7,7
+2272102,1,2026-05-21,Babydoll - Dominic Fike,0.0,0.0,793.83,7,7
+2272109,1,2026-05-21,Drop Dead - Olivia Rodrigo,0.0,0.0,706.05,7,7
+2272105,1,2026-05-21,Hit The Wall - Gracie Abrams,0.0,0.0,586.38,7,7
+2272104,1,2026-05-21,Janice STFU - Drake,0.0,0.0,542.45,7,7
+2333469,1,2026-05-28,"Beauty and a Beat - Justin Bieber, Nicki Minaj",0.0,0.0,6427.61,7,7
+2333460,1,2026-05-28,SWIM - BTS,0.0,0.0,3370.02,4,7
+2333465,1,2026-05-28,Billie Jean - Michael Jackson,1.0,1.0,2897.65,7,7
+2333464,1,2026-05-28,Hit The Wall - Gracie Abrams,0.0,0.0,2504.4,4,7
+2333468,1,2026-05-28,Drop Dead - Olivia Rodrigo,0.0,0.0,2241.33,7,7
+2333467,1,2026-05-28,Make Them Cry - Drake,0.0,0.0,2064.83,2,7
+2333463,1,2026-05-28,Janice STFU - Drake,0.0,0.0,2013.52,7,7
+2333466,1,2026-05-28,Potential - sombr,0.0,0.0,1568.26,0,7
+2333461,1,2026-05-28,The Cure - Olivia Rodrigo,0.0,0.0,1360.46,4,7
+2333462,1,2026-05-28,"Ran to Atlanta - Drake, Future & Molly Santana",0.0,0.0,613.04,7,7
+2447381,1,2026-06-11,hate that i made you love me - Ariana Grande,1.0,1.0,1522.5,7,7
+2447378,1,2026-06-11,"I Knew It, I Knew You - Taylor Swift",0.0,0.0,1330.54,7,7
+2447371,1,2026-06-11,"Ran to Atlanta - Drake, Future & Molly Santana",0.0,0.0,869.68,7,7
+2447375,1,2026-06-11,Potential - sombr,0.0,0.0,737.87,0,7
+2447373,1,2026-06-11,Hit The Wall - Gracie Abrams,0.0,0.0,724.04,0,7
+2447376,1,2026-06-11,Make Them Cry - Drake,0.0,0.0,693.43,0,7
+2447369,1,2026-06-11,SWIM - BTS,0.0,0.0,661.86,7,7
+2447372,1,2026-06-11,Janice STFU - Drake,0.0,0.0,619.36,7,7
+2447370,1,2026-06-11,The Cure - Olivia Rodrigo,0.0,0.0,587.54,7,7
+2447380,1,2026-06-11,Beat It - Michael Jackson,0.0,0.0,584.72,7,7
+2447377,1,2026-06-11,Drop Dead - Olivia Rodrigo,0.0,0.0,557.38,7,7
+2447374,1,2026-06-11,Billie Jean - Michael Jackson,0.0,0.0,546.74,7,7
+2447379,1,2026-06-11,Babydoll - Dominic Fike,0.0,0.0,399.74,7,7
+2543008,1,2026-06-18,Stupid Song - Olivia Rodrigo,1.0,1.0,1711.62,7,7
+2543018,1,2026-06-18,hate that i made you love me - Ariana Grande,0.0,0.0,725.62,7,7
+2543013,1,2026-06-18,Make Them Cry - Drake,0.0,0.0,627.32,0,7
+2543011,1,2026-06-18,Billie Jean - Michael Jackson,0.0,0.0,589.0,7,7
+2543012,1,2026-06-18,Come Over - BTS,0.0,0.0,566.61,7,7
+2543006,1,2026-06-18,SWIM - BTS,0.0,0.0,559.91,7,7
+2543016,1,2026-06-18,Beauty And A Beat - Justin Bieber,0.0,0.0,544.66,7,7
+2543009,1,2026-06-18,Janice STFU - Drake,0.0,0.0,528.14,7,7
+2543017,1,2026-06-18,Beat It - Michael Jackson,0.0,0.0,518.44,7,7
+2543010,1,2026-06-18,Hit The Wall - Gracie Abrams,0.0,0.0,517.86,0,7
+2543015,1,2026-06-18,"I Knew It, I Knew You - Taylor Swift",0.0,0.0,511.62,7,7
+2543014,1,2026-06-18,Drop Dead - Olivia Rodrigo,0.0,0.0,510.59,7,7
+2543007,1,2026-06-18,The Cure - Olivia Rodrigo,0.0,0.0,446.62,7,7
+2643891,1,2026-06-25,Stupid Song - Olivia Rodrigo,1.0,1.0,1489.81,7,7
+2643897,1,2026-06-25,hate that i made you love me - Ariana Grande,0.0,0.0,963.68,7,7
+2643892,1,2026-06-25,Billie Jean - Michael Jackson,0.0,0.0,841.76,7,7
+2643895,1,2026-06-25,Drop Dead - Olivia Rodrigo,0.0,0.0,653.04,7,7
+2643896,1,2026-06-25,Beauty And A Beat - Justin Bieber,0.0,0.0,645.09,7,7
+2643893,1,2026-06-25,honeybee - Olivia Rodrigo,0.0,0.0,622.31,7,7
+2643894,1,2026-06-25,Make Them Cry - Drake,0.0,0.0,612.43,0,7
+2643889,1,2026-06-25,SWIM - BTS,0.0,0.0,591.9,7,7
+2643890,1,2026-06-25,The Cure - Olivia Rodrigo,0.0,0.0,513.77,7,7
+2696512,1,2026-07-02,Stupid Song - Olivia Rodrigo,0.0,0.0,2206.44,7,7
+2696518,1,2026-07-02,Billie Jean - Michael Jackson,1.0,1.0,1497.89,7,7
+2696517,1,2026-07-02,"Dai Dai - Shakira, Burna Boy",0.0,0.0,1345.18,7,7
+2696519,1,2026-07-02,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,551.63,7,7
+2696516,1,2026-07-02,hate that i made you love me - Ariana Grande,0.0,0.0,522.15,7,7
+2696513,1,2026-07-02,honeybee - Olivia Rodrigo,0.0,0.0,507.54,7,7
+2696515,1,2026-07-02,Drop Dead - Olivia Rodrigo,0.0,0.0,394.45,7,7
+2696514,1,2026-07-02,Make Them Cry - Drake,0.0,0.0,379.3,0,7
+2696510,1,2026-07-02,SWIM - BTS,0.0,0.0,349.29,7,7
+2696511,1,2026-07-02,The Cure - Olivia Rodrigo,0.0,0.0,349.29,7,7
+2882359,1,2026-07-16,"Dai Dai - Shakira, Burna Boy",1.0,1.0,1952.22,7,7
+2882361,1,2026-07-16,hate that i made you love me - Ariana Grande,0.0,0.0,1232.92,7,7
+2882363,1,2026-07-16,SWIM - BTS,0.0,0.0,536.56,7,7
+2882365,1,2026-07-16,Drop Dead - Olivia Rodrigo,0.0,0.0,499.34,7,7
+2882362,1,2026-07-16,Stupid Song - Olivia Rodrigo,0.0,0.0,412.52,7,7
+2882366,1,2026-07-16,Babydoll - Dominic Fike,0.0,0.0,394.06,7,7
+2882364,1,2026-07-16,MORNING DEW (DONK) - Beyonce,0.0,0.0,377.15,1,7
+2882358,1,2026-07-16,Billie Jean - Michael Jackson,0.0,0.0,374.83,7,7
+2882367,1,2026-07-16,Earrings - Malcolm Todd,0.0,0.0,332.6,7,7
+2882360,1,2026-07-16,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,316.04,7,7
+2966598,1,2026-07-23,"Dai Dai - Shakira, Burna Boy",1.0,1.0,3958.44,7,7
+2966602,1,2026-07-23,SWIM - BTS,0.0,0.0,714.14,7,7
+2966597,1,2026-07-23,Billie Jean - Michael Jackson,0.0,0.0,642.81,7,7
+2966601,1,2026-07-23,Stupid Song - Olivia Rodrigo,0.0,0.0,629.64,7,7
+2966600,1,2026-07-23,hate that i made you love me - Ariana Grande,0.0,0.0,588.84,7,7
+2966603,1,2026-07-23,Wonderwall Remastered - Oasis,0.0,0.0,561.49,7,7
+2966604,1,2026-07-23,Drop Dead - Olivia Rodrigo,0.0,0.0,552.65,7,7
+2966599,1,2026-07-23,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,547.01,7,7
+2966606,1,2026-07-23,Earrings - Malcolm Todd,0.0,0.0,540.74,7,7
+2966605,1,2026-07-23,Babydoll - Dominic Fike,0.0,0.0,482.66,7,7
+3094267,1,2026-07-30,"Dai Dai - Shakira, Burna Boy",1.0,1.0,5053.98,7,7
+3094272,1,2026-07-30,Babydoll - Dominic Fike,0.0,0.0,2694.93,7,7
+3094268,1,2026-07-30,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,1253.06,3,7
+3094270,1,2026-07-30,SWIM - BTS,0.0,0.0,1050.63,7,7
+3094266,1,2026-07-30,Billie Jean - Michael Jackson,0.0,0.0,666.79,7,7
+3094273,1,2026-07-30,Earrings - Malcolm Todd,0.0,0.0,666.79,7,7
+3094269,1,2026-07-30,hate that i made you love me - Ariana Grande,0.0,0.0,627.04,7,7
+3094271,1,2026-07-30,Wonderwall Remastered - Oasis,0.0,0.0,460.98,7,7
+3247717,1,2026-08-06,Petal - Ariana Grande,0.0,0.0,1888.69,7,7
+3247720,1,2026-08-06,hate that i made you love me - Ariana Grande,1.0,1.0,1765.3,7,7
+3247718,1,2026-08-06,"Dai Dai - Shakira, Burna Boy",0.0,0.0,704.0,7,7
+3247722,1,2026-08-06,SWIM - BTS,0.0,0.0,681.64,7,7
+3247724,1,2026-08-06,Earrings - Malcolm Todd,0.0,0.0,658.95,7,7
+3247723,1,2026-08-06,Babydoll - Dominic Fike,0.0,0.0,424.84,7,7
+3247721,1,2026-08-06,Billie Jean - Michael Jackson,0.0,0.0,402.66,7,7
+3247719,1,2026-08-06,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,359.6,4,7
+3421121,1,2026-08-13,"Dai Dai - Shakira, Burna Boy",1.0,1.0,5771.2,7,7
+3421126,1,2026-08-13,Babydoll - Dominic Fike,0.0,0.0,702.0,7,7
+3421125,1,2026-08-13,SWIM - BTS,0.0,0.0,655.62,7,7
+3421122,1,2026-08-13,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,649.21,7,7
+3421123,1,2026-08-13,hate that i made you love me - Ariana Grande,0.0,0.0,642.23,7,7
+3421120,1,2026-08-13,Petal - Ariana Grande,0.0,0.0,620.82,7,7
+3421127,1,2026-08-13,Earrings - Malcolm Todd,0.0,0.0,578.3,7,7
+3421124,1,2026-08-13,Billie Jean - Michael Jackson,0.0,0.0,476.09,7,7
+3591341,1,2026-08-20,"Dai Dai - Shakira, Burna Boy",1.0,1.0,3334.85,7,7
+3591338,1,2026-08-20,Loser - Tame Impala,0.0,0.0,958.18,7,7
+3591342,1,2026-08-20,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,817.2,7,7
+3591343,1,2026-08-20,hate that i made you love me - Ariana Grande,0.0,0.0,638.09,7,7
+3591339,1,2026-08-20,Oh Yeah? - Steve Lacy,0.0,0.0,566.7,7,7
+3591345,1,2026-08-20,Babydoll - Dominic Fike,0.0,0.0,522.92,7,7
+3591340,1,2026-08-20,Petal - Ariana Grande,0.0,0.0,514.52,7,7
+3591346,1,2026-08-20,Earrings - Malcolm Todd,0.0,0.0,463.88,7,7
+3591344,1,2026-08-20,SWIM - BTS,0.0,0.0,456.12,7,7
+3768380,1,2026-08-27,Earrings - Malcolm Todd,1.0,1.0,12350.84,7,7
+3768375,1,2026-08-27,"Dai Dai - Shakira, Burna Boy",0.0,0.0,3955.94,7,7
+3768372,1,2026-08-27,Loser - Tame Impala,0.0,0.0,1378.1,7,7
+3768377,1,2026-08-27,hate that i made you love me - Ariana Grande,0.0,0.0,1223.14,7,7
+3768376,1,2026-08-27,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,1155.46,7,7
+3768374,1,2026-08-27,Petal - Ariana Grande,0.0,0.0,945.23,7,7
+3768378,1,2026-08-27,SWIM - BTS,0.0,0.0,941.27,7,7
+3768373,1,2026-08-27,Oh Yeah? - Steve Lacy,0.0,0.0,939.63,7,7
+3768379,1,2026-08-27,Babydoll - Dominic Fike,0.0,0.0,871.91,7,7
+3962426,1,2026-09-03,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,4942.62,7,7
+3962421,1,2026-09-03,"Dai Dai - Shakira, Burna Boy",0.0,0.0,982.09,7,7
+3962422,1,2026-09-03,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,904.62,7,7
+3962425,1,2026-09-03,Earrings - Malcolm Todd,0.0,0.0,860.07,7,7
+3962419,1,2026-09-03,Loser - Tame Impala,0.0,0.0,762.91,7,7
+3962423,1,2026-09-03,SWIM - BTS,0.0,0.0,707.28,7,7
+3962427,1,2026-09-03,The One That Got Away - Katy Perry,0.0,0.0,652.65,7,7
+3962424,1,2026-09-03,Babydoll - Dominic Fike,0.0,0.0,584.03,7,7
+3962420,1,2026-09-03,Oh Yeah? - Steve Lacy,0.0,0.0,495.99,7,7
+4230853,1,2026-09-10,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,2224.75,7,7
+4230857,1,2026-09-10,Ain't in LA - ADELA,0.0,0.0,413.9,7,7
+4230851,1,2026-09-10,Earrings - Malcolm Todd,0.0,0.0,341.23,7,7
+4230855,1,2026-09-10,The One That Got Away - Katy Perry,0.0,0.0,283.1,7,7
+4230859,1,2026-09-10,Bass Persuades - Miley Cyrus,0.0,0.0,267.74,4,7
+4230846,1,2026-09-10,Loser - Tame Impala,0.0,0.0,244.0,7,7
+4230848,1,2026-09-10,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,208.2,7,7
+4487967,1,2026-09-17,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,2213.13,7,7
+4487964,1,2026-09-17,Loser - Tame Impala,0.0,0.0,965.9,7,7
+4487968,1,2026-09-17,The One That Got Away - Katy Perry,0.0,0.0,750.46,7,7
+4487970,1,2026-09-17,Bass Persuades - Miley Cyrus,0.0,0.0,600.32,1,7
+4487966,1,2026-09-17,Earrings - Malcolm Todd,0.0,0.0,580.91,7,7
+4487969,1,2026-09-17,Ain't in LA - ADELA,0.0,0.0,553.97,7,7
+4487965,1,2026-09-17,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,534.1,7,7
+4711683,1,2026-09-24,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,4757.96,7,7
+4711688,1,2026-09-24,Bass Persuades - Miley Cyrus,0.0,0.0,670.24,1,7
+4711681,1,2026-09-24,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,571.04,6,7
+4711686,1,2026-09-24,Ain't in LA - ADELA,0.0,0.0,545.27,7,7
+4711684,1,2026-09-24,The One That Got Away - Katy Perry,0.0,0.0,475.27,7,7
+4711682,1,2026-09-24,Earrings - Malcolm Todd,0.0,0.0,464.26,7,7
+4711691,1,2026-09-24,Nicole Kidman - ADÉLA,0.0,0.0,361.25,7,7
+4960834,1,2026-10-01,Patient Zero - Taylor Swift,1.0,1.0,13313.55,7,7
+4960826,1,2026-10-01,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,6965.77,7,7
+4960832,1,2026-10-01,"Beauty And A Beat - Justin Bieber, Nicki Minaj",0.0,0.0,378.7,6,7
+4960829,1,2026-10-01,Ain't In LA - ADÉLA,0.0,0.0,296.0,7,7
+4960831,1,2026-10-01,Earrings - Malcolm Todd,0.0,0.0,196.0,7,7
+4960827,1,2026-10-01,Nicole Kidman - ADÉLA,0.0,0.0,195.98,7,7
+5219980,1,2026-10-08,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,4361.4,7,7
+5219983,1,2026-10-08,Earrings - Malcolm Todd,0.0,0.0,299.53,7,7
+5219984,1,2026-10-08,"Beauty And A Beat - Justin Bieber, Nicki Minaj",0.0,0.0,273.49,7,7
+5219981,1,2026-10-08,Nicole Kidman - ADÉLA,0.0,0.0,254.52,7,7
+5219982,1,2026-10-08,Ain't In LA - ADÉLA,0.0,0.0,245.26,7,7
+5636299,1,2026-10-15,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,4383.92,7,7
+5636301,1,2026-10-15,Nicole Kidman - ADÉLA,0.0,0.0,2120.7,7,7
+5636297,1,2026-10-15,Patient Zero - Taylor Swift,0.0,0.0,448.06,7,7
+5636305,1,2026-10-15,Babylon - Taylor Swift,0.0,0.0,340.31,1,7
+5636307,1,2026-10-15,Stop The Wedding! - Ashe,0.0,0.0,287.28,7,7
+5636303,1,2026-10-15,Cleveland! - Taylor Swift,0.0,0.0,255.35,0,7
+6096323,1,2026-10-29,the cure - Olivia Rodrigo,0.0,0.0,50582.05,7,7
+6096321,1,2026-10-29,Nicole Kidman - ADÉLA,0.0,0.0,48197.84,7,7
+6096324,1,2026-10-29,Earrings - Malcolm Todd,0.0,0.0,40239.74,7,7
+6096320,1,2026-10-29,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,13565.74,7,7
+6096325,1,2026-10-29,SaWaDiKa - LISA,0.0,0.0,12664.34,6,7
+6096322,1,2026-10-29,Ain't In LA - ADÉLA,0.0,0.0,9078.23,7,7
+6096327,1,2026-10-29,expectations - Olivia Rodrigo & Chappell Roan,0.0,0.0,7037.87,7,7
+6096326,1,2026-10-29,Housewife - Tate McRae,1.0,1.0,6071.56,7,7
+6477327,1,2026-11-05,Housewife - Tate McRae,1.0,1.0,8671.07,7,7
+6477329,1,2026-11-05,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,4472.53,7,7
+6477331,1,2026-11-05,Nicole Kidman - ADÉLA,0.0,0.0,748.17,7,7
+6477334,1,2026-11-05,Stop The Wedding! - Ashe,0.0,0.0,491.33,7,7
+6477332,1,2026-11-05,Ain't In LA - ADÉLA,0.0,0.0,482.8,7,7
+6477333,1,2026-11-05,the cure - Olivia Rodrigo,0.0,0.0,464.7,7,7
+6752314,1,2026-11-12,"BbY WOW - KAROL G, Judeline, rusowsky",,0.996,7100.72,2,2
+6752313,1,2026-11-12,Housewife - Tate McRae,,0.004,940.9,2,2
+6752318,1,2026-11-12,take me home (4 christmas) - Olivia Rodrigo,,0.002,808.77,2,2
+6752315,1,2026-11-12,Nicole Kidman - ADÉLA,,0.002,805.36,2,2
+6752317,1,2026-11-12,Stop The Wedding! - Ashe,,0.002,702.73,2,2
+6752316,1,2026-11-12,Ain't In LA - ADÉLA,,0.0015,604.1,2,2
+2966636,2,2026-07-23,Drop Dead - Olivia Rodrigo,0.0,0.0,492.78,7,7
+2966633,2,2026-07-23,Stupid Song - Olivia Rodrigo,0.0,0.0,472.56,7,7
+2966631,2,2026-07-23,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,1.0,1.0,403.63,7,7
+2966637,2,2026-07-23,Babydoll - Dominic Fike,0.0,0.0,290.87,7,7
+2966635,2,2026-07-23,Wonderwall Remastered - Oasis,0.0,0.0,286.28,7,7
+2966630,2,2026-07-23,"Dai Dai - Shakira, Burna Boy",0.0,0.0,281.8,7,7
+2966632,2,2026-07-23,hate that i made you love me - Ariana Grande,0.0,0.0,275.36,7,7
+2966634,2,2026-07-23,SWIM - BTS,0.0,0.0,260.03,7,7
+2966638,2,2026-07-23,Earrings - Malcolm Todd,0.0,0.0,246.66,7,7
+2966629,2,2026-07-23,Billie Jean - Michael Jackson,0.0,0.0,240.05,7,7
+3094284,2,2026-07-30,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,1.0,1.0,5543.45,3,7
+3094283,2,2026-07-30,"Dai Dai - Shakira, Burna Boy",0.0,0.0,699.19,7,7
+3094289,2,2026-07-30,Earrings - Malcolm Todd,0.0,0.0,673.83,7,7
+3094287,2,2026-07-30,Wonderwall Remastered - Oasis,0.0,0.0,632.42,7,7
+3094286,2,2026-07-30,SWIM - BTS,0.0,0.0,589.07,7,7
+3094285,2,2026-07-30,hate that i made you love me - Ariana Grande,0.0,0.0,475.52,7,7
+3094288,2,2026-07-30,Babydoll - Dominic Fike,0.0,0.0,444.98,7,7
+3094282,2,2026-07-30,Billie Jean - Michael Jackson,0.0,0.0,361.97,7,7
+3247736,2,2026-08-06,hate that i made you love me - Ariana Grande,0.0,0.0,840.21,7,7
+3247739,2,2026-08-06,Babydoll - Dominic Fike,0.0,0.0,698.26,7,7
+3247740,2,2026-08-06,Earrings - Malcolm Todd,0.0,0.0,551.96,7,7
+3247733,2,2026-08-06,Petal - Ariana Grande,1.0,1.0,497.2,7,7
+3247735,2,2026-08-06,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,479.85,4,7
+3247734,2,2026-08-06,"Dai Dai - Shakira, Burna Boy",0.0,0.0,409.29,7,7
+3247737,2,2026-08-06,Billie Jean - Michael Jackson,0.0,0.0,394.76,7,7
+3247738,2,2026-08-06,SWIM - BTS,0.0,0.0,343.27,7,7
+3421157,2,2026-08-13,hate that i made you love me - Ariana Grande,1.0,1.0,4733.22,7,7
+3421154,2,2026-08-13,Petal - Ariana Grande,0.0,0.0,930.92,7,7
+3421156,2,2026-08-13,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,857.85,7,7
+3421159,2,2026-08-13,SWIM - BTS,0.0,0.0,745.85,7,7
+3421155,2,2026-08-13,"Dai Dai - Shakira, Burna Boy",0.0,0.0,692.94,7,7
+3421158,2,2026-08-13,Billie Jean - Michael Jackson,0.0,0.0,566.43,7,7
+3421160,2,2026-08-13,Babydoll - Dominic Fike,0.0,0.0,533.89,7,7
+3421161,2,2026-08-13,Earrings - Malcolm Todd,0.0,0.0,385.65,7,7
+3591375,2,2026-08-20,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,1412.85,7,7
+3591365,2,2026-08-20,Loser - Tame Impala,1.0,1.0,1333.57,7,7
+3591373,2,2026-08-20,"Dai Dai - Shakira, Burna Boy",0.0,0.0,690.14,7,7
+3591369,2,2026-08-20,Oh Yeah? - Steve Lacy,0.0,0.0,483.3,7,7
+3591377,2,2026-08-20,SWIM - BTS,0.0,0.0,479.02,7,7
+3591378,2,2026-08-20,Babydoll - Dominic Fike,0.0,0.0,479.02,7,7
+3591379,2,2026-08-20,Earrings - Malcolm Todd,0.0,0.0,473.9,7,7
+3591372,2,2026-08-20,Petal - Ariana Grande,0.0,0.0,314.02,7,7
+3591376,2,2026-08-20,hate that i made you love me - Ariana Grande,0.0,0.0,253.81,7,7
+3768409,2,2026-08-27,Loser - Tame Impala,1.0,1.0,4901.56,7,7
+3768426,2,2026-08-27,Earrings - Malcolm Todd,0.0,0.0,1011.07,7,7
+3768419,2,2026-08-27,"Dai Dai - Shakira, Burna Boy",0.0,0.0,552.06,7,7
+3768423,2,2026-08-27,hate that i made you love me - Ariana Grande,0.0,0.0,397.57,7,7
+3768417,2,2026-08-27,Petal - Ariana Grande,0.0,0.0,306.3,7,7
+3768424,2,2026-08-27,SWIM - BTS,0.0,0.0,291.43,7,7
+3768422,2,2026-08-27,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,258.81,7,7
+3768415,2,2026-08-27,Oh Yeah? - Steve Lacy,0.0,0.0,255.92,7,7
+3768425,2,2026-08-27,Babydoll - Dominic Fike,0.0,0.0,236.07,7,7
+3962439,2,2026-09-03,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,1.0,1.0,2494.23,7,7
+3962438,2,2026-09-03,"Dai Dai - Shakira, Burna Boy",0.0,0.0,722.89,7,7
+3962436,2,2026-09-03,Loser - Tame Impala,0.0,0.0,641.02,7,7
+3962440,2,2026-09-03,SWIM - BTS,0.0,0.0,488.18,7,7
+3962443,2,2026-09-03,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,473.8,7,7
+3962442,2,2026-09-03,Earrings - Malcolm Todd,0.0,0.0,441.72,7,7
+3962441,2,2026-09-03,Babydoll - Dominic Fike,0.0,0.0,335.98,7,7
+3962437,2,2026-09-03,Oh Yeah? - Steve Lacy,0.0,0.0,318.38,7,7
+3962444,2,2026-09-03,The One That Got Away - Katy Perry,0.0,0.0,249.88,7,7
+4230919,2,2026-09-10,The One That Got Away - Katy Perry,0.0,0.0,4108.57,7,7
+4230917,2,2026-09-10,Earrings - Malcolm Todd,1.0,1.0,3461.63,7,7
+4230915,2,2026-09-10,Loser - Tame Impala,0.0,0.0,2484.08,7,7
+4230918,2,2026-09-10,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,890.15,7,7
+4230920,2,2026-09-10,Ain't in LA - ADELA,0.0,0.0,591.43,7,7
+4230916,2,2026-09-10,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,583.42,7,7
+4230921,2,2026-09-10,Bass Persuades - Miley Cyrus,0.0,0.0,274.21,4,7
+4487981,2,2026-09-17,Earrings - Malcolm Todd,1.0,1.0,3305.43,7,7
+4487985,2,2026-09-17,Bass Persuades - Miley Cyrus,0.0,0.0,620.74,1,7
+4487984,2,2026-09-17,Ain't in LA - ADELA,0.0,0.0,593.76,7,7
+4487983,2,2026-09-17,The One That Got Away - Katy Perry,0.0,0.0,571.74,7,7
+4487980,2,2026-09-17,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,553.76,7,7
+4487979,2,2026-09-17,Loser - Tame Impala,0.0,0.0,551.74,7,7
+4487982,2,2026-09-17,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,520.74,7,7
+4711761,2,2026-09-24,Ain't in LA - ADELA,0.0,0.0,2953.58,7,7
+4711766,2,2026-09-24,Nicole Kidman - ADÉLA,1.0,1.0,2328.98,7,7
+4711764,2,2026-09-24,Bass Persuades - Miley Cyrus,0.0,0.0,468.15,1,7
+4711754,2,2026-09-24,Earrings - Malcolm Todd,0.0,0.0,414.92,7,7
+4711753,2,2026-09-24,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,0.0,0.0,347.04,6,7
+4711757,2,2026-09-24,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,271.16,7,7
+4711759,2,2026-09-24,The One That Got Away - Katy Perry,0.0,0.0,271.16,7,7
+4960846,2,2026-10-01,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,8323.26,7,7
+4960851,2,2026-10-01,Patient Zero - Taylor Swift,0.0,0.0,4471.45,7,7
+4960852,2,2026-10-01,Cleveland! - Taylor Swift,0.0,0.0,742.91,7,7
+4960853,2,2026-10-01,Pink Clouding - Taylor Swift,0.0,0.0,521.2,7,7
+4960847,2,2026-10-01,Nicole Kidman - ADÉLA,0.0,0.0,421.33,7,7
+4960849,2,2026-10-01,Earrings - Malcolm Todd,0.0,0.0,416.46,7,7
+4960854,2,2026-10-01,Babylon - Taylor Swift,0.0,0.0,406.21,7,7
+4960848,2,2026-10-01,Ain't In LA - ADÉLA,0.0,0.0,295.81,7,7
+4960850,2,2026-10-01,"Beauty And A Beat - Justin Bieber, Nicki Minaj",0.0,0.0,287.68,6,7
+5219996,2,2026-10-08,Nicole Kidman - ADÉLA,1.0,1.0,6459.33,7,7
+5219994,2,2026-10-08,Patient Zero - Taylor Swift,0.0,0.0,5342.26,7,7
+5219995,2,2026-10-08,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,2948.8,7,7
+5219997,2,2026-10-08,Cleveland! - Taylor Swift,0.0,0.0,370.42,5,7
+5219998,2,2026-10-08,Babylon - Taylor Swift,0.0,0.0,103.24,7,7
+5636318,2,2026-10-15,Cleveland! - Taylor Swift,0.0,0.0,1352.7,0,7
+5636317,2,2026-10-15,Nicole Kidman - ADÉLA,1.0,1.0,1220.47,7,7
+5636315,2,2026-10-15,Patient Zero - Taylor Swift,0.0,0.0,324.64,7,7
+5636319,2,2026-10-15,Babylon - Taylor Swift,0.0,0.0,152.16,1,7
+5636320,2,2026-10-15,Stop The Wedding! - Ashe,0.0,0.0,113.62,7,7
+5636316,2,2026-10-15,"BbY WOW - KAROL G, Judeline, rusowsky",0.0,0.0,94.62,7,7
+6096334,2,2026-10-29,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,4777.57,7,7
+6096335,2,2026-10-29,Nicole Kidman - ADÉLA,0.0,0.0,994.4,7,7
+6096336,2,2026-10-29,Ain't In LA - ADÉLA,0.0,0.0,934.31,7,7
+6096339,2,2026-10-29,Tarantino - LISA,0.0,0.0,889.16,7,7
+6096337,2,2026-10-29,the cure - Olivia Rodrigo,0.0,0.0,856.4,7,7
+6096338,2,2026-10-29,Earrings - Malcolm Todd,0.0,0.0,856.4,7,7
+6096341,2,2026-10-29,expectations - Olivia Rodrigo & Chappell Roan,0.0,0.0,856.39,7,7
+6096340,2,2026-10-29,Housewife - Tate McRae,0.0,0.0,840.17,7,7
+6477344,2,2026-11-05,"BbY WOW - KAROL G, Judeline, rusowsky",1.0,1.0,6239.4,7,7
+6477343,2,2026-11-05,Housewife - Tate McRae,0.0,0.0,3178.9,7,7
+6477345,2,2026-11-05,Nicole Kidman - ADÉLA,0.0,0.0,1455.09,7,7
+6477347,2,2026-11-05,the cure - Olivia Rodrigo,0.0,0.0,1200.27,7,7
+6477346,2,2026-11-05,Ain't In LA - ADÉLA,0.0,0.0,906.34,7,7
+6477348,2,2026-11-05,Stop The Wedding! - Ashe,0.0,0.0,893.86,7,7
+6752325,2,2026-11-12,Housewife - Tate McRae,,0.992,2488.27,2,2
+6752330,2,2026-11-12,Stop The Wedding! - Ashe,,0.0025,840.62,2,2
+6752329,2,2026-11-12,Ain't In LA - ADÉLA,,0.004,680.8,2,2
+6752326,2,2026-11-12,"BbY WOW - KAROL G, Judeline, rusowsky",,0.0035,478.83,2,2
+6752332,2,2026-11-12,take me home (4 christmas) - Olivia Rodrigo,,0.0035,218.5,2,2
+6752328,2,2026-11-12,Nicole Kidman - ADÉLA,,0.006,190.77,2,2

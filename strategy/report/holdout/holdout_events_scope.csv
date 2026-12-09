@@ -1,0 +1,9 @@
+event_id,rank,event_title,title_date,tracking_week_fri,tracking_week_thu,status,is_resolved,fee_flag,first_price_time_utc,n_named_markets
+1380702,1,#1 Spotify song this week? (November 20),2026-11-20,2026-11-13,2026-11-19,resolved,True,True,2026-11-13 17:20:16,5
+1380701,2,#2 Spotify song this week? (November 20),2026-11-20,2026-11-13,2026-11-19,resolved,True,True,2026-11-13 17:10:17,5
+1434539,1,#1 Spotify song this week? (November 27),2026-11-27,2026-11-20,2026-11-26,resolved,True,True,2026-11-21 01:00:25,9
+1434540,2,#2 Spotify song this week? (November 27),2026-11-27,2026-11-20,2026-11-26,resolved,True,True,2026-11-21 01:00:25,9
+1469979,1,#1 Spotify song this week? (December 4),2026-12-04,2026-11-27,2026-12-03,resolved,True,True,2026-11-27 21:30:23,11
+1469996,2,#2 Spotify song this week? (December 4),2026-12-04,2026-11-27,2026-12-03,resolved,True,True,2026-11-27 21:30:23,10
+1519084,1,#1 Spotify song this week? (December 11),2026-12-11,2026-12-04,2026-12-10,open,False,True,2026-12-06 20:20:15,11
+1519085,2,#2 Spotify song this week? (December 11),2026-12-11,2026-12-04,2026-12-10,open,False,True,2026-12-06 20:20:15,10

@@ -1,0 +1,127 @@
+event_id,family,pm_rank,title_date,week_end_thursday,pm_winner,pm_other,check_source,chart_title,chart_artist,chart_streams,chart_quality,agree
+81674,spotify_global,1,2025-11-20,2025-11-20,The Fate of Ophelia by Taylor Swift,False,audit_events_mapping,The Fate of Ophelia,Taylor Swift,49628843,direct,True
+91286,spotify_global,1,2025-12-05,2025-12-04,The Fate of Ophelia - Taylor Swift,False,audit_events_mapping,The Fate of Ophelia,Taylor Swift,44829385,direct,True
+98168,spotify_global,1,2025-12-11,2025-12-11,The Fate of Ophelia - Taylor Swift,False,audit_events_mapping,The Fate of Ophelia,Taylor Swift,44319918,direct,True
+103466,spotify_global,1,2025-12-18,2025-12-18,The Fate of Ophelia - Taylor Swift,False,audit_events_mapping,The Fate of Ophelia,Taylor Swift,46086020,direct,True
+103491,spotify_us,1,2025-12-18,2025-12-18,Rockin' Around The Christmas Tree - Brenda Lee,False,audit_events_mapping,Rockin' Around The Christmas Tree,Brenda Lee,14632027,direct,True
+111954,spotify_us,1,2025-12-26,2025-12-25,Rockin' Around The Christmas Tree - Brenda Lee,False,audit_events_mapping,Rockin' Around The Christmas Tree,Brenda Lee,24239949,direct,True
+111963,spotify_global,1,2025-12-26,2025-12-25,Last Christmas - Wham!,False,audit_events_mapping,Last Christmas,Wham!,85802156,direct,True
+119076,spotify_global,1,2026-01-02,2026-01-01,The Fate of Ophelia - Taylor Swift,False,audit_events_mapping,The Fate of Ophelia,Taylor Swift,44370468,direct,True
+119077,spotify_us,1,2026-01-02,2026-01-01,The Fate of Ophelia - Taylor Swift,False,audit_events_mapping,The Fate of Ophelia,Taylor Swift,7603292,direct,True
+139458,spotify_global,1,2026-01-09,2026-01-08,End of Beginning - Djo,False,audit_events_mapping,End of Beginning,Djo,55512432,direct,True
+139470,spotify_us,1,2026-01-09,2026-01-08,End of Beginning - Djo,False,audit_events_mapping,End of Beginning,Djo,11475636,direct,True
+153446,spotify_global,1,2026-01-16,2026-01-15,End of Beginning - Djo,False,audit_events_mapping,End of Beginning,Djo,57615296,direct,True
+153451,spotify_us,1,2026-01-16,2026-01-15,End of Beginning - Djo,False,audit_events_mapping,End of Beginning,Djo,11135081,direct,True
+168334,spotify_us,1,2026-01-23,2026-01-22,I Just Might - Bruno Mars,False,audit_events_mapping,I Just Might,Bruno Mars,9996195,direct,True
+168335,spotify_global,1,2026-01-23,2026-01-22,End of Beginning - Djo,False,audit_events_mapping,End of Beginning,Djo,49406067,direct,True
+183425,spotify_us,1,2026-01-30,2026-01-29,Aperture - Harry Styles,False,audit_events_mapping,Aperture,Harry Styles,11793104,direct,True
+183450,spotify_global,1,2026-01-30,2026-01-29,End of Beginning - Djo,False,audit_events_mapping,End of Beginning,Djo,47330428,direct,True
+193650,spotify_us,1,2026-02-06,2026-02-05,The Great Divide - Noah Kahan,False,audit_events_mapping,The Great Divide,Noah Kahan,12463096,direct,True
+193651,spotify_global,1,2026-02-06,2026-02-05,End of Beginning - Djo,False,audit_events_mapping,End of Beginning,Djo,42955623,direct,True
+200458,spotify_global,1,2026-02-13,2026-02-12,DtMF - Bad Bunny,False,audit_events_mapping,DtMF,Bad Bunny,80735628,direct,True
+200474,spotify_us,1,2026-02-13,2026-02-12,DtMF - Bad Bunny,False,audit_events_mapping,DtMF,Bad Bunny,26343919,direct,True
+207860,spotify_global,1,2026-02-20,2026-02-19,DtMF - Bad Bunny,False,audit_events_mapping,DtMF,Bad Bunny,60572294,direct,True
+207868,spotify_us,1,2026-02-20,2026-02-19,DtMF - Bad Bunny,False,audit_events_mapping,DtMF,Bad Bunny,15770599,direct,True
+219336,spotify_us,1,2026-02-27,2026-02-26,DtMF - Bad Bunny,False,audit_events_mapping,DtMF,Bad Bunny,10565325,direct,True
+219337,spotify_global,1,2026-02-27,2026-02-26,DtMF - Bad Bunny,False,audit_events_mapping,DtMF,Bad Bunny,45722046,direct,True
+235068,spotify_us,1,2026-03-06,2026-03-05,Other,True,audit_events_mapping,Risk It All,Bruno Mars,12884594,derived_next_week,
+235086,spotify_global,1,2026-03-06,2026-03-05,Other,True,audit_events_mapping,DtMF,Bad Bunny,39131995,derived_next_week,
+250197,spotify_us,1,2026-03-13,2026-03-12,American Girls - Harry Styles,False,audit_events_mapping,American Girls,Harry Styles,12796916,direct,True
+250298,spotify_global,1,2026-03-13,2026-03-12,American Girls - Harry Styles,False,audit_events_mapping,American Girls,Harry Styles,37500379,direct,True
+263696,spotify_us,1,2026-03-20,2026-03-19,"Stateside + Zara Larsson - PinkPantheress, Zara Larsson",False,audit_events_mapping,Stateside + Zara Larsson,PinkPantheress,9796307,direct,True
+263701,spotify_global,1,2026-03-20,2026-03-19,Other,True,audit_events_mapping,Babydoll,Dominic Fike,35109038,direct,
+290176,spotify_us,1,2026-03-27,2026-03-26,Babydoll - Dominic Fike,False,audit_events_mapping,Babydoll,Dominic Fike,9950910,direct,True
+290185,spotify_global,1,2026-03-27,2026-03-26,SWIM - BTS,False,audit_events_mapping,SWIM,BTS,82268468,direct,True
+315166,spotify_us,1,2026-04-03,2026-04-02,Babydoll - Dominic Fike,False,audit_events_mapping,Babydoll,Dominic Fike,10162420,direct,True
+315174,spotify_global,1,2026-04-03,2026-04-02,SWIM - BTS,False,audit_events_mapping,SWIM,BTS,67112270,direct,True
+341004,spotify_global,1,2026-04-10,2026-04-09,SWIM - BTS,False,audit_events_mapping,SWIM,BTS,52497342,direct,True
+341053,spotify_us,1,2026-04-10,2026-04-09,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,11535551,direct,True
+365062,spotify_global,1,2026-04-17,2026-04-16,SWIM - BTS,False,audit_events_mapping,SWIM,BTS,47764590,direct,True
+365063,spotify_us,1,2026-04-17,2026-04-16,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,13474548,direct,True
+388959,spotify_global,1,2026-04-24,2026-04-23,"Beauty and a Beat - Justin Bieber, Nicki Minaj",False,audit_events_mapping,Beauty And A Beat,Justin Bieber,66628394,direct,True
+388969,spotify_us,1,2026-04-24,2026-04-23,Drop Dead - Olivia Rodrigo,False,audit_events_mapping,drop dead,Olivia Rodrigo,17590768,direct,True
+424188,spotify_global,1,2026-05-01,2026-04-30,"Beauty and a Beat - Justin Bieber, Nicki Minaj",False,audit_events_mapping,Beauty And A Beat,Justin Bieber,57576989,direct,True
+424189,spotify_us,1,2026-05-01,2026-04-30,Doors - Noah Kahan,False,audit_events_mapping,Doors,Noah Kahan,12203156,direct,True
+438484,spotify_global,1,2026-05-08,2026-05-07,"Beauty and a Beat - Justin Bieber, Nicki Minaj",False,audit_events_mapping,Beauty And A Beat,Justin Bieber,48624488,direct,True
+438485,spotify_us,1,2026-05-08,2026-05-07,Drop Dead - Olivia Rodrigo,False,audit_events_mapping,drop dead,Olivia Rodrigo,12382368,direct,True
+462491,spotify_global,1,2026-05-15,2026-05-14,"Beauty and a Beat - Justin Bieber, Nicki Minaj",False,audit_events_mapping,Beauty And A Beat,Justin Bieber,44599957,direct,True
+462492,spotify_us,1,2026-05-15,2026-05-14,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,12786183,direct,True
+489418,spotify_global,1,2026-05-22,2026-05-21,Billie Jean - Michael Jackson,False,audit_events_mapping,Billie Jean,Michael Jackson,41730200,direct,True
+489426,spotify_us,1,2026-05-22,2026-05-21,Janice STFU - Drake,False,audit_events_mapping,Janice STFU,Drake,17473760,direct,True
+514357,spotify_global,1,2026-05-29,2026-05-28,Billie Jean - Michael Jackson,False,audit_events_mapping,Billie Jean,Michael Jackson,39632873,direct,True
+514375,spotify_us,1,2026-05-29,2026-05-28,Janice STFU - Drake,False,audit_events_mapping,Janice STFU,Drake,13687197,direct,True
+563394,spotify_global,1,2026-06-12,2026-06-11,hate that i made you love me - Ariana Grande,False,audit_events_mapping,hate that i made you love me,Ariana Grande,41326363,direct,True
+563409,spotify_us,1,2026-06-12,2026-06-11,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,12186289,direct,True
+594126,spotify_global,1,2026-06-19,2026-06-18,Stupid Song - Olivia Rodrigo,False,audit_events_mapping,stupid song,Olivia Rodrigo,50369677,direct,True
+594127,spotify_us,1,2026-06-19,2026-06-18,Stupid Song - Olivia Rodrigo,False,audit_events_mapping,stupid song,Olivia Rodrigo,18337572,direct,True
+612700,spotify_us,1,2026-06-26,2026-06-25,Stupid Song - Olivia Rodrigo,False,audit_events_mapping,stupid song,Olivia Rodrigo,11962430,direct,True
+623495,spotify_global,1,2026-06-26,2026-06-25,Stupid Song - Olivia Rodrigo,False,audit_events_mapping,stupid song,Olivia Rodrigo,33844409,direct,True
+637590,spotify_us,1,2026-07-03,2026-07-02,Choosin’ Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,11378176,direct,True
+637598,spotify_global,1,2026-07-03,2026-07-02,Billie Jean - Michael Jackson,False,audit_events_mapping,Billie Jean,Michael Jackson,30102745,direct,True
+691831,spotify_global,1,2026-07-17,2026-07-16,"Dai Dai - Shakira, Burna Boy",False,audit_events_mapping,Dai Dai,Shakira,30537349,direct,True
+691839,spotify_us,1,2026-07-17,2026-07-16,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,10698738,direct,True
+715509,spotify_global,1,2026-07-24,2026-07-23,"Dai Dai - Shakira, Burna Boy",False,audit_events_mapping,Dai Dai,Shakira,40283139,direct,True
+715524,spotify_global,2,2026-07-24,2026-07-23,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,False,audit_events_mapping,Beauty And A Beat,Justin Bieber,28414199,direct,True
+715527,spotify_us,1,2026-07-24,2026-07-23,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,10490885,direct,True
+715528,spotify_us,2,2026-07-24,2026-07-23,Earrings - Malcolm Todd,False,audit_events_mapping,Earrings,Malcolm Todd,8120907,direct,True
+745749,spotify_global,1,2026-07-31,2026-07-30,"Dai Dai - Shakira, Burna Boy",False,audit_events_mapping,Dai Dai,Shakira,39385930,direct,True
+745750,spotify_global,2,2026-07-31,2026-07-30,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,False,audit_events_mapping,Beauty And A Beat,Justin Bieber,28564494,direct,True
+745776,spotify_us,1,2026-07-31,2026-07-30,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,10572343,direct,True
+745777,spotify_us,2,2026-07-31,2026-07-30,Been By Now - Morgan Wallen,False,audit_events_mapping,Been By Now,Morgan Wallen,8425330,direct,True
+778685,spotify_global,1,2026-08-07,2026-08-06,hate that i made you love me - Ariana Grande,False,audit_events_mapping,hate that i made you love me,Ariana Grande,36772371,direct,True
+778686,spotify_global,2,2026-08-07,2026-08-06,Petal - Ariana Grande,False,audit_events_mapping,petal,Ariana Grande,33833025,direct,True
+778688,spotify_us,1,2026-08-07,2026-08-06,Petal - Ariana Grande,False,audit_events_mapping,petal,Ariana Grande,10502795,direct,True
+778690,spotify_us,2,2026-08-07,2026-08-06,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,10042032,direct,True
+816039,spotify_global,1,2026-08-14,2026-08-13,"Dai Dai - Shakira, Burna Boy",False,audit_events_mapping,Dai Dai,Shakira,28999319,direct,True
+816056,spotify_global,2,2026-08-14,2026-08-13,hate that i made you love me - Ariana Grande,False,audit_events_mapping,hate that i made you love me,Ariana Grande,25567007,direct,True
+818529,spotify_us,1,2026-08-14,2026-08-13,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,10139423,derived_next_week,True
+818538,spotify_us,2,2026-08-14,2026-08-13,Earrings - Malcolm Todd,False,audit_events_mapping,Earrings,Malcolm Todd,7718475,derived_next_week,True
+850506,spotify_global,1,2026-08-21,2026-08-20,"Dai Dai - Shakira, Burna Boy",False,audit_events_mapping,Dai Dai,Shakira,26441866,direct,True
+850510,spotify_global,2,2026-08-21,2026-08-20,Loser - Tame Impala,False,audit_events_mapping,Loser,Tame Impala,25488597,direct,True
+850524,spotify_us,1,2026-08-21,2026-08-20,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,9773591,direct,True
+850525,spotify_us,2,2026-08-21,2026-08-20,Oh Yeah? - Steve Lacy,False,audit_events_mapping,oh yeah?,Steve Lacy,7362886,direct,True
+887096,spotify_global,1,2026-08-28,2026-08-27,Earrings - Malcolm Todd,False,audit_events_mapping,Earrings,Malcolm Todd,25092481,direct,True
+887100,spotify_global,2,2026-08-28,2026-08-27,Loser - Tame Impala,False,audit_events_mapping,Loser,Tame Impala,24174648,direct,True
+887103,spotify_us,1,2026-08-28,2026-08-27,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,9627849,direct,True
+887120,spotify_us,2,2026-08-28,2026-08-27,Earrings - Malcolm Todd,False,audit_events_mapping,Earrings,Malcolm Todd,7549432,direct,True
+928092,spotify_global,1,2026-09-04,2026-09-03,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,33059939,direct,True
+928093,spotify_global,2,2026-09-04,2026-09-03,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,False,audit_events_mapping,Beauty And A Beat,Justin Bieber,23060351,direct,True
+928096,spotify_us,1,2026-09-04,2026-09-03,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,9822646,direct,True
+928097,spotify_us,2,2026-09-04,2026-09-03,Earrings - Malcolm Todd,False,audit_events_mapping,Earrings,Malcolm Todd,7011370,direct,True
+966683,spotify_global,1,2026-09-11,2026-09-10,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,42390096,direct,True
+966689,spotify_global,2,2026-09-11,2026-09-10,Earrings - Malcolm Todd,False,audit_events_mapping,Earrings,Malcolm Todd,22865811,direct,True
+966690,spotify_us,1,2026-09-11,2026-09-10,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,9668270,direct,True
+966691,spotify_us,2,2026-09-11,2026-09-10,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,7095293,direct,True
+1007198,spotify_global,1,2026-09-18,2026-09-17,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,42545078,direct,True
+1007199,spotify_global,2,2026-09-18,2026-09-17,Earrings - Malcolm Todd,False,audit_events_mapping,Earrings,Malcolm Todd,23893905,direct,True
+1007200,spotify_us,1,2026-09-18,2026-09-17,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,8518584,direct,True
+1007201,spotify_us,2,2026-09-18,2026-09-17,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,7524874,direct,True
+1045111,spotify_global,1,2026-09-25,2026-09-24,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,41473109,direct,True
+1045128,spotify_global,2,2026-09-25,2026-09-24,Nicole Kidman - ADÉLA,False,audit_events_mapping,Nicole Kidman,ADÉLA,24764342,direct,True
+1045129,spotify_us,1,2026-09-25,2026-09-24,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,8845550,direct,True
+1045130,spotify_us,2,2026-09-25,2026-09-24,Nicole Kidman - ADÉLA,False,audit_events_mapping,Nicole Kidman,ADÉLA,8173141,direct,True
+1082032,spotify_us,1,2026-10-02,2026-10-01,Patient Zero - Taylor Swift,False,audit_events_mapping,Patient Zero,Taylor Swift,19146897,direct,True
+1082037,spotify_us,2,2026-10-02,2026-10-01,Cleveland! - Taylor Swift,False,audit_events_mapping,Cleveland!,Taylor Swift,11589468,direct,True
+1082039,spotify_global,1,2026-10-02,2026-10-01,Patient Zero - Taylor Swift,False,audit_events_mapping,Patient Zero,Taylor Swift,47560196,direct,True
+1082041,spotify_global,2,2026-10-02,2026-10-01,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,39492128,direct,True
+1121441,spotify_global,1,2026-10-09,2026-10-08,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,36242997,derived_next_week,True
+1121443,spotify_global,2,2026-10-09,2026-10-08,Nicole Kidman - ADÉLA,False,audit_events_mapping,Nicole Kidman,ADÉLA,27854457,derived_next_week,True
+1121444,spotify_us,1,2026-10-09,2026-10-08,Patient Zero - Taylor Swift,False,audit_events_mapping,Patient Zero,Taylor Swift,8579862,derived_next_week,True
+1121461,spotify_us,2,2026-10-09,2026-10-08,Nicole Kidman - ADÉLA,False,audit_events_mapping,Nicole Kidman,ADÉLA,8152895,derived_next_week,True
+1179607,spotify_us,1,2026-10-16,2026-10-15,Other,True,audit_events_mapping,Nicole Kidman,ADÉLA,8846412,direct,
+1179608,spotify_us,2,2026-10-16,2026-10-15,Choosin' Texas - Ella Langley,False,audit_events_mapping,Choosin' Texas,Ella Langley,7615504,direct,True
+1179609,spotify_global,1,2026-10-16,2026-10-15,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,35671213,direct,True
+1179610,spotify_global,2,2026-10-16,2026-10-15,Nicole Kidman - ADÉLA,False,audit_events_mapping,Nicole Kidman,ADÉLA,32293781,direct,True
+1207549,spotify_us,1,2026-10-23,2026-10-22,Housewife - Tate McRae,False,audit_events_mapping,Housewife,Tate McRae,12896680,direct,True
+1242678,spotify_us,1,2026-10-30,2026-10-29,Housewife - Tate McRae,False,audit_events_mapping,Housewife,Tate McRae,12230352,direct,True
+1242679,spotify_us,2,2026-10-30,2026-10-29,Nicole Kidman - ADÉLA,False,audit_events_mapping,Nicole Kidman,ADÉLA,8162881,direct,True
+1242680,spotify_global,1,2026-10-30,2026-10-29,Housewife - Tate McRae,False,audit_events_mapping,Housewife,Tate McRae,48248811,direct,True
+1242681,spotify_global,2,2026-10-30,2026-10-29,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,35548823,direct,True
+1289315,spotify_global,1,2026-11-06,2026-11-05,Housewife - Tate McRae,False,audit_events_mapping,Housewife,Tate McRae,36335218,direct,True
+1289316,spotify_global,2,2026-11-06,2026-11-05,"BbY WOW - KAROL G, Judeline, rusowsky",False,audit_events_mapping,BbY WOW,KAROL G,33720659,direct,True
+1289317,spotify_us,1,2026-11-06,2026-11-05,Housewife - Tate McRae,False,audit_events_mapping,Housewife,Tate McRae,8633171,direct,True
+1289318,spotify_us,2,2026-11-06,2026-11-05,Nicole Kidman - ADÉLA,False,audit_events_mapping,Nicole Kidman,ADÉLA,7250032,direct,True
+1325775,spotify_global,1,2026-11-13,2026-11-12,"BbY WOW - KAROL G, Judeline, rusowsky",False,g01_event_master,BbY WOW,KAROL G,33199682,direct,True
+1325776,spotify_global,2,2026-11-13,2026-11-12,Housewife - Tate McRae,False,g01_event_master,Housewife,Tate McRae,30766039,direct,True
+1325777,spotify_us,1,2026-11-13,2026-11-12,Choosin' Texas - Ella Langley,False,g01_event_master,Choosin' Texas,Ella Langley,7245709,direct,True
+1325783,spotify_us,2,2026-11-13,2026-11-12,Housewife - Tate McRae,False,g01_event_master,Housewife,Tate McRae,7177040,direct,True

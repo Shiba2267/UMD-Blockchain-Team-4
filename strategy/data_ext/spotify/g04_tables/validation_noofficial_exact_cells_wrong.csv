@@ -1,0 +1,17 @@
+stream_date,track_id,title,artist,streams,official,rel,flag,method,source,quality
+2026-10-31,3XmwAZpIMNpTJy8faw3ajD,expectations,Olivia Rodrigo,3067900,1783656.0,0.7200065483478877,derived_exact,kworb_7day_total_minus_6_days,kworb_daily_chart_wayback:7Day@2026-11-01,ok
+2026-10-31,2QN9zL3SzXdGqqmXO68gFp,Somebody's Watching Me - Single Version,Rockwell,5727179,4231251.0,0.35354272294411276,observed,observed,kworb_track_page_live,suspect_exceeds_better_rank_possibly_two_ids_added
+2026-08-24,0lHAMNU8RGiIObScrsRgmP,Titanium,David Guetta,1204388,1211715.0,-0.00604680143433068,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,1rIKgCH4H52lrvDcz50hS8,Lush Life,Zara Larsson,1750121,1754696.0,-0.0026072892398455345,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,3avYqdwHKEq8beXbeWCKqJ,Last Friday Night (T.G.I.F.),Katy Perry,1146356,1148805.0,-0.002131780415301117,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,7lQ8MOhq6IN2w8EYcFNSUk,Without Me,Eminem,1166549,1165388.0,0.0009962347304073836,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,4kLLWz7srcuLKA7Et40PQR,I Gotta Feeling,Black Eyed Peas,1198629,1198058.0,0.00047660463850664994,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-17,3U5JVgI2x4rDyHGObzJfNf,Unwritten,Natasha Bedingfield,1138125,1137919.0,0.0001810322175831496,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,1CPZ5BxNNd0n0nF4Orb9JS,Golden,HUNTR/X,1485094,1484836.0,0.00017375656301436658,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,3U5JVgI2x4rDyHGObzJfNf,Unwritten,Natasha Bedingfield,1415448,1415635.0,-0.00013209619711295639,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,1Jo0Zg7XlrA6z0mFTZVdkn,Don't Stop The Music,Rihanna,1325687,1325580.0,8.071938321338584e-05,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,2374M0fQpWi3dLnB54qaLX,Africa,TOTO,1239043,1239063.0,-1.614122929988225e-05,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,5nEdwtSv0qqeE0l4o1lR4q,(When You Gonna) Give It Up to Me,Sean Paul,1186562,1186554.0,6.742213165182537e-06,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,7qiZfU4dY1lWllzX7mPBI3,Shape of You,Ed Sheeran,1168291,1168294.0,-2.5678467919890027e-06,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,1mea3bSkSGXuIRvnydlB5b,Viva La Vida,Coldplay,1621178,1621176.0,1.23367234649415e-06,observed,observed,kworb_daily_chart_wayback,ok
+2026-08-24,6dOtVTDdiauQNBQEDOtlAB,BIRDS OF A FEATHER,Billie Eilish,1998898,1998897.0,5.002759021600413e-07,observed,observed,kworb_daily_chart_wayback,ok

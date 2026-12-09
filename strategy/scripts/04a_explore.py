@@ -1,0 +1,35 @@
+import pandas as pd, numpy as np
+pd.set_option('display.width',250); pd.set_option('display.max_columns',40); pd.set_option('display.max_rows',500)
+R=r"C:\Users\Sheam\Blockchain Project\UMD-Blockchain-Team-4"
+s=pd.read_csv(R+r"\YoutubeSpotify-data\spotify_daily.csv",parse_dates=['date'])
+print(s.shape); print(s.dtypes); print(s.isna().mean().round(3))
+print(s.date.min(),s.date.max(),s.date.nunique())
+alld=pd.date_range(s.date.min(),s.date.max())
+print('missing days',[d.date() for d in alld if d not in set(s.date)])
+g=s.groupby('date').agg(rows=('rank','size'),full=('full_chart_day','first'),fulln=('full_chart_day','nunique'),minrank=('rank','min'),maxrank=('rank','max'),top=('streams','max'),us=('us_streams',lambda x:x.notna().sum()))
+print(g.rows.describe()); print('full days',g.full.sum(), 'mixed',(g.fulln>1).sum())
+print(g.groupby('full').rows.describe())
+print('days rows<50',(g.rows<50).sum(),'rows<100',(g.rows<100).sum())
+print(g[g.rows<100])
+print(s.streams_source.value_counts(normalize=True).round(3))
+print('dup date+track',s.duplicated(['date','track_id']).sum(),'dup date+rank',s.duplicated(['date','rank']).sum(),'dup date+artist+title',s.duplicated(['date','artist','title']).sum())
+print('track null',s.track_id.isna().sum())
+print('rank contiguous', (g.maxrank==g.rows).mean(), (g.minrank==1).mean())
+# monthly
+g['m']=g.index.to_period('M')
+print(g.groupby('m').agg(days=('rows','size'),full=('full','sum'),medrows=('rows','median'),minrows=('rows','min'),us=('us','sum')))
+# source by rank<=5
+print(pd.crosstab(s[s['rank']<=3].streams_source, s[s['rank']<=3]['rank']))
+print(s.streams.describe())
+print('nonint streams',(s.streams%1!=0).sum(),'<=0',(s.streams<=0).sum())
+# title/artist variants per track id
+v=s.groupby('track_id').agg(nt=('title','nunique'),na=('artist','nunique'))
+print('tracks',len(v),'multi title',(v.nt>1).sum(),'multi artist',(v.na>1).sum())
+v2=s.groupby(['artist','title']).track_id.nunique()
+print('artist+title with >1 track id',(v2>1).sum()); print(v2[v2>1].head(30))
+m=pd.read_csv(R+r"\polymarket-history\data\markets.csv")
+sg=m[m.family=='spotify_global']
+print(sg.groupby('rank').agg(ev=('event_id','nunique'),n=('market_id','size'),real=('volume_shares',lambda x:(x>0).sum())))
+e=sg.groupby(['rank','event_id','event_title','week_end_date']).agg(n=('market_id','size'),real=('volume_shares',lambda x:(x>0).sum()),wins=('won','sum'),opn=('open_time_utc','min'),cls=('close_time_utc','max'),closed=('closed','min')).reset_index().sort_values(['rank','week_end_date'])
+print(e.to_string())
+print(sg[sg.won==1][['rank','week_end_date','label','song','artist','volume_shares','close_time_utc']].sort_values(['rank','week_end_date']).to_string())

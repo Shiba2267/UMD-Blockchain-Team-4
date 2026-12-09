@@ -1,0 +1,168 @@
+{
+ "apple_usa": {
+  "captures": 499,
+  "capture_days": 376,
+  "chart_dates": 353,
+  "first_chart_date": "2025-09-30",
+  "last_chart_date": "2026-11-30",
+  "median_capture_time_utc": "08:55",
+  "median_capture_time_utc_first_capture_per_day": "06:26",
+  "median_playlist_publish_time_utc": "07:00",
+  "publish_hour_utc_counts": {
+   "7": 204,
+   "8": 147,
+   "9": 1,
+   "12": 1
+  },
+  "median_staleness_hours": 17.42,
+  "quality_counts": {
+   "ok": 387,
+   "stale_version": 88,
+   "non_us_storefront": 24
+  },
+  "rows_missing_artist": 0
+ },
+ "apple_global": {
+  "captures": 493,
+  "capture_days": 378,
+  "chart_dates": 356,
+  "first_chart_date": "2025-09-30",
+  "last_chart_date": "2026-11-30",
+  "median_capture_time_utc": "09:06",
+  "median_capture_time_utc_first_capture_per_day": "06:26",
+  "median_playlist_publish_time_utc": "07:01",
+  "publish_hour_utc_counts": {
+   "7": 207,
+   "8": 147,
+   "9": 1,
+   "12": 1
+  },
+  "median_staleness_hours": 17.17,
+  "quality_counts": {
+   "ok": 389,
+   "stale_version": 80,
+   "non_us_storefront": 24
+  },
+  "rows_missing_artist": 0
+ },
+ "itunes_popvortex": {
+  "captures": 364,
+  "capture_days": 363,
+  "chart_dates": 356,
+  "median_capture_time_utc": "23:24",
+  "median_page_update_time_utc": "22:45",
+  "median_staleness_hours": 0.14,
+  "median_rows_per_capture": 100.0,
+  "quality_counts": {
+   "ok": 361,
+   "partial_list": 2,
+   "stale_page": 1
+  }
+ },
+ "itunes_kworb_itunes": {
+  "captures": 62,
+  "capture_days": 62,
+  "chart_dates": 59,
+  "median_capture_time_utc": "13:19",
+  "median_page_update_time_utc": null,
+  "median_staleness_hours": null,
+  "median_rows_per_capture": 200.0,
+  "quality_counts": {
+   "chart_date_from_capture_time": 62
+  }
+ },
+ "itunes_any": {
+  "chart_dates": 361,
+  "median_capture_time_utc": "23:11"
+ },
+ "kworb_apple_us": {
+  "captures": 77,
+  "capture_days": 77,
+  "median_capture_time_utc": "13:38"
+ },
+ "rows": {
+  "top100_daily": 99200,
+  "itunes_us_daily": 48746,
+  "kworb_apple_us_daily": 15400
+ },
+ "unparsed_captures": [
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20260516213446",
+   "reason": "UNPARSED:bot_challenge"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20260530232619",
+   "reason": "UNPARSED:bot_challenge"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20260607230705",
+   "reason": "UNPARSED:bot_challenge"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20260617234018",
+   "reason": "UNPARSED:zstd"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20260719220622",
+   "reason": "UNPARSED:zstd"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20260805223915",
+   "reason": "UNPARSED:bot_challenge"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20260823221137",
+   "reason": "UNPARSED:bot_challenge"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20261024222529",
+   "reason": "UNPARSED:zstd"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20261025232128",
+   "reason": "UNPARSED:zstd"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20261104044043",
+   "reason": "UNPARSED:zstd"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20261104152008",
+   "reason": "UNPARSED:zstd"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20261112231619",
+   "reason": "UNPARSED:bot_challenge"
+  },
+  {
+   "dataset": "itunes_us",
+   "chart": "popvortex",
+   "wayback_ts": "20261116233430",
+   "reason": "UNPARSED:bot_challenge"
+  }
+ ]
+}

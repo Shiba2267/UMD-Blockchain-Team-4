@@ -1,0 +1,16 @@
+fam,n_cells,n_exact,n_days,max_abs_rel,agreement_rate
+g02_kworb_recent,4452,4450,25,0.7200065483478877,0.9995507637017071
+kworb_daily_chart_live,172,172,1,0.0,1.0
+kworb_daily_chart_live_next_day,156,156,1,0.0,1.0
+kworb_daily_chart_live_next_week,280,280,2,0.0,1.0
+kworb_daily_chart_wayback,8580,8566,48,0.00604680143433068,0.9983682983682983
+kworb_daily_chart_wayback_next_day,8105,8090,48,0.7200065483478877,0.9981492905613819
+kworb_daily_chart_wayback_next_week,7657,7644,48,0.7200065483478877,0.99830220713073
+kworb_track_page_live,4762,4760,97,0.7200065483478877,0.999580008399832
+kworb_track_page_wayback,3,3,3,0.0,1.0
+team_csv:archived_track_page,2256,2253,60,0.0026072892398455345,0.9986702127659575
+team_csv:chart_snapshot,4593,4582,38,0.00604680143433068,0.997605051164816
+team_csv:derived_7day_total,143,143,5,0.0,1.0
+team_csv:derived_prev_day,2161,2161,20,0.0,1.0
+team_csv:derived_prev_week,793,793,15,0.0,1.0
+team_csv:track_page,2786,2785,77,0.7200065483478877,0.9996410624551328

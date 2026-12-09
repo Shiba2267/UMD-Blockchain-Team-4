@@ -1,0 +1,18 @@
+{
+ "backtest/__init__.py": "2f29febfc57b5913ca21f4f41dbe32f3c3a6ca4685bc5d3d23b1d10059ceb392",
+ "backtest/baselines.py": "e3bd24f743c06502762f17318d6f7b34d69cf16a01e96d930210c1772b3be2d6",
+ "backtest/data.py": "d1168b0b4f672b5d70caf9943069e66c31c3167eebda67ba4aa225612f6c930d",
+ "backtest/evaluate.py": "77e6689d768d844545ff2fd2a60219af2c351fcaf35bffc92e13eaccea9c8742",
+ "backtest/fills.py": "a8177833e948cf3090b7b8f41a2199c56fdc15d3e4ffe1db2d918629009a1c91",
+ "backtest/grid.py": "2ce9260ab3241c4e461f9b7db6add278fe009feacbe8617f2b866c72c5a27c73",
+ "backtest/out/spread_table.csv": "6bb5f78dc36a821e0a56085288ca88d4437a51e8baf9e6bfa678800ae126525e",
+ "backtest/pit.py": "faa17b98047541eff1f139722a389fa607d503edbd9bfee68d047de6ea044c93",
+ "backtest/report.py": "5b8c64549c9f2d14a236972cab466452549d53b85de5e96d1b2fa664fe69ffad",
+ "backtest/run_model.py": "d9de6fc6ad0ff39840fd05e7903c530326ad5341b55b71edb5f13de33aff78ff",
+ "backtest/scoreboard.py": "4cef67e9683a0e612b07e0cc477eb25b1b5ed9bb2f91427abb4b81aaa40e2ccd",
+ "models/m1_projection/model.py": "fbb4fb5ae228458b143a7ad7679ef19fe7a90e4b11ed34f15a352b4f28421144",
+ "models/m1_projection/raw_train.parquet": "ac03cdd6284435eaba4340897c18882d3381e248367a542879539e00a4c3cebe",
+ "models/m1_projection/raw_train_late.parquet": "0027fc027abf4b37469254abe97c86c14c9c04178ee8279ca95cd06cf770d9be",
+ "models/m2_dynamics/model.py": "ba2f6efaf6f8a73582a1411a878af1207ab6c912ea806fd5b3adce424ae59f10",
+ "models/m3_market_blend/model.py": "dbb2922bf9655a30aa3f4b01071429a1fc8fefdb40bb269cbbf9ec65856711cd"
+}

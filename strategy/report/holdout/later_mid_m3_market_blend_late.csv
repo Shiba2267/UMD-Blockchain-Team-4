@@ -1,0 +1,4 @@
+comparison,n_rows,n_weeks,logloss_diff,lo,hi,p_value,median_hours_later
+model(fast time) - mid(kworb time),194,3,-0.007276400505475003,,,0.75,9.0
+mid(fast time) - mid(kworb time),194,3,-0.00046025490705296497,,,1.0,9.0
+"model(fast time) - mid(fast time), same rows",194,3,-0.006816145598422037,,,0.25,9.0

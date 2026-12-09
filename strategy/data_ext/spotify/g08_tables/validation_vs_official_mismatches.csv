@@ -1,0 +1,7 @@
+stream_date,song_key,track_id,title,flag,method,source,us_streams,off_streams,off_rank,rel_err,quality
+2026-08-24,golden|huntrx,1CPZ5BxNNd0n0nF4Orb9JS,Golden,observed,printed,team_spotify_daily_csv,352629,352564.0,105,0.00018436368999670983,printed_by_source
+2026-08-24,lushlife|zaralarsson,1rIKgCH4H52lrvDcz50hS8,Lush Life,observed,printed,team_spotify_daily_csv,308536,308779.0,164,-0.0007869706165250875,printed_by_source
+2026-10-30,somebodyswatchingmesingleversion|rockwell,2QN9zL3SzXdGqqmXO68gFp,Somebody's Watching Me - Single Version,observed,printed,wayback_kworb_us_daily,1162113,810232.0,10,0.4342965965303765,printed_by_source
+2026-10-31,somebodyswatchingmesingleversion|rockwell,2QN9zL3SzXdGqqmXO68gFp,Somebody's Watching Me - Single Version,observed,printed,kworb_live_track_page,2771252,2048277.0,5,0.3529673964995945,printed_by_source
+2026-10-31,expectations|oliviarodrigo,3XmwAZpIMNpTJy8faw3ajD,expectations,observed,printed,kworb_live_track_page,877746,524810.0,48,0.6725024294506583,printed_by_source|weekly_total_differs_from_sum_of_days
+2026-11-01,somebodyswatchingmesingleversion|rockwell,2QN9zL3SzXdGqqmXO68gFp,Somebody's Watching Me - Single Version,observed,printed,kworb_live_track_page,874085,537647.0,17,0.6257600247002215,printed_by_source

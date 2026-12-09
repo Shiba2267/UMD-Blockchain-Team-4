@@ -1,0 +1,7 @@
+song_key,chart_date,streams,n_vals,n_sources,min_streams,track_id,rank,source,capture_ts,best_streams,rel
+expectations|oliviarodrigo,2026-10-31,877746.0,3,4,352936.0,3XmwAZpIMNpTJy8faw3ajD,48.0,spotify_official_api,2026-12-01 19:50:23+00:00,524810.0,0.5979064558539714
+golden|huntrx,2026-08-24,352629.0,2,2,352564.0,1CPZ5BxNNd0n0nF4Orb9JS,105.0,spotify_official_api,2026-12-01 20:03:24+00:00,352564.0,0.00018432970629188184
+lushlife|zaralarsson,2026-08-24,308779.0,2,2,308536.0,1rIKgCH4H52lrvDcz50hS8,164.0,spotify_official_api,2026-12-01 20:03:24+00:00,308779.0,0.0007869706165250875
+somebodyswatchingmesingleversion|rockwell,2026-10-30,1162113.0,2,4,810232.0,2QN9zL3SzXdGqqmXO68gFp,10.0,spotify_official_api,2026-12-01 19:50:23+00:00,810232.0,0.3027941344774562
+somebodyswatchingmesingleversion|rockwell,2026-10-31,2771252.0,2,3,2048277.0,2QN9zL3SzXdGqqmXO68gFp,5.0,spotify_official_api,2026-12-01 19:50:23+00:00,2048277.0,0.26088388930346285
+somebodyswatchingmesingleversion|rockwell,2026-11-01,874085.0,2,3,537647.0,2QN9zL3SzXdGqqmXO68gFp,17.0,spotify_official_api,2026-12-01 19:50:22+00:00,537647.0,0.38490307006755636

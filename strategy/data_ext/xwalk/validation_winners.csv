@@ -1,0 +1,180 @@
+﻿market_id,family,rank,title_date,label,song_key,truth,result,source
+1129534,billboard_hot100,1,2026-01-17,The Fate Of Ophelia - Taylor Swift,thefateofophelia|taylorswift,Taylor Swift - The Fate Of Ophelia,match,billboard/hot100_weekly.parquet
+1171212,billboard_hot100,1,2026-01-24,I Just Might - Bruno Mars,ijustmight|brunomars,Bruno Mars - I Just Might,match,billboard/hot100_weekly.parquet
+1229341,billboard_hot100,1,2026-01-31,I Just Might - Bruno Mars,ijustmight|brunomars,Bruno Mars - I Just Might,match,billboard/hot100_weekly.parquet
+1278059,billboard_hot100,1,2026-02-07,Aperture - Harry Styles,aperture|harrystyles,Harry Styles - Aperture,match,billboard/hot100_weekly.parquet
+1326553,billboard_hot100,1,2026-02-14,Choosin’ Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+1363191,billboard_hot100,1,2026-02-21,DtMF - Bad Bunny,dtmf|badbunny,Bad Bunny - DTMF,match,billboard/hot100_weekly.parquet
+1390270,billboard_hot100,1,2026-02-28,Opalite - Taylor Swift,opalite|taylorswift,Taylor Swift - Opalite,match,billboard/hot100_weekly.parquet
+1429364,billboard_hot100,1,2026-03-07,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+1552637,billboard_hot100,1,2026-03-21,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+1630398,billboard_hot100,1,2026-03-28,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+1693783,billboard_hot100,1,2026-04-04,SWIM - BTS,swim|bts,BTS - Swim,match,billboard/hot100_weekly.parquet
+1794925,billboard_hot100,1,2026-04-11,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+1898753,billboard_hot100,1,2026-04-18,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+1937575,billboard_hot100,1,2026-04-25,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2007923,billboard_hot100,1,2026-05-02,Drop Dead - Olivia Rodrigo,dropdead|oliviarodrigo,Olivia Rodrigo - Drop Dead,match,billboard/hot100_weekly.parquet
+2069303,billboard_hot100,1,2026-05-09,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2183558,billboard_hot100,1,2026-05-16,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2253920,billboard_hot100,1,2026-05-23,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2302544,billboard_hot100,1,2026-05-30,Janice STFU - Drake,janicestfu|drake,Drake - Janice STFU,match,billboard/hot100_weekly.parquet
+2333603,billboard_hot100,1,2026-06-06,Janice STFU - Drake,janicestfu|drake,Drake - Janice STFU,match,billboard/hot100_weekly.parquet
+2448395,billboard_hot100,1,2026-06-20,"I Knew It, I Knew You - Taylor Swift",iknewitiknewyou|taylorswift,"Taylor Swift - I Knew It, I Knew You",match,billboard/hot100_weekly.parquet
+2609473,billboard_hot100,1,2026-06-27,"I Knew It, I Knew You - Taylor Swift",iknewitiknewyou|taylorswift,"Taylor Swift - I Knew It, I Knew You",match,billboard/hot100_weekly.parquet
+2670648,billboard_hot100,1,2026-07-04,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2696552,billboard_hot100,1,2026-07-11,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2783895,billboard_hot100,1,2026-07-18,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2882415,billboard_hot100,1,2026-07-25,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+2966809,billboard_hot100,1,2026-08-01,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+3094437,billboard_hot100,1,2026-08-08,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+3323701,billboard_hot100,1,2026-08-15,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+3421211,billboard_hot100,1,2026-08-22,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+3591423,billboard_hot100,1,2026-08-29,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+3768527,billboard_hot100,1,2026-09-05,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+3962529,billboard_hot100,1,2026-09-12,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+4231011,billboard_hot100,1,2026-09-19,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+4487916,billboard_hot100,1,2026-09-26,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+4711808,billboard_hot100,1,2026-10-03,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+4959427,billboard_hot100,1,2026-10-10,Patient Zero - Taylor Swift,patientzero|taylorswift,Taylor Swift - Patient Zero,match,billboard/hot100_weekly.parquet
+5220229,billboard_hot100,1,2026-10-17,Patient Zero - Taylor Swift,patientzero|taylorswift,Taylor Swift - Patient Zero,match,billboard/hot100_weekly.parquet
+5591329,billboard_hot100,1,2026-10-24,Patient Zero - Taylor Swift,patientzero|taylorswift,Taylor Swift - Patient Zero,match,billboard/hot100_weekly.parquet
+6096357,billboard_hot100,1,2026-11-07,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+1981480,billboard_hot100,2,2026-04-25,Man I Need - Olivia Dean,manineed|oliviadean,Olivia Dean - Man I Need,match,billboard/hot100_weekly.parquet
+2866085,billboard_hot100,2,2026-07-18,"I Knew It, I Knew You - Taylor Swift",iknewitiknewyou|taylorswift,"Taylor Swift - I Knew It, I Knew You",match,billboard/hot100_weekly.parquet
+2882439,billboard_hot100,2,2026-07-25,"I Knew It, I Knew You - Taylor Swift",iknewitiknewyou|taylorswift,"Taylor Swift - I Knew It, I Knew You",match,billboard/hot100_weekly.parquet
+2966827,billboard_hot100,2,2026-08-01,"I Knew It, I Knew You - Taylor Swift",iknewitiknewyou|taylorswift,"Taylor Swift - I Knew It, I Knew You",match,billboard/hot100_weekly.parquet
+3094459,billboard_hot100,2,2026-08-08,Been By Now - Morgan Wallen,beenbynow|morganwallen,Morgan Wallen - Been By Now,match,billboard/hot100_weekly.parquet
+3323720,billboard_hot100,2,2026-08-15,hate that i made you love me - Ariana Grande,hatethatimadeyouloveme|arianagrande,Ariana Grande - Hate That I Made You Love Me,match,billboard/hot100_weekly.parquet
+3421237,billboard_hot100,2,2026-08-22,"I Knew It, I Knew You - Taylor Swift",iknewitiknewyou|taylorswift,"Taylor Swift - I Knew It, I Knew You",match,billboard/hot100_weekly.parquet
+3591644,billboard_hot100,2,2026-08-29,Boston - Stella Lefty,boston|stellalefty,Stella Lefty - Boston,match,billboard/hot100_weekly.parquet
+3768541,billboard_hot100,2,2026-09-05,Boston - Stella Lefty,boston|stellalefty,Stella Lefty - Boston,match,billboard/hot100_weekly.parquet
+3962543,billboard_hot100,2,2026-09-12,Boston - Stella Lefty,boston|stellalefty,Stella Lefty - Boston,match,billboard/hot100_weekly.parquet
+4231023,billboard_hot100,2,2026-09-19,Boston - Stella Lefty,boston|stellalefty,Stella Lefty - Boston,match,billboard/hot100_weekly.parquet
+4487936,billboard_hot100,2,2026-09-26,Boston - Stella Lefty,boston|stellalefty,Stella Lefty - Boston,match,billboard/hot100_weekly.parquet
+4711820,billboard_hot100,2,2026-10-03,Boston - Stella Lefty,boston|stellalefty,Stella Lefty - Boston,match,billboard/hot100_weekly.parquet
+4959437,billboard_hot100,2,2026-10-10,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+5220240,billboard_hot100,2,2026-10-17,Choosin' Texas - Ella Langley,choosintexas|ellalangley,Ella Langley - Choosin' Texas,match,billboard/hot100_weekly.parquet
+5837111,billboard_hot100,2,2026-10-31,Housewife - Tate McRae,housewife|tatemcrae,Tate McRae - Housewife,match,billboard/hot100_weekly.parquet
+6096375,billboard_hot100,2,2026-11-07,Housewife - Tate McRae,housewife|tatemcrae,Tate McRae - Housewife,match,billboard/hot100_weekly.parquet
+683177,spotify_global,1,2025-11-20,The Fate of Ophelia by Taylor Swift,thefateofophelia|taylorswift,53iuhJlwXhSER5J2IYYv1W Taylor Swift - The Fate of Ophelia,match,"spotify/weekly_top200_{global,us}.parquet"
+707133,spotify_global,1,2025-12-05,The Fate of Ophelia - Taylor Swift,thefateofophelia|taylorswift,53iuhJlwXhSER5J2IYYv1W Taylor Swift - The Fate of Ophelia,match,"spotify/weekly_top200_{global,us}.parquet"
+836978,spotify_global,1,2025-12-11,The Fate of Ophelia - Taylor Swift,thefateofophelia|taylorswift,53iuhJlwXhSER5J2IYYv1W Taylor Swift - The Fate of Ophelia,match,"spotify/weekly_top200_{global,us}.parquet"
+920358,spotify_global,1,2025-12-18,The Fate of Ophelia - Taylor Swift,thefateofophelia|taylorswift,53iuhJlwXhSER5J2IYYv1W Taylor Swift - The Fate of Ophelia,match,"spotify/weekly_top200_{global,us}.parquet"
+972970,spotify_global,1,2025-12-26,Last Christmas - Wham!,lastchristmas|wham,2FRnf9qhLbvw8fu4IBXx78 Wham! - Last Christmas,match,"spotify/weekly_top200_{global,us}.parquet"
+1002439,spotify_global,1,2026-01-02,The Fate of Ophelia - Taylor Swift,thefateofophelia|taylorswift,53iuhJlwXhSER5J2IYYv1W Taylor Swift - The Fate of Ophelia,match,"spotify/weekly_top200_{global,us}.parquet"
+1089882,spotify_global,1,2026-01-09,End of Beginning - Djo,endofbeginning|djo,3qhlB30KknSejmIvZZLjOD Djo - End of Beginning,match,"spotify/weekly_top200_{global,us}.parquet"
+1143604,spotify_global,1,2026-01-16,End of Beginning - Djo,endofbeginning|djo,3qhlB30KknSejmIvZZLjOD Djo - End of Beginning,match,"spotify/weekly_top200_{global,us}.parquet"
+1198833,spotify_global,1,2026-01-23,End of Beginning - Djo,endofbeginning|djo,3qhlB30KknSejmIvZZLjOD Djo - End of Beginning,match,"spotify/weekly_top200_{global,us}.parquet"
+1249720,spotify_global,1,2026-01-30,End of Beginning - Djo,endofbeginning|djo,3qhlB30KknSejmIvZZLjOD Djo - End of Beginning,match,"spotify/weekly_top200_{global,us}.parquet"
+1299394,spotify_global,1,2026-02-06,End of Beginning - Djo,endofbeginning|djo,3qhlB30KknSejmIvZZLjOD Djo - End of Beginning,match,"spotify/weekly_top200_{global,us}.parquet"
+1345628,spotify_global,1,2026-02-13,DtMF - Bad Bunny,dtmf|badbunny,3sK8wGT43QFpWrvNQsrQya Bad Bunny - DtMF,match,"spotify/weekly_top200_{global,us}.parquet"
+1373198,spotify_global,1,2026-02-20,DtMF - Bad Bunny,dtmf|badbunny,3sK8wGT43QFpWrvNQsrQya Bad Bunny - DtMF,match,"spotify/weekly_top200_{global,us}.parquet"
+1402709,spotify_global,1,2026-02-27,DtMF - Bad Bunny,dtmf|badbunny,3sK8wGT43QFpWrvNQsrQya Bad Bunny - DtMF,match,"spotify/weekly_top200_{global,us}.parquet"
+1516231,spotify_global,1,2026-03-13,American Girls - Harry Styles,americangirls|harrystyles,7gtG45ieyQzKtNKobfLd49 Harry Styles - American Girls,match,"spotify/weekly_top200_{global,us}.parquet"
+1663345,spotify_global,1,2026-03-27,SWIM - BTS,swim|bts,68lbSrXDORS51pmyjZv712 BTS - SWIM,match,"spotify/weekly_top200_{global,us}.parquet"
+1746779,spotify_global,1,2026-04-03,SWIM - BTS,swim|bts,68lbSrXDORS51pmyjZv712 BTS - SWIM,match,"spotify/weekly_top200_{global,us}.parquet"
+1850759,spotify_global,1,2026-04-10,SWIM - BTS,swim|bts,68lbSrXDORS51pmyjZv712 BTS - SWIM,match,"spotify/weekly_top200_{global,us}.parquet"
+1939218,spotify_global,1,2026-04-17,SWIM - BTS,swim|bts,68lbSrXDORS51pmyjZv712 BTS - SWIM,match,"spotify/weekly_top200_{global,us}.parquet"
+2006643,spotify_global,1,2026-04-24,"Beauty and a Beat - Justin Bieber, Nicki Minaj",beautyandabeat|justinbieber,6QFCMUUq1T2Vf5sFUXcuQ7 Justin Bieber - Beauty And A Beat,match,"spotify/weekly_top200_{global,us}.parquet"
+2096901,spotify_global,1,2026-05-01,"Beauty and a Beat - Justin Bieber, Nicki Minaj",beautyandabeat|justinbieber,6QFCMUUq1T2Vf5sFUXcuQ7 Justin Bieber - Beauty And A Beat,match,"spotify/weekly_top200_{global,us}.parquet"
+2133747,spotify_global,1,2026-05-08,"Beauty and a Beat - Justin Bieber, Nicki Minaj",beautyandabeat|justinbieber,6QFCMUUq1T2Vf5sFUXcuQ7 Justin Bieber - Beauty And A Beat,match,"spotify/weekly_top200_{global,us}.parquet"
+2190207,spotify_global,1,2026-05-15,"Beauty and a Beat - Justin Bieber, Nicki Minaj",beautyandabeat|justinbieber,6QFCMUUq1T2Vf5sFUXcuQ7 Justin Bieber - Beauty And A Beat,match,"spotify/weekly_top200_{global,us}.parquet"
+2272106,spotify_global,1,2026-05-22,Billie Jean - Michael Jackson,billiejean|michaeljackson,7J1uxwnxfQLu4APicE5Rnj Michael Jackson - Billie Jean,match,"spotify/weekly_top200_{global,us}.parquet"
+2333465,spotify_global,1,2026-05-29,Billie Jean - Michael Jackson,billiejean|michaeljackson,7J1uxwnxfQLu4APicE5Rnj Michael Jackson - Billie Jean,match,"spotify/weekly_top200_{global,us}.parquet"
+2447381,spotify_global,1,2026-06-12,hate that i made you love me - Ariana Grande,hatethatimadeyouloveme|arianagrande,20jbSiX29FDX4oQxBXyUEi Ariana Grande - hate that i made you love me,match,"spotify/weekly_top200_{global,us}.parquet"
+2543008,spotify_global,1,2026-06-19,Stupid Song - Olivia Rodrigo,stupidsong|oliviarodrigo,49j6SvuvWfbEKZKzsHCdLJ Olivia Rodrigo - stupid song,match,"spotify/weekly_top200_{global,us}.parquet"
+2643891,spotify_global,1,2026-06-26,Stupid Song - Olivia Rodrigo,stupidsong|oliviarodrigo,49j6SvuvWfbEKZKzsHCdLJ Olivia Rodrigo - stupid song,match,"spotify/weekly_top200_{global,us}.parquet"
+2696518,spotify_global,1,2026-07-03,Billie Jean - Michael Jackson,billiejean|michaeljackson,7J1uxwnxfQLu4APicE5Rnj Michael Jackson - Billie Jean,match,"spotify/weekly_top200_{global,us}.parquet"
+2882359,spotify_global,1,2026-07-17,"Dai Dai - Shakira, Burna Boy",daidai|shakira,0kosUz0jePvjiz4ctmR6wL Shakira - Dai Dai,match,"spotify/weekly_top200_{global,us}.parquet"
+2966598,spotify_global,1,2026-07-24,"Dai Dai - Shakira, Burna Boy",daidai|shakira,0kosUz0jePvjiz4ctmR6wL Shakira - Dai Dai,match,"spotify/weekly_top200_{global,us}.parquet"
+3094267,spotify_global,1,2026-07-31,"Dai Dai - Shakira, Burna Boy",daidai|shakira,0kosUz0jePvjiz4ctmR6wL Shakira - Dai Dai,match,"spotify/weekly_top200_{global,us}.parquet"
+3247720,spotify_global,1,2026-08-07,hate that i made you love me - Ariana Grande,hatethatimadeyouloveme|arianagrande,20jbSiX29FDX4oQxBXyUEi Ariana Grande - hate that i made you love me,match,"spotify/weekly_top200_{global,us}.parquet"
+3421121,spotify_global,1,2026-08-14,"Dai Dai - Shakira, Burna Boy",daidai|shakira,0kosUz0jePvjiz4ctmR6wL Shakira - Dai Dai,match,"spotify/weekly_top200_{global,us}.parquet"
+3591341,spotify_global,1,2026-08-21,"Dai Dai - Shakira, Burna Boy",daidai|shakira,0kosUz0jePvjiz4ctmR6wL Shakira - Dai Dai,match,"spotify/weekly_top200_{global,us}.parquet"
+3768380,spotify_global,1,2026-08-28,Earrings - Malcolm Todd,earrings|malcolmtodd,0eAuGrXyGFYwur9ARUe7LJ Malcolm Todd - Earrings,match,"spotify/weekly_top200_{global,us}.parquet"
+3962426,spotify_global,1,2026-09-04,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+4230853,spotify_global,1,2026-09-11,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+4487967,spotify_global,1,2026-09-18,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+4711683,spotify_global,1,2026-09-25,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+4960834,spotify_global,1,2026-10-02,Patient Zero - Taylor Swift,patientzero|taylorswift,11hcBLPtbMp4aQI6zGQLub Taylor Swift - Patient Zero,match,"spotify/weekly_top200_{global,us}.parquet"
+5219980,spotify_global,1,2026-10-09,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+5636299,spotify_global,1,2026-10-16,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+6096326,spotify_global,1,2026-10-30,Housewife - Tate McRae,housewife|tatemcrae,2sFepQNyl1WjpROruP8bJ0 Tate McRae - Housewife,match,"spotify/weekly_top200_{global,us}.parquet"
+6477327,spotify_global,1,2026-11-06,Housewife - Tate McRae,housewife|tatemcrae,2sFepQNyl1WjpROruP8bJ0 Tate McRae - Housewife,match,"spotify/weekly_top200_{global,us}.parquet"
+6752314,spotify_global,1,2026-11-13,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+2966631,spotify_global,2,2026-07-24,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,beautyandabeat|justinbieber,6QFCMUUq1T2Vf5sFUXcuQ7 Justin Bieber - Beauty And A Beat,match,"spotify/weekly_top200_{global,us}.parquet"
+3094284,spotify_global,2,2026-07-31,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,beautyandabeat|justinbieber,6QFCMUUq1T2Vf5sFUXcuQ7 Justin Bieber - Beauty And A Beat,match,"spotify/weekly_top200_{global,us}.parquet"
+3247733,spotify_global,2,2026-08-07,Petal - Ariana Grande,petal|arianagrande,70pVCVMGjmIWPbWXDwf11e Ariana Grande - petal,match,"spotify/weekly_top200_{global,us}.parquet"
+3421157,spotify_global,2,2026-08-14,hate that i made you love me - Ariana Grande,hatethatimadeyouloveme|arianagrande,20jbSiX29FDX4oQxBXyUEi Ariana Grande - hate that i made you love me,match,"spotify/weekly_top200_{global,us}.parquet"
+3591365,spotify_global,2,2026-08-21,Loser - Tame Impala,loser|tameimpala,7bxaFZ1O3cHkgLKMsdC3xR Tame Impala - Loser,match,"spotify/weekly_top200_{global,us}.parquet"
+3768409,spotify_global,2,2026-08-28,Loser - Tame Impala,loser|tameimpala,7bxaFZ1O3cHkgLKMsdC3xR Tame Impala - Loser,match,"spotify/weekly_top200_{global,us}.parquet"
+3962439,spotify_global,2,2026-09-04,Beauty and a Beat - Justin Bieber ft. Nicki Minaj,beautyandabeat|justinbieber,6QFCMUUq1T2Vf5sFUXcuQ7 Justin Bieber - Beauty And A Beat,match,"spotify/weekly_top200_{global,us}.parquet"
+4230917,spotify_global,2,2026-09-11,Earrings - Malcolm Todd,earrings|malcolmtodd,0eAuGrXyGFYwur9ARUe7LJ Malcolm Todd - Earrings,match,"spotify/weekly_top200_{global,us}.parquet"
+4487981,spotify_global,2,2026-09-18,Earrings - Malcolm Todd,earrings|malcolmtodd,0eAuGrXyGFYwur9ARUe7LJ Malcolm Todd - Earrings,match,"spotify/weekly_top200_{global,us}.parquet"
+4711766,spotify_global,2,2026-09-25,Nicole Kidman - ADÉLA,nicolekidman|adela,70cHKK8bHAfJrOGVnfRG9J ADÉLA - Nicole Kidman,match,"spotify/weekly_top200_{global,us}.parquet"
+4960846,spotify_global,2,2026-10-02,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+5219996,spotify_global,2,2026-10-09,Nicole Kidman - ADÉLA,nicolekidman|adela,70cHKK8bHAfJrOGVnfRG9J ADÉLA - Nicole Kidman,match,"spotify/weekly_top200_{global,us}.parquet"
+5636317,spotify_global,2,2026-10-16,Nicole Kidman - ADÉLA,nicolekidman|adela,70cHKK8bHAfJrOGVnfRG9J ADÉLA - Nicole Kidman,match,"spotify/weekly_top200_{global,us}.parquet"
+6096334,spotify_global,2,2026-10-30,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+6477344,spotify_global,2,2026-11-06,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+6752325,spotify_global,2,2026-11-13,Housewife - Tate McRae,housewife|tatemcrae,2sFepQNyl1WjpROruP8bJ0 Tate McRae - Housewife,match,"spotify/weekly_top200_{global,us}.parquet"
+920528,spotify_us,1,2025-12-18,Rockin' Around The Christmas Tree - Brenda Lee,rockinaroundthechristmastree|brendalee,2EjXfH91m7f8HiJN1yQg97 Brenda Lee - Rockin' Around The Christmas Tree,match,"spotify/weekly_top200_{global,us}.parquet"
+972936,spotify_us,1,2025-12-26,Rockin' Around The Christmas Tree - Brenda Lee,rockinaroundthechristmastree|brendalee,2EjXfH91m7f8HiJN1yQg97 Brenda Lee - Rockin' Around The Christmas Tree,match,"spotify/weekly_top200_{global,us}.parquet"
+1002630,spotify_us,1,2026-01-02,The Fate of Ophelia - Taylor Swift,thefateofophelia|taylorswift,53iuhJlwXhSER5J2IYYv1W Taylor Swift - The Fate of Ophelia,match,"spotify/weekly_top200_{global,us}.parquet"
+1089969,spotify_us,1,2026-01-09,End of Beginning - Djo,endofbeginning|djo,3qhlB30KknSejmIvZZLjOD Djo - End of Beginning,match,"spotify/weekly_top200_{global,us}.parquet"
+1143630,spotify_us,1,2026-01-16,End of Beginning - Djo,endofbeginning|djo,3qhlB30KknSejmIvZZLjOD Djo - End of Beginning,match,"spotify/weekly_top200_{global,us}.parquet"
+1198810,spotify_us,1,2026-01-23,I Just Might - Bruno Mars,ijustmight|brunomars,12bYYQaLqHliSXvRIYlq8G Bruno Mars - I Just Might,match,"spotify/weekly_top200_{global,us}.parquet"
+1249572,spotify_us,1,2026-01-30,Aperture - Harry Styles,aperture|harrystyles,45Z3m6yazmAi4jZuW0tzW0 Harry Styles - Aperture,match,"spotify/weekly_top200_{global,us}.parquet"
+1299371,spotify_us,1,2026-02-06,The Great Divide - Noah Kahan,thegreatdivide|noahkahan,77zqs8ucHCSk5jh9TYec4b Noah Kahan - The Great Divide,match,"spotify/weekly_top200_{global,us}.parquet"
+1345695,spotify_us,1,2026-02-13,DtMF - Bad Bunny,dtmf|badbunny,3sK8wGT43QFpWrvNQsrQya Bad Bunny - DtMF,match,"spotify/weekly_top200_{global,us}.parquet"
+1373244,spotify_us,1,2026-02-20,DtMF - Bad Bunny,dtmf|badbunny,3sK8wGT43QFpWrvNQsrQya Bad Bunny - DtMF,match,"spotify/weekly_top200_{global,us}.parquet"
+1402683,spotify_us,1,2026-02-27,DtMF - Bad Bunny,dtmf|badbunny,3sK8wGT43QFpWrvNQsrQya Bad Bunny - DtMF,match,"spotify/weekly_top200_{global,us}.parquet"
+1515786,spotify_us,1,2026-03-13,American Girls - Harry Styles,americangirls|harrystyles,7gtG45ieyQzKtNKobfLd49 Harry Styles - American Girls,match,"spotify/weekly_top200_{global,us}.parquet"
+1570678,spotify_us,1,2026-03-20,"Stateside + Zara Larsson - PinkPantheress, Zara Larsson",stateside|pinkpantheress,1DwscornXpj8fmOmYVlqZt PinkPantheress - Stateside + Zara Larsson,match,"spotify/weekly_top200_{global,us}.parquet"
+1663299,spotify_us,1,2026-03-27,Babydoll - Dominic Fike,babydoll|dominicfike,7yNf9YjeO5JXUE3JEBgnYc Dominic Fike - Babydoll,match,"spotify/weekly_top200_{global,us}.parquet"
+1746636,spotify_us,1,2026-04-03,Babydoll - Dominic Fike,babydoll|dominicfike,7yNf9YjeO5JXUE3JEBgnYc Dominic Fike - Babydoll,match,"spotify/weekly_top200_{global,us}.parquet"
+1850885,spotify_us,1,2026-04-10,Choosin' Texas - Ella Langley,choosintexas|ellalangley,65DbTqJKhbwqYbZ1Okr0rc Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+1939241,spotify_us,1,2026-04-17,Choosin' Texas - Ella Langley,choosintexas|ellalangley,65DbTqJKhbwqYbZ1Okr0rc Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+2006670,spotify_us,1,2026-04-24,Drop Dead - Olivia Rodrigo,dropdead|oliviarodrigo,6gkbtMtioHgtyGjrMel6ei Olivia Rodrigo - drop dead,match,"spotify/weekly_top200_{global,us}.parquet"
+2096914,spotify_us,1,2026-05-01,Doors - Noah Kahan,doors|noahkahan,3iU2qsthCTo5EeTE03l3Si Noah Kahan - Doors,match,"spotify/weekly_top200_{global,us}.parquet"
+2133765,spotify_us,1,2026-05-08,Drop Dead - Olivia Rodrigo,dropdead|oliviarodrigo,7Hc6qcJG4NtyZgbNvQyd8U Olivia Rodrigo - drop dead,match,"spotify/weekly_top200_{global,us}.parquet"
+2190229,spotify_us,1,2026-05-15,Choosin' Texas - Ella Langley,choosintexas|ellalangley,65DbTqJKhbwqYbZ1Okr0rc Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+2272135,spotify_us,1,2026-05-22,Janice STFU - Drake,janicestfu|drake,514joG57v4yKTsfQmz7stz Drake - Janice STFU,match,"spotify/weekly_top200_{global,us}.parquet"
+2333534,spotify_us,1,2026-05-29,Janice STFU - Drake,janicestfu|drake,514joG57v4yKTsfQmz7stz Drake - Janice STFU,match,"spotify/weekly_top200_{global,us}.parquet"
+2447419,spotify_us,1,2026-06-12,Choosin' Texas - Ella Langley,choosintexas|ellalangley,65DbTqJKhbwqYbZ1Okr0rc Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+2543032,spotify_us,1,2026-06-19,Stupid Song - Olivia Rodrigo,stupidsong|oliviarodrigo,49j6SvuvWfbEKZKzsHCdLJ Olivia Rodrigo - stupid song,match,"spotify/weekly_top200_{global,us}.parquet"
+2609577,spotify_us,1,2026-06-26,Stupid Song - Olivia Rodrigo,stupidsong|oliviarodrigo,49j6SvuvWfbEKZKzsHCdLJ Olivia Rodrigo - stupid song,match,"spotify/weekly_top200_{global,us}.parquet"
+2696489,spotify_us,1,2026-07-03,Choosin’ Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+2882391,spotify_us,1,2026-07-17,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+2966689,spotify_us,1,2026-07-24,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+3094392,spotify_us,1,2026-07-31,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+3247759,spotify_us,1,2026-08-07,Petal - Ariana Grande,petal|arianagrande,70pVCVMGjmIWPbWXDwf11e Ariana Grande - petal,match,"spotify/weekly_top200_{global,us}.parquet"
+3434019,spotify_us,1,2026-08-14,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+3591396,spotify_us,1,2026-08-21,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+3768447,spotify_us,1,2026-08-28,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+3962495,spotify_us,1,2026-09-04,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+4230936,spotify_us,1,2026-09-11,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+4488002,spotify_us,1,2026-09-18,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+4711781,spotify_us,1,2026-09-25,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+4960476,spotify_us,1,2026-10-02,Patient Zero - Taylor Swift,patientzero|taylorswift,11hcBLPtbMp4aQI6zGQLub Taylor Swift - Patient Zero,match,"spotify/weekly_top200_{global,us}.parquet"
+5220012,spotify_us,1,2026-10-09,Patient Zero - Taylor Swift,patientzero|taylorswift,11hcBLPtbMp4aQI6zGQLub Taylor Swift - Patient Zero,match,"spotify/weekly_top200_{global,us}.parquet"
+5837546,spotify_us,1,2026-10-23,Housewife - Tate McRae,housewife|tatemcrae,2sFepQNyl1WjpROruP8bJ0 Tate McRae - Housewife,match,"spotify/weekly_top200_{global,us}.parquet"
+6096299,spotify_us,1,2026-10-30,Housewife - Tate McRae,housewife|tatemcrae,2sFepQNyl1WjpROruP8bJ0 Tate McRae - Housewife,match,"spotify/weekly_top200_{global,us}.parquet"
+6477356,spotify_us,1,2026-11-06,Housewife - Tate McRae,housewife|tatemcrae,2sFepQNyl1WjpROruP8bJ0 Tate McRae - Housewife,match,"spotify/weekly_top200_{global,us}.parquet"
+6752343,spotify_us,1,2026-11-13,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+2966707,spotify_us,2,2026-07-24,Earrings - Malcolm Todd,earrings|malcolmtodd,0eAuGrXyGFYwur9ARUe7LJ Malcolm Todd - Earrings,match,"spotify/weekly_top200_{global,us}.parquet"
+3094402,spotify_us,2,2026-07-31,Been By Now - Morgan Wallen,beenbynow|morganwallen,3xwMjQriBVW0OGEvNKo9c0 Morgan Wallen - Been By Now,match,"spotify/weekly_top200_{global,us}.parquet"
+3247789,spotify_us,2,2026-08-07,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+3434044,spotify_us,2,2026-08-14,Earrings - Malcolm Todd,earrings|malcolmtodd,0eAuGrXyGFYwur9ARUe7LJ Malcolm Todd - Earrings,match,"spotify/weekly_top200_{global,us}.parquet"
+3591405,spotify_us,2,2026-08-21,Oh Yeah? - Steve Lacy,ohyeah|stevelacy,22NHkFYbgxB2Zirj29Gbp8 Steve Lacy - oh yeah?,match,"spotify/weekly_top200_{global,us}.parquet"
+3768478,spotify_us,2,2026-08-28,Earrings - Malcolm Todd,earrings|malcolmtodd,0eAuGrXyGFYwur9ARUe7LJ Malcolm Todd - Earrings,match,"spotify/weekly_top200_{global,us}.parquet"
+3962510,spotify_us,2,2026-09-04,Earrings - Malcolm Todd,earrings|malcolmtodd,0eAuGrXyGFYwur9ARUe7LJ Malcolm Todd - Earrings,match,"spotify/weekly_top200_{global,us}.parquet"
+4230945,spotify_us,2,2026-09-11,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+4488011,spotify_us,2,2026-09-18,"BbY WOW - KAROL G, Judeline, rusowsky",bbywow|karolg,3h5T5JypYU7huFiVYhv1dr KAROL G - BbY WOW,match,"spotify/weekly_top200_{global,us}.parquet"
+4711797,spotify_us,2,2026-09-25,Nicole Kidman - ADÉLA,nicolekidman|adela,70cHKK8bHAfJrOGVnfRG9J ADÉLA - Nicole Kidman,match,"spotify/weekly_top200_{global,us}.parquet"
+4960817,spotify_us,2,2026-10-02,Cleveland! - Taylor Swift,cleveland|taylorswift,7uxkx8HPBYkJKcimOyggUM Taylor Swift - Cleveland!,match,"spotify/weekly_top200_{global,us}.parquet"
+5220038,spotify_us,2,2026-10-09,Nicole Kidman - ADÉLA,nicolekidman|adela,70cHKK8bHAfJrOGVnfRG9J ADÉLA - Nicole Kidman,match,"spotify/weekly_top200_{global,us}.parquet"
+5636292,spotify_us,2,2026-10-16,Choosin' Texas - Ella Langley,choosintexas|ellalangley,7scFxt9VhL4FJwuPSfRlfN Ella Langley - Choosin' Texas,match,"spotify/weekly_top200_{global,us}.parquet"
+6096307,spotify_us,2,2026-10-30,Nicole Kidman - ADÉLA,nicolekidman|adela,70cHKK8bHAfJrOGVnfRG9J ADÉLA - Nicole Kidman,match,"spotify/weekly_top200_{global,us}.parquet"
+6477374,spotify_us,2,2026-11-06,Nicole Kidman - ADÉLA,nicolekidman|adela,70cHKK8bHAfJrOGVnfRG9J ADÉLA - Nicole Kidman,match,"spotify/weekly_top200_{global,us}.parquet"
+6752359,spotify_us,2,2026-11-13,Housewife - Tate McRae,housewife|tatemcrae,2sFepQNyl1WjpROruP8bJ0 Tate McRae - Housewife,match,"spotify/weekly_top200_{global,us}.parquet"

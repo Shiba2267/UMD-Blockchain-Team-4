@@ -1,0 +1,10 @@
+dataset,file,coverage,period,note
+Polymarket events (Spotify Global #1 and #2),data_ext/pm/event_master.csv,"74 events: 64 resolved training events (48 #1, 16 #2), 8 holdout (6 resolved, 2 open), 2 void stubs",title dates 2025-11-20 to 2026-12-11,"Gamma API; outcome, tracking week, fee flag, late-chart flag per event"
+Polymarket 10-minute midpoints,data_ext/pm/prices_10m_all.parquet,"563,265 rows for Spotify Global (1,792,797 all families)",2025-11-15 01:30:05 to 2026-12-07 02:59:12,"order-book midpoints, not trade prices; 1-minute mids in pm/prices_1m/"
+Polymarket trade tape,data_ext/pm/tape_all_roles.parquet,"98,237 fill rows for Spotify Global, taker notional $1,730,745",2025-11-15 02:47:28 to 2026-12-07 01:31:47,every fill with a taker flag; the only historical evidence of executable prices
+Spotify Global daily streams per song,data_ext/spotify/global_daily_song.parquet,"82,632 song-days, 1,312 songs, 448 days; cell flags: observed 50.1%, derived_exact 24.4%, official 23.9%, derived_approx 1.4%, missing 0.2%",2025-09-19 to 2026-12-10,"kworb mirror + official files + repairs; keyed by stream date, not by publication time"
+Spotify Global weekly Top 200 (truth),data_ext/spotify/weekly_top200_global.parquet,"37,663 rows, 208 weeks",weeks ending 2022-12-15 to 2026-12-03,independent label source for the weekly winner
+Long weekly history,data_ext/history/spotify_weekly_2023_2025.parquet,"49,963 rows, 144 weeks",weeks ending 2022-12-29 to 2025-09-25,priors only; ends before the first event
+Prior holiday seasons (daily),data_ext/holiday/spotify_daily_prior_seasons.parquet,"27,982 rows, seasons [2023, 2024]",2023-11-01 00:00:00 to 2025-01-15 00:00:00,holiday ramp profile for m1 and m2; sparse
+Market-to-song crosswalk,data_ext/xwalk/market_to_song.csv,"1,847 named markets mapped to a song key (all three music families)",,hand-reviewed 2026-12-01
+Order-book snapshots,data_ext/live/books/,"2,881 token snapshots on 2 days",2026-12-01T09:37 to 2026-12-07T03:18,forward only; used for the spread table (Billboard and Spotify US books only)

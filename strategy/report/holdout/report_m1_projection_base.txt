@@ -1,0 +1,68 @@
+model=m1_projection  timing=base  events=6  weeks=3  rows_scored=677  trades=5  comparisons_tried=362  intervals=0
+rule={'after_first_print_fill': False, 'allow_no_tape_fill': False, 'days_known': None, 'fallback_min_mid': 0.05, 'feeds': None, 'max_price': 1.0, 'min_price': 0.0, 'name': '', 'net_of_fee': False, 'no_tape_fill_cap_usd': 25.0, 'one_position_per': 'market', 'participation': 0.25, 'require_coherent': True, 'side': 'yes', 'stake_usd': 100.0, 'threshold': 0.05, 'trigger_on': 'quote'}
+ feed       rows                     segment  n_rows  n_weeks  logloss_model  logloss_mid  logloss_diff  logloss_diff_lo  logloss_diff_hi  p_value  p_holm
+ fast   coherent                         all     213        3         0.0640       0.0927       -0.0288              NaN              NaN   0.5000  1.0000
+ fast   coherent              ex_top2_events     213        3         0.0640       0.0927       -0.0288              NaN              NaN   0.5000  1.0000
+ fast   coherent             post_2026-04-10     213        3         0.0640       0.0927       -0.0288              NaN              NaN   0.5000  1.0000
+ fast   coherent ex_2_most_influential_weeks      94        1         0.0322       0.0178        0.0144              NaN              NaN      NaN     NaN
+ fast   coherent          ex_week_2026-10-08     213        3         0.0640       0.0927       -0.0288              NaN              NaN   0.5000  1.0000
+ fast   coherent             ex_holiday_2025     213        3         0.0640       0.0927       -0.0288              NaN              NaN   0.5000  1.0000
+ fast   coherent ex_repricing_after_decision     213        3         0.0640       0.0927       -0.0288              NaN              NaN   0.5000  1.0000
+ fast all_priced                         all     337        3         0.1012       0.1138       -0.0126              NaN              NaN   0.5000  1.0000
+ fast all_priced              ex_top2_events     337        3         0.1012       0.1138       -0.0126              NaN              NaN   0.5000  1.0000
+ fast all_priced             post_2026-04-10     337        3         0.1012       0.1138       -0.0126              NaN              NaN   0.5000  1.0000
+ fast all_priced ex_2_most_influential_weeks     141        1         0.0466       0.0330        0.0136              NaN              NaN      NaN     NaN
+ fast all_priced          ex_week_2026-10-08     337        3         0.1012       0.1138       -0.0126              NaN              NaN   0.5000  1.0000
+ fast all_priced             ex_holiday_2025     337        3         0.1012       0.1138       -0.0126              NaN              NaN   0.5000  1.0000
+ fast all_priced ex_repricing_after_decision     337        3         0.1012       0.1138       -0.0126              NaN              NaN   0.5000  1.0000
+kworb   coherent                         all     257        3         0.0660       0.0569        0.0091              NaN              NaN   0.5000  1.0000
+kworb   coherent              ex_top2_events     257        3         0.0660       0.0569        0.0091              NaN              NaN   0.5000  1.0000
+kworb   coherent             post_2026-04-10     257        3         0.0660       0.0569        0.0091              NaN              NaN   0.5000  1.0000
+kworb   coherent ex_2_most_influential_weeks      70        1         0.0698       0.0710       -0.0013              NaN              NaN      NaN     NaN
+kworb   coherent          ex_week_2026-10-08     257        3         0.0660       0.0569        0.0091              NaN              NaN   0.5000  1.0000
+kworb   coherent             ex_holiday_2025     257        3         0.0660       0.0569        0.0091              NaN              NaN   0.5000  1.0000
+kworb   coherent ex_repricing_after_decision     257        3         0.0660       0.0569        0.0091              NaN              NaN   0.5000  1.0000
+kworb all_priced                         all     340        3         0.1019       0.0809        0.0211              NaN              NaN   0.5000  1.0000
+kworb all_priced              ex_top2_events     340        3         0.1019       0.0809        0.0211              NaN              NaN   0.5000  1.0000
+kworb all_priced             post_2026-04-10     340        3         0.1019       0.0809        0.0211              NaN              NaN   0.5000  1.0000
+kworb all_priced ex_2_most_influential_weeks      70        1         0.0698       0.0710       -0.0013              NaN              NaN      NaN     NaN
+kworb all_priced          ex_week_2026-10-08     340        3         0.1019       0.0809        0.0211              NaN              NaN   0.5000  1.0000
+kworb all_priced             ex_holiday_2025     340        3         0.1019       0.0809        0.0211              NaN              NaN   0.5000  1.0000
+kworb all_priced ex_repricing_after_decision     340        3         0.1019       0.0809        0.0211              NaN              NaN   0.5000  1.0000
+ both   coherent                         all     470        3         0.0651       0.0731       -0.0080              NaN              NaN   0.7500     NaN
+ both   coherent              ex_top2_events     470        3         0.0651       0.0731       -0.0080              NaN              NaN   0.7500  1.0000
+ both   coherent             post_2026-04-10     470        3         0.0651       0.0731       -0.0080              NaN              NaN   0.7500  1.0000
+ both   coherent ex_2_most_influential_weeks     135        1         0.0707       0.0843       -0.0136              NaN              NaN      NaN     NaN
+ both   coherent          ex_week_2026-10-08     470        3         0.0651       0.0731       -0.0080              NaN              NaN   0.7500  1.0000
+ both   coherent             ex_holiday_2025     470        3         0.0651       0.0731       -0.0080              NaN              NaN   0.7500  1.0000
+ both   coherent ex_repricing_after_decision     470        3         0.0651       0.0731       -0.0080              NaN              NaN   0.7500  1.0000
+ both all_priced                         all     677        3         0.1016       0.0973        0.0043              NaN              NaN   0.7500  1.0000
+ both all_priced              ex_top2_events     677        3         0.1016       0.0973        0.0043              NaN              NaN   0.7500  1.0000
+ both all_priced             post_2026-04-10     677        3         0.1016       0.0973        0.0043              NaN              NaN   0.7500  1.0000
+ both all_priced ex_2_most_influential_weeks     252        1         0.1783       0.1701        0.0082              NaN              NaN      NaN     NaN
+ both all_priced          ex_week_2026-10-08     677        3         0.1016       0.0973        0.0043              NaN              NaN   0.7500  1.0000
+ both all_priced             ex_holiday_2025     677        3         0.1016       0.0973        0.0043              NaN              NaN   0.7500  1.0000
+ both all_priced ex_repricing_after_decision     677        3         0.1016       0.0973        0.0043              NaN              NaN   0.7500  1.0000
+ feed                      segment  n_trades  n_weeks  n_wins  n_tape_fills  cost_usd  pnl_usd  pnl_per_dollar  pnl_per_dollar_lo  pnl_per_dollar_hi  p_value  p_holm  pnl_per_share  mean_price
+ fast                          all         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast               ex_top2_events         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast          ex_largest_position         4   2.0000  1.0000        4.0000   18.6837  -7.9130         -0.4235                NaN                NaN   0.5000  1.0000         0.1310      0.1180
+ fast            ex_largest_market         4   2.0000  1.0000        4.0000   18.6837  -7.9130         -0.4235                NaN                NaN   0.5000  1.0000         0.1310      0.1180
+ fast ex_2_most_influential_events         1   1.0000  0.0000        1.0000    1.8040  -1.8192         -1.0084                NaN                NaN      NaN     NaN        -0.1568      0.1555
+ fast              ex_largest_week         1   1.0000  0.0000        1.0000    1.8040  -1.8192         -1.0084                NaN                NaN      NaN     NaN        -0.1568      0.1555
+ fast  ex_2_most_influential_weeks         0      NaN     NaN           NaN       NaN      NaN             NaN                NaN                NaN      NaN     NaN            NaN         NaN
+ fast           ex_week_2026-10-08         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast              ex_holiday_2025         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast               pre_2026-04-10         0      NaN     NaN           NaN       NaN      NaN             NaN                NaN                NaN      NaN     NaN            NaN         NaN
+ fast              post_2026-04-10         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast              tape_fills_only         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast            no_tape_fill_only         0      NaN     NaN           NaN       NaN      NaN             NaN                NaN                NaN      NaN     NaN            NaN         NaN
+ fast     repricing_after_decision         0      NaN     NaN           NaN       NaN      NaN             NaN                NaN                NaN      NaN     NaN            NaN         NaN
+ fast  ex_repricing_after_decision         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast                       rank=1         2   1.0000  1.0000        2.0000  113.7395  47.6989          0.4194                NaN                NaN      NaN     NaN         0.1012      0.3970
+ fast                       rank=2         3   2.0000  1.0000        3.0000    4.9442   5.9396          1.2013                NaN                NaN   1.0000  1.0000         0.2340      0.0985
+ fast                     side=yes         5   2.0000  2.0000        5.0000  118.6837  53.6385          0.4519                NaN                NaN   1.0000  1.0000         0.1809      0.2179
+ fast                 days_known=2         1   1.0000  0.0000        1.0000    1.8040  -1.8192         -1.0084                NaN                NaN      NaN     NaN        -0.1568      0.1555
+ fast                 days_known=3         3   1.0000  1.0000        3.0000   16.8797  -6.0938         -0.3610                NaN                NaN      NaN     NaN         0.2270      0.1055
+ fast                 days_known=4         1   1.0000  1.0000        1.0000  100.0000  61.5515          0.6155                NaN                NaN      NaN     NaN         0.3802      0.6177
+kworb                          all         0      NaN     NaN           NaN       NaN      NaN             NaN                NaN                NaN      NaN     NaN            NaN         NaN

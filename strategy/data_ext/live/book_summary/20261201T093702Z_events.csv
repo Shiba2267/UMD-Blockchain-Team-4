@@ -1,0 +1,7 @@
+family,rank,event_id,event_title,n_two_sided,sum_mid,sum_bid,sum_ask,median_spread_c,max_spread_c,fav_mid,fav_label,fav_spread_c,fav_bid_depth_2c_usd,fav_ask_depth_2c_usd,n_tokens,n_no_book
+billboard_hot100,1,1469998,Billboard Hot 100 #1 Song Week of December 12,9,1.0245,0.973,1.0759999999999998,1.2,2.200000000000002,0.959,All I Want For Christmas Is You - Mariah Carey,2.200000000000002,85.64465,144.58479,17,8
+billboard_hot100,2,1469999,Billboard Hot 100 #2 Song Week of December 12,9,1.0234999999999999,0.9590000000000001,1.088,1.0000000000000009,4.2,0.6555,Jingle Bell Rock - Bobby Helms,2.9000000000000026,251.178,335.1,17,8
+spotify_global,1,1469979,#1 Spotify song this week? (December 4),11,1.0125,0.977,1.048,0.1,2.7,0.9724999999999999,All I Want For Christmas Is You - Mariah Carey,2.500000000000002,323.09409,1438.74804,19,8
+spotify_global,2,1469996,#2 Spotify song this week? (December 4),10,1.0735,0.976,1.171,1.15,6.2,0.95,Last Christmas - Wham!,2.0000000000000018,476.2069,725.6143,15,5
+spotify_us,1,1469995,#1 Spotify song in the US this week? (December 4),12,1.0235,1.0,1.047,0.4000000000000002,0.6,0.987,Rockin' Around The Christmas Tree - Brenda Lee,0.40000000000000036,77.36427,324.83241,20,8
+spotify_us,2,1469997,#2 Spotify song in the US this week? (December 4),11,1.0285,0.92,1.137,0.7000000000000001,8.799999999999999,0.885,All I Want For Christmas Is You - Mariah Carey,1.0000000000000009,1627.8672000000001,1905.2213000000002,19,8

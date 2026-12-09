@@ -1,0 +1,5 @@
+song_key,chart_date,streams,n_vals,n_sources,min_streams,track_id,rank,source,capture_ts,best_streams,rel
+expectations|oliviarodrigo,2026-10-31,877746.0,2,4,524810.0,3XmwAZpIMNpTJy8faw3ajD,48.0,spotify_official_api,2026-12-01 19:50:23+00:00,524810.0,0.4020935441460286
+somebodyswatchingmesingleversion|rockwell,2026-10-30,1162113.0,2,4,810232.0,2QN9zL3SzXdGqqmXO68gFp,10.0,spotify_official_api,2026-12-01 19:50:23+00:00,810232.0,0.3027941344774562
+somebodyswatchingmesingleversion|rockwell,2026-10-31,2771252.0,2,3,2048277.0,2QN9zL3SzXdGqqmXO68gFp,5.0,spotify_official_api,2026-12-01 19:50:23+00:00,2048277.0,0.26088388930346285
+somebodyswatchingmesingleversion|rockwell,2026-11-01,874085.0,2,3,537647.0,2QN9zL3SzXdGqqmXO68gFp,17.0,spotify_official_api,2026-12-01 19:50:22+00:00,537647.0,0.38490307006755636

@@ -1,0 +1,91 @@
+﻿chart_date,paragraph_no,sentence_prefix,verdict,note,set_hot100_rank,set_hot100_title,set_hot100_artist,set_sales_units,set_sales_digital_units,set_sales_physical_units,reviewed_on
+2025-10-04,12,It tacks on a 15th week at No. 1 on Radi,ok,,,,,,,,2026-12-01
+2025-10-04,6,"“Golden,” on Visva/Republic Records, tal",ok,,,,,,,,2026-12-01
+2025-10-11,17,It posts a 16th week at No. 1 on Radio S,ok,,,,,,,,2026-12-01
+2025-10-11,8,"“Golden,” on Visva/Republic Records, tal",ok,,,,,,,,2026-12-01
+2025-10-18,11,"“The Fate of Ophelia,” which arrives as ",ok,,,,,,,,2026-12-01
+2025-10-18,13,The start of “The Fate of Ophelia” (whos,duplicate,same 92.5M as the main sentence,,,,,,,2026-12-01
+2025-10-18,13,The sum surpasses the 76.4 million strea,reject,figure is Post Malone 'I Had Some Help' first week 2024,,,,,,,2026-12-01
+2025-10-18,14,"Meanwhile, cuts from The Life of a Showg",reject,"49.1M is the album's title track, not this song",,,,,,,2026-12-01
+2025-10-18,14,"Combined, the 12 tracks on The Life of a",reject,album total of 12 tracks,,,,,,,2026-12-01
+2025-10-18,15,"Plus, each of the 12 songs from The Life",reject,lower bound for 12 songs,,,,,,,2026-12-01
+2025-10-18,4,"Also notably, the song blasts in with 92",duplicate,same 92.5M as the main sentence,,,,,,,2026-12-01
+2025-10-25,10,"A week earlier, “The Fate of Ophelia” dr",reject,previous week's figure,,,,,,,2026-12-01
+2025-10-25,10,"With 49.1 million in its second week, it",reject,"40M is a threshold, not a total",,,,,,,2026-12-01
+2025-10-25,11,"Since September 2020, “The Fate of Ophel",reject,"40M is a threshold, not a total",,,,,,,2026-12-01
+2025-10-25,8,“The Fate of Ophelia” drew 49.1 million ,ok,,,,,,,,2026-12-01
+2025-11-01,8,"“The Fate of Ophelia,” Swift’s 13th care",ok,,,,,,,,2026-12-01
+2025-11-08,6,“The Fate of Ophelia” drew 29.1 million ,ok,,,,,,,,2026-12-01
+2025-11-15,6,“The Fate of Ophelia” drew 27.4 million ,ok,,,,,,,,2026-12-01
+2025-11-22,6,“The Fate of Ophelia” drew 26.2 million ,ok,,,,,,,,2026-12-01
+2025-11-29,7,“The Fate of Ophelia” drew 23.4 million ,ok,,,,,,,,2026-12-01
+2025-12-06,7,“The Fate of Ophelia” drew 21.6 million ,ok,,,,,,,,2026-12-01
+2025-12-13,19,It tallied 33.2 million streams (up 63%),ok,,,,,,,,2026-12-01
+2025-12-13,7,"“All I Want for Christmas Is You,” on Co",ok,,,,,,,,2026-12-01
+2025-12-20,9,"“All I Want for Christmas Is You,” on Co",ok,,,,,,,,2026-12-01
+2025-12-27,7,"“All I Want for Christmas Is You,” on Co",ok,,,,,,,,2026-12-01
+2026-01-03,6,"“All I Want for Christmas Is You,” on Co",ok,,,,,,,,2026-12-01
+2026-01-10,6,“The Fate of Ophelia” drew 18.3 million ,ok,,,,,,,,2026-12-01
+2026-01-17,17,It logs a 25th week at No. 1 on Radio So,ok,,,,,,,,2026-12-01
+2026-01-17,6,“The Fate of Ophelia” drew 18.4 million ,ok,"article text says 'Dec. 26-Jan. 1' (same range as the previous week's article) but the figures are week-over-week vs the 01-10 article (30,000 -> 11,000 = down 63%), so this is the Jan. 2-8 week; date range in the article looks like a typo",,,,,,,2026-12-01
+2026-01-24,6,"Released Jan. 9 on Atlantic Records, “I ",ok,,,,,,,,2026-12-01
+2026-01-31,7,“I Just Might” tops the Hot 100 with 17.,ok,,,,,,,,2026-12-01
+2026-02-07,7,"Released at 7 p.m. ET Jan. 22, followed ",ok,,,,,,,,2026-12-01
+2026-02-14,22,Olivia Dean’s “Man I Need” holds at its ,ok,,,,,,,,2026-12-01
+2026-02-14,22,It’s also up 30% to 16.9 million streams,ok,,,,,,,,2026-12-01
+2026-02-14,7,“Choosin’ Texas” leads the Hot 100 in it,ok,,,,,,,,2026-12-01
+2026-02-21,7,"“DtMF” — on the Rimas label, which leads",ok,,,,,,,,2026-12-01
+2026-02-28,11,"Of the 168,000 sales for “Opalite” Feb. ",reject,split of the #1 song's sales; folded into the main row,,,,,,,2026-12-01
+2026-02-28,8,“Opalite” drew 11.4 million official str,fix,"same article: of the 168,000, 144,000 physical and 24,000 digital",,,,,24000.0,144000.0,2026-12-01
+2026-03-07,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-03-14,6,“I Just Might” tops the Hot 100 with 18 ,ok,,,,,,,,2026-12-01
+2026-03-21,9,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-03-28,9,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-04-04,7,"Released March 20 on ARIRANG, “Swim” dre",ok,,,,,,,,2026-12-01
+2026-04-11,12,It leads Digital Song Sales for a second,ok,,,,,,,,2026-12-01
+2026-04-11,7,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-04-18,6,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-04-25,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-05-02,7,"“Drop Dead,” on Geffen/Interscope Capito",ok,,,,,,,,2026-12-01
+2026-05-09,20,"It tops Radio Songs for an 11th week, wi",ok,,,,,,,,2026-12-01
+2026-05-09,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-05-16,6,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-05-23,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-05-30,8,"“Janice STFU,” from ICEMAN, arrives with",ok,,,,,,,,2026-12-01
+2026-06-06,7,"“Janice STFU,” on OVO Sound/Republic, to",ok,,,,,,,,2026-12-01
+2026-06-13,6,"“Hate That I Made You Love Me,” on Repub",ok,,,,,,,,2026-12-01
+2026-06-20,8,"“I Knew It, I Knew You,” on Pixar/Walt D",ok,"article adds 'It also sold 17,000 via three CD single options'; unclear whether the 87,000 includes them",,,,,,,2026-12-01
+2026-06-20,9,"It also sold 17,000 via three CD single ",reject,detail of the #1 song's sales; see note on the main row,,,,,,,2026-12-01
+2026-06-27,6,"“I Knew It, I Knew You,” on Pixar/Walt D",ok,,,,,,,,2026-12-01
+2026-07-04,9,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-07-11,7,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-07-18,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-07-25,7,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-08-01,7,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-08-08,6,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-08-08,9,"Released July 24, it starts with 26.5 mi",ok,,,,,,,,2026-12-01
+2026-08-15,13,Ariana Grande’s “Hate That I Made You Lo,fix,"figures belong to 'her new set's title cut' debuting at No. 4 (Petal), not to the No. 2 song",4.0,Petal,Ariana Grande,,,,2026-12-01
+2026-08-15,6,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-08-22,6,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-08-29,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-09-05,7,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-09-12,6,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-09-19,9,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-09-26,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-10-03,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-10-10,10,"“Patient Zero,” on Republic Records, ope",ok,,,,,,,,2026-12-01
+2026-10-17,8,"“Patient Zero,” on Republic Records, tot",fix,"article gives 8,000 downloads (down 88%) AND 134,000 first-week CD copies; sales_units set to the sum (my addition); sales_pct is for downloads only",,,,142000.0,8000.0,134000.0,2026-12-01
+2026-10-24,6,"“Patient Zero,” on Republic Records, tot",fix,"article gives 27,000 downloads (up 246%) AND 151,000 physical copies (up 12%); sales_units set to the sum (my addition); sales_pct is for downloads only",,,,178000.0,27000.0,151000.0,2026-12-01
+2026-10-31,13,Tate McRae’s “Housewife” launches at No.,ok,,,,,,,,2026-12-01
+2026-10-31,7,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-11-07,11,It posts a second week at No. 1 on Strea,ok,,,,,,,,2026-12-01
+2026-11-07,6,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-11-14,11,The song soared to 17.4 million streams ,ok,,,,,,,,2026-12-01
+2026-11-14,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-11-21,8,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-11-28,11,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2026-12-05,9,"“Choosin’ Texas,” on SAWGOD/Columbia Rec",ok,,,,,,,,2026-12-01
+2025-11-15,16,It rebounds a spot for a 12th week atop ,ok,,,,,,,,2026-12-01
+2026-04-04,15,It also posts a fifth week atop Streamin,ok,,,,,,,,2026-12-01
+2026-07-04,13,(It has the most total sales for the wee,fix,"41,000 total, 35,000 of them vinyl",,,,,,35000.0,2026-12-01
+2026-10-24,15,It concurrently ties Mariah Carey’s “All,fix,"the Streaming Songs figure is for the No. 2 song 'Choosin' Texas' (subject of the paragraph), not the Mariah Carey title quoted in the sentence",2.0,Choosin' Texas,Ella Langley,,,,2026-12-01

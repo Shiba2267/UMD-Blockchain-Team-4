@@ -1,0 +1,31 @@
+{
+ "model_name": "m1_projection",
+ "rule": {
+  "allow_no_tape_fill": true,
+  "days_known": null,
+  "feeds": null,
+  "max_price": 1.0,
+  "min_price": 0.0,
+  "name": "",
+  "net_of_fee": false,
+  "no_tape_fill_cap_usd": 25.0,
+  "one_position_per": "market",
+  "participation": 1.0,
+  "require_coherent": true,
+  "side": "yes",
+  "stake_usd": 100.0,
+  "threshold": 0.03,
+  "trigger_on": "exec"
+ },
+ "holdout_run": false,
+ "n_pred_rows": 7311,
+ "n_rows_joined": 7311,
+ "n_rows_scored": 7311,
+ "n_events": 64,
+ "n_weeks": 48,
+ "n_trades": 119,
+ "comparisons_tried": 34,
+ "n_boot": 2000,
+ "cluster": "week_key",
+ "warnings": []
+}

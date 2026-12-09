@@ -1,0 +1,17 @@
+exit 0 m3_market_blend base keep
+exit 0 m3_market_blend base keep mid_only
+exit 0 m3_market_blend base mask
+exit 0 m1_projection base keep
+exit 0 m1_projection base mask
+exit 0 m2_dynamics base keep
+exit 0 m2_dynamics base mask
+exit 0 m3_market_blend d30 keep
+exit 0 m3_market_blend d60 keep
+exit 0 m3_market_blend late keep
+exit 0 m1_projection d60 keep
+exit 0 m1_projection d30 keep
+exit 0 m1_projection late keep
+exit 0 m2_dynamics d30 keep
+exit 0 m2_dynamics d60 keep
+exit 0 m2_dynamics late keep
+ALLDONE

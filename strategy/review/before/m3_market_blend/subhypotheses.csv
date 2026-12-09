@@ -1,0 +1,5 @@
+hypothesis,feed,n events,won,tape fills,mean mid,mean p_model,"vs mid, c (CI)","exec net of fee, c (CI)","quote net of fee, c (CI)","won - p_model, c (CI)"
+"(i) first print: buy listed stream leader, days_known=1",fast,16,15,10,0.77659375,0.7852887943420983,+16.1 (-2.4..+32.8),+15.7 (+0.4..+30.6),+13.8 (-4.0..+29.5),+15.2 (-2.5..+31.0)
+"(ii) late-week favourite at 0.90-0.98, days_known 5-6",fast,15,15,7,0.9605999999999999,0.9791027090391903,+3.9 (+3.1..+4.9),+2.5 (+1.7..+3.5),+2.3 (+1.5..+3.3),+2.1 (+1.5..+2.8)
+"(i) first print: buy listed stream leader, days_known=1",kworb,22,19,7,0.7747727272727272,0.7835704562495429,+8.9 (-6.6..+23.2),+6.1 (-10.0..+20.4),+6.6 (-8.4..+20.4),+8.0 (-7.2..+22.1)
+"(ii) late-week favourite at 0.90-0.98, days_known 5-6",kworb,11,11,6,0.9530454545454546,0.9774554548181023,+4.7 (+3.3..+6.2),+2.8 (+1.4..+4.4),+3.1 (+1.7..+4.6),+2.3 (+1.5..+3.0)

@@ -1,0 +1,68 @@
+feed,event_id,n_trades,n_wins,cost_usd,pnl_usd,mean_pnl_c_per_share,songs,days_known,rank,week_fri,winner
+fast,81674,1,1.0,4.999998000120513,1.0240959998794779,17.000000329999487,The Fate of Ophelia by Taylo,1,1,2025-11-14,The Fate of Ophelia by Taylor 
+fast,98168,1,1.0,25.0,45.422535211267615,64.5,The Fate of Ophelia - Taylor,1,1,2025-12-05,The Fate of Ophelia - Taylor S
+fast,103466,2,0.0,5.10196,-5.10196,-3.225,All I Want For Christmas Is ; Last Christmas - Wham!,"1,5",1,2025-12-12,The Fate of Ophelia - Taylor S
+fast,111963,1,1.0,25.0,69.33962264150944,73.5,Last Christmas - Wham!,0,1,2025-12-19,Last Christmas - Wham!
+fast,139458,1,0.0,21.417900000000145,-21.417900000000145,-43.35607287449434,The Fate of Ophelia - Taylor,1,1,2026-01-02,End of Beginning - Djo
+fast,153446,1,1.0,45.09999800074627,22.103686999253682,32.890587769485705,End of Beginning - Djo,0,1,2026-01-09,End of Beginning - Djo
+fast,193651,1,1.0,25.0,3.3768444948921683,11.899999999999999,End of Beginning - Djo,2,1,2026-01-30,End of Beginning - Djo
+fast,235086,1,0.0,7.0,-7.0,-35.0,DtMF - Bad Bunny,4,1,2026-02-27,Other
+fast,250298,2,1.0,125.0,114.74790808300176,9.14476067808284,American Girls - Harry Style; Stateside + Zara Larsson - P,"0,5",1,2026-03-06,American Girls - Harry Styles
+fast,365062,2,1.0,37.19999800000028,-23.64444400000025,-3.4999977868859196,Babydoll - Dominic Fike; SWIM - BTS,"2,6",1,2026-04-10,SWIM - BTS
+fast,462491,1,1.0,15.999995000487857,3.665102431701527,18.609194440395925,Beauty and a Beat - Justin B,2,1,2026-05-08,Beauty and a Beat - Justin Bie
+fast,514357,1,0.0,2.0,-2.01865,-6.8129437500000005,Beauty and a Beat - Justin B,3,1,2026-05-22,Billie Jean - Michael Jackson
+fast,637598,1,0.0,2.0,-2.01908,-4.643884,"Dai Dai - Shakira, Burna Boy",6,1,2026-06-26,Billie Jean - Michael Jackson
+fast,745750,1,1.0,100.0,28.144046889564088,21.925012927487053,Beauty and a Beat - Justin B,2,2,2026-07-24,Beauty and a Beat - Justin Bie
+fast,778685,1,1.0,25.0,4.357098838918284,14.822850249999997,hate that i made you love me,5,1,2026-07-31,hate that i made you love me -
+fast,778686,1,0.0,25.0,-25.1225,-51.249900000000004,"Dai Dai - Shakira, Burna Boy",6,2,2026-07-31,Petal - Ariana Grande
+fast,816056,1,1.0,25.0,10.639285714285716,29.790000000000006,hate that i made you love me,5,2,2026-08-07,hate that i made you love me -
+fast,850506,1,0.0,2.0,-2.01891,-5.5015297499999996,Loser - Tame Impala,3,1,2026-08-14,"Dai Dai - Shakira, Burna Boy"
+fast,887096,3,1.0,30.10196,2.0086634021608205,5.625088333333332,"Dai Dai - Shakira, Burna Boy; Earrings - Malcolm Todd; Loser - Tame Impala","0,4",1,2026-08-21,Earrings - Malcolm Todd
+fast,887100,2,1.0,34.853800002138,52.59787263518339,30.70101547023055,Earrings - Malcolm Todd; Loser - Tame Impala,3,2,2026-08-21,Loser - Tame Impala
+fast,966689,1,0.0,25.0,-25.205,-18.1476,Loser - Tame Impala,2,2,2026-09-04,Earrings - Malcolm Todd
+fast,1045128,2,0.0,50.0,-50.4065,-18.848062,Ain't in LA - ADELA; Earrings - Malcolm Todd,"2,4",2,2026-09-18,Nicole Kidman - ADÉLA
+fast,1082039,1,0.0,3.10196,-3.1326073648,-1.211856,"BbY WOW - KAROL G, Judeline,",0,1,2026-09-25,Patient Zero - Taylor Swift
+fast,1082041,1,0.0,2.0,-2.01891,-5.5015297499999996,Patient Zero - Taylor Swift,1,2,2026-09-25,"BbY WOW - KAROL G, Judeline, r"
+fast,1121443,2,1.0,27.0,9.508337706422019,31.140435125,Nicole Kidman - ADÉLA; Patient Zero - Taylor Swift,0,2,2026-10-02,Nicole Kidman - ADÉLA
+fast,1242680,1,0.0,3.10196,-3.10196,-1.2,"BbY WOW - KAROL G, Judeline,",0,1,2026-10-23,Housewife - Tate McRae
+fast,1242681,2,0.0,5.10196,-5.10196,-3.225,Housewife - Tate McRae; Tarantino - LISA,0,2,2026-10-23,"BbY WOW - KAROL G, Judeline, r"
+fast,1289315,1,0.0,49.600000001257,-49.994340497132185,-20.658818387244704,"BbY WOW - KAROL G, Judeline,",3,1,2026-10-30,Housewife - Tate McRae
+fast,1325775,3,1.0,29.0,70.7749,20.899960166666666,"BbY WOW - KAROL G, Judeline,; Housewife - Tate McRae; take me home (4 christmas) -","0,4",1,2026-11-06,"BbY WOW - KAROL G, Judeline, r"
+fast,1325776,1,0.0,3.10196,-3.132746953,-0.75744375,"BbY WOW - KAROL G, Judeline,",5,2,2026-11-06,Housewife - Tate McRae
+kworb,81674,1,1.0,19.999996999987275,2.2593330000127025,10.150049439999787,The Fate of Ophelia by Taylo,1,1,2025-11-14,The Fate of Ophelia by Taylor 
+kworb,98168,2,1.0,25.972169999645303,102.2329582054829,38.14482460016176,All I Want For Christmas Is ; The Fate of Ophelia - Taylor,"1,5",1,2025-12-05,The Fate of Ophelia - Taylor S
+kworb,103466,2,0.0,26.00000000017225,-26.00000000017225,-23.961361184999998,All I Want For Christmas Is ; Last Christmas - Wham!,"1,3",1,2025-12-12,The Fate of Ophelia - Taylor S
+kworb,111963,1,1.0,25.0,69.33962264150944,73.5,Last Christmas - Wham!,0,1,2025-12-19,Last Christmas - Wham!
+kworb,139458,1,0.0,25.0,-25.0,-31.5,The Fate of Ophelia - Taylor,1,1,2026-01-02,End of Beginning - Djo
+kworb,153446,1,1.0,45.09999800074627,22.103686999253682,32.890587769485705,End of Beginning - Djo,0,1,2026-01-09,End of Beginning - Djo
+kworb,193651,1,1.0,24.75999999999999,4.739999999999952,16.06779661016936,End of Beginning - Djo,2,1,2026-01-30,End of Beginning - Djo
+kworb,235086,1,0.0,25.0,-25.0,-39.49999999999999,DtMF - Bad Bunny,1,1,2026-02-27,Other
+kworb,250298,1,0.0,25.0,-25.0,-40.0,Stateside + Zara Larsson - P,0,1,2026-03-06,American Girls - Harry Styles
+kworb,365062,1,0.0,11.999998999523836,-11.999998999523836,-22.702701607572447,Babydoll - Dominic Fike,1,1,2026-04-10,SWIM - BTS
+kworb,462491,1,1.0,14.019991000002847,2.2626989912690783,13.879615103012299,Beauty and a Beat - Justin B,2,1,2026-05-08,Beauty and a Beat - Justin Bie
+kworb,489418,1,0.0,0.9999989997675831,-1.0091389913394582,-8.678596800880797,Beauty and a Beat - Justin B,3,1,2026-05-15,Billie Jean - Michael Jackson
+kworb,514357,2,0.0,28.10196,-28.3550781884,-6.558839,Beauty and a Beat - Justin B; The Cure - Olivia Rodrigo,"2,3",1,2026-05-22,Billie Jean - Michael Jackson
+kworb,623495,1,0.0,3.10196,-3.132514306,-1.514775,hate that i made you love me,5,1,2026-06-19,Stupid Song - Olivia Rodrigo
+kworb,637598,2,1.0,50.0,40.5063409090909,30.399810499999997,"Billie Jean - Michael Jackso; Dai Dai - Shakira, Burna Boy","4,5",1,2026-06-26,Billie Jean - Michael Jackson
+kworb,715509,1,0.0,2.0,-2.019,-5.0475,Wonderwall Remastered - Oasi,3,1,2026-07-17,"Dai Dai - Shakira, Burna Boy"
+kworb,778685,1,1.0,25.0,2.227331403269754,8.174306250000003,hate that i made you love me,5,1,2026-07-31,hate that i made you love me -
+kworb,778686,1,0.0,25.0,-25.20125,-19.656975000000003,"Dai Dai - Shakira, Burna Boy",6,2,2026-07-31,Petal - Ariana Grande
+kworb,816056,1,1.0,25.0,32.997034883720936,56.754900000000006,hate that i made you love me,5,2,2026-08-07,hate that i made you love me -
+kworb,850506,1,0.0,3.10196,-3.1325608354,-1.36331775,Loser - Tame Impala,3,1,2026-08-14,"Dai Dai - Shakira, Burna Boy"
+kworb,850510,1,0.0,2.0,-2.01901,-4.99704975,"Dai Dai - Shakira, Burna Boy",5,2,2026-08-14,Loser - Tame Impala
+kworb,887096,2,0.0,5.10196,-5.1518314432,-2.6754555,"Dai Dai - Shakira, Burna Boy; Loser - Tame Impala",0,1,2026-08-21,Earrings - Malcolm Todd
+kworb,887100,1,0.0,25.0,-25.219,-12.508624,"Dai Dai - Shakira, Burna Boy",5,2,2026-08-21,Loser - Tame Impala
+kworb,928092,2,0.0,5.10196,-5.1514757374,-3.28124775,Beauty and a Beat - Justin B; Earrings - Malcolm Todd,1,1,2026-08-28,"BbY WOW - KAROL G, Judeline, r"
+kworb,928093,1,0.0,2.0,-2.01892,-5.451084,Earrings - Malcolm Todd,2,2,2026-08-28,Beauty and a Beat - Justin Bie
+kworb,966689,1,0.0,25.0,-25.2075,-17.141099999999998,Loser - Tame Impala,2,2,2026-09-04,Earrings - Malcolm Todd
+kworb,1007199,1,0.0,3.10196,-3.1327779726,-0.65645775,Beauty and a Beat - Justin B,2,2,2026-09-11,Earrings - Malcolm Todd
+kworb,1045128,2,0.0,50.0,-50.434749999999994,-13.162279500000002,Ain't in LA - ADELA; Earrings - Malcolm Todd,"2,4",2,2026-09-18,Nicole Kidman - ADÉLA
+kworb,1082039,2,1.0,28.10196,15.812131071323352,20.896350125000005,"BbY WOW - KAROL G, Judeline,; Patient Zero - Taylor Swift","0,2",1,2026-09-25,Patient Zero - Taylor Swift
+kworb,1082041,1,0.0,25.0,-25.1965,-21.568203999999998,Patient Zero - Taylor Swift,3,2,2026-09-25,"BbY WOW - KAROL G, Judeline, r"
+kworb,1121443,2,1.0,27.0,9.508337706422019,31.140435125,Nicole Kidman - ADÉLA; Patient Zero - Taylor Swift,0,2,2026-10-02,Nicole Kidman - ADÉLA
+kworb,1242680,1,0.0,3.10196,-3.10196,-1.2,"BbY WOW - KAROL G, Judeline,",0,1,2026-10-23,Housewife - Tate McRae
+kworb,1242681,2,0.0,5.10196,-5.10196,-3.225,Housewife - Tate McRae; Tarantino - LISA,0,2,2026-10-23,"BbY WOW - KAROL G, Judeline, r"
+kworb,1289315,1,0.0,25.0,-25.1775,-29.2059,"BbY WOW - KAROL G, Judeline,",3,1,2026-10-30,Housewife - Tate McRae
+kworb,1289316,2,1.0,25.88299999999981,-25.070283109999814,-7.046642999990612,"BbY WOW - KAROL G, Judeline,; Housewife - Tate McRae","3,5",2,2026-10-30,"BbY WOW - KAROL G, Judeline, r"
+kworb,1325775,3,1.0,27.72,72.067174,19.202983416666676,"BbY WOW - KAROL G, Judeline,; Housewife - Tate McRae; take me home (4 christmas) -","0,3",1,2026-11-06,"BbY WOW - KAROL G, Judeline, r"
+kworb,1325776,2,1.0,50.0,30.253661290322576,28.138737999999996,"BbY WOW - KAROL G, Judeline,; Housewife - Tate McRae","1,3",2,2026-11-06,Housewife - Tate McRae

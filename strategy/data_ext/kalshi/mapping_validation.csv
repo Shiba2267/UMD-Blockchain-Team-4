@@ -1,0 +1,353 @@
+event_ticker,series_ticker,chart_date,tracking_week_thu,kalshi_winner,truth_title,check,check_week_minus1,check_week_plus1,week_key_convention,quality
+KXBILLBOARDRUNNERUPSONG-25MAY24,KXBILLBOARDRUNNERUPSONG,2025-05-24,2025-05-15,Ordinary,Ordinary,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25MAY31,KXBILLBOARDRUNNERUPSONG,2025-05-31,2025-05-22,Just In Case,Just In Case,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUN07,KXBILLBOARDRUNNERUPSONG,2025-06-07,2025-05-29,What I Want (feat. Tate McRae),What I Want,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUN14,KXBILLBOARDRUNNERUPSONG,2025-06-14,2025-06-05,What I Want,What I Want,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUN21,KXBILLBOARDRUNNERUPSONG,2025-06-21,2025-06-12,Ordinary,Ordinary,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUN28,KXBILLBOARDRUNNERUPSONG,2025-06-28,2025-06-19,Manchild,Manchild,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUL05,KXBILLBOARDRUNNERUPSONG,2025-07-05,2025-06-26,What I Want,What I Want,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUL12,KXBILLBOARDRUNNERUPSONG,2025-07-12,2025-07-03,What I Want,What I Want,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUL19,KXBILLBOARDRUNNERUPSONG,2025-07-19,2025-07-10,What Did I Miss?,What Did I Miss?,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25JUL26,KXBILLBOARDRUNNERUPSONG,2025-07-26,2025-07-17,DAISIES,Daisies,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25AUG02,KXBILLBOARDRUNNERUPSONG,2025-08-02,2025-07-24,Golden,Golden,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25AUG09,KXBILLBOARDRUNNERUPSONG,2025-08-09,2025-07-31,Golden,Golden,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25AUG16,KXBILLBOARDRUNNERUPSONG,2025-08-16,2025-08-07,Ordinary,Ordinary,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25AUG23,KXBILLBOARDRUNNERUPSONG,2025-08-23,2025-08-14,Ordinary,Golden,mismatch,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25AUG30,KXBILLBOARDRUNNERUPSONG,2025-08-30,2025-08-21,Ordinary,Ordinary,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25SEP06,KXBILLBOARDRUNNERUPSONG,2025-09-06,2025-08-28,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25SEP13,KXBILLBOARDRUNNERUPSONG,2025-09-13,2025-09-04,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25SEP20,KXBILLBOARDRUNNERUPSONG,2025-09-20,2025-09-11,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25SEP27,KXBILLBOARDRUNNERUPSONG,2025-09-27,2025-09-18,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25OCT04,KXBILLBOARDRUNNERUPSONG,2025-10-04,2025-09-25,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25OCT11,KXBILLBOARDRUNNERUPSONG,2025-10-11,2025-10-02,Ordinary,Ordinary,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25OCT18,KXBILLBOARDRUNNERUPSONG,2025-10-18,2025-10-09,Opalite,Opalite,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25OCT25,KXBILLBOARDRUNNERUPSONG,2025-10-25,2025-10-16,Opalite,Opalite,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25NOV01,KXBILLBOARDRUNNERUPSONG,2025-11-01,2025-10-23,Golden,Golden,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25NOV08,KXBILLBOARDRUNNERUPSONG,2025-11-08,2025-10-30,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25NOV15,KXBILLBOARDRUNNERUPSONG,2025-11-15,2025-11-06,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25NOV22,KXBILLBOARDRUNNERUPSONG,2025-11-22,2025-11-13,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25NOV29,KXBILLBOARDRUNNERUPSONG,2025-11-29,2025-11-20,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25DEC06,KXBILLBOARDRUNNERUPSONG,2025-12-06,2025-11-27,Golden,Golden,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25DEC13,KXBILLBOARDRUNNERUPSONG,2025-12-13,2025-12-04,,Last Christmas,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,no_listed_winner
+KXBILLBOARDRUNNERUPSONG-25DEC20,KXBILLBOARDRUNNERUPSONG,2025-12-20,2025-12-11,Rockin' Around The Christmas Tree,Rockin' Around The Christmas Tree,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-25DEC27,KXBILLBOARDRUNNERUPSONG,2025-12-27,2025-12-18,Jingle Bell Rock,Jingle Bell Rock,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JAN03,KXBILLBOARDRUNNERUPSONG,2026-01-03,2025-12-25,Rockin' Around The Christmas Tree,Rockin' Around The Christmas Tree,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JAN10,KXBILLBOARDRUNNERUPSONG,2026-01-10,2026-01-01,Golden,Golden,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JAN17,KXBILLBOARDRUNNERUPSONG,2026-01-17,2026-01-08,Ordinary,Ordinary,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JAN24,KXBILLBOARDRUNNERUPSONG,2026-01-24,2026-01-15,The Fate Of Ophelia,The Fate Of Ophelia,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JAN31,KXBILLBOARDRUNNERUPSONG,2026-01-31,2026-01-22,Man I Need,Man I Need,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26FEB07,KXBILLBOARDRUNNERUPSONG,2026-02-07,2026-01-29,Choosin' Texas,Choosin' Texas,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26FEB14,KXBILLBOARDRUNNERUPSONG,2026-02-14,2026-02-05,Man I Need,Man I Need,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26FEB21,KXBILLBOARDRUNNERUPSONG,2026-02-21,2026-02-12,BAILE INoLVIDABLE,Baile Inolvidable,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26FEB28,KXBILLBOARDRUNNERUPSONG,2026-02-28,2026-02-19,Choosin' Texas,Choosin' Texas,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAR07,KXBILLBOARDRUNNERUPSONG,2026-03-07,2026-02-26,Man I Need,Man I Need,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAR14,KXBILLBOARDRUNNERUPSONG,2026-03-14,2026-03-05,Choosin' Texas,Choosin' Texas,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAR21,KXBILLBOARDRUNNERUPSONG,2026-03-21,2026-03-12,Man I Need,Man I Need,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAR28,KXBILLBOARDRUNNERUPSONG,2026-03-28,2026-03-19,Man I Need,Man I Need,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26APR04,KXBILLBOARDRUNNERUPSONG,2026-04-04,2026-03-26,Choosin' Texas,Choosin' Texas,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26APR11,KXBILLBOARDRUNNERUPSONG,2026-04-11,2026-04-02,SWIM,Swim,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26APR18,KXBILLBOARDRUNNERUPSONG,2026-04-18,2026-04-09,Man I Need,Man I Need,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26APR25,KXBILLBOARDRUNNERUPSONG,2026-04-25,2026-04-16,Man I Need,Man I Need,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAY02,KXBILLBOARDRUNNERUPSONG,2026-05-02,2026-04-23,Choosin' Texas,Choosin' Texas,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAY09,KXBILLBOARDRUNNERUPSONG,2026-05-09,2026-04-30,I Just Might,I Just Might,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAY16,KXBILLBOARDRUNNERUPSONG,2026-05-16,2026-05-07,BE HER,Be Her,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAY23,KXBILLBOARDRUNNERUPSONG,2026-05-23,2026-05-14,BE HER,Be Her,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26MAY30,KXBILLBOARDRUNNERUPSONG,2026-05-30,2026-05-21,Ran To Atlanta,Ran To Atlanta,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUN06,KXBILLBOARDRUNNERUPSONG,2026-06-06,2026-05-28,Choosin' Texas,Choosin' Texas,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUN13,KXBILLBOARDRUNNERUPSONG,2026-06-13,2026-06-04,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUN20,KXBILLBOARDRUNNERUPSONG,2026-06-20,2026-06-11,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUN27,KXBILLBOARDRUNNERUPSONG,2026-06-27,2026-06-18,Choosin' Texas,Choosin' Texas,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUL04,KXBILLBOARDRUNNERUPSONG,2026-07-04,2026-06-25,"I Knew It, I Knew You","I Knew It, I Knew You",match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUL11,KXBILLBOARDRUNNERUPSONG,2026-07-11,2026-07-02,"I Knew It, I Knew You","I Knew It, I Knew You",match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUL18,KXBILLBOARDRUNNERUPSONG,2026-07-18,2026-07-09,"I Knew It, I Knew You","I Knew It, I Knew You",match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26JUL25,KXBILLBOARDRUNNERUPSONG,2026-07-25,2026-07-16,"I Knew It, I Knew You","I Knew It, I Knew You",match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26AUG01,KXBILLBOARDRUNNERUPSONG,2026-08-01,2026-07-23,"I Knew It, I Knew You","I Knew It, I Knew You",match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26AUG08,KXBILLBOARDRUNNERUPSONG,2026-08-08,2026-07-30,Been By Now,Been By Now,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26AUG15,KXBILLBOARDRUNNERUPSONG,2026-08-15,2026-08-06,hate that i made you love me,Hate That I Made You Love Me,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26AUG22,KXBILLBOARDRUNNERUPSONG,2026-08-22,2026-08-13,"I Knew It, I Knew You","I Knew It, I Knew You",match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26AUG29,KXBILLBOARDRUNNERUPSONG,2026-08-29,2026-08-20,Boston,Boston,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26SEP05,KXBILLBOARDRUNNERUPSONG,2026-09-05,2026-08-27,Boston,Boston,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26SEP12,KXBILLBOARDRUNNERUPSONG,2026-09-12,2026-09-03,Boston,Boston,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26SEP19,KXBILLBOARDRUNNERUPSONG,2026-09-19,2026-09-10,Boston,Boston,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26SEP26,KXBILLBOARDRUNNERUPSONG,2026-09-26,2026-09-17,Boston,Boston,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26OCT03,KXBILLBOARDRUNNERUPSONG,2026-10-03,2026-09-24,Boston,Boston,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26OCT10,KXBILLBOARDRUNNERUPSONG,2026-10-10,2026-10-01,Choosin' Texas,Choosin' Texas,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26OCT17,KXBILLBOARDRUNNERUPSONG,2026-10-17,2026-10-08,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26OCT24,KXBILLBOARDRUNNERUPSONG,2026-10-24,2026-10-15,Choosin' Texas,Choosin' Texas,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26OCT31,KXBILLBOARDRUNNERUPSONG,2026-10-31,2026-10-22,HOUSEWIFE,Housewife,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26NOV07,KXBILLBOARDRUNNERUPSONG,2026-11-07,2026-10-29,HOUSEWIFE,Housewife,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26NOV14,KXBILLBOARDRUNNERUPSONG,2026-11-14,2026-11-05,Thriller,Thriller,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26NOV21,KXBILLBOARDRUNNERUPSONG,2026-11-21,2026-11-12,Boston,Boston,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26NOV28,KXBILLBOARDRUNNERUPSONG,2026-11-28,2026-11-19,Boston,Boston,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXBILLBOARDRUNNERUPSONG-26DEC05,KXBILLBOARDRUNNERUPSONG,2026-12-05,2026-11-26,All I Want For Christmas Is You,All I Want For Christmas Is You,match,mismatch,no_truth,billboard:chart_saturday_minus_9,ok
+HOT100-22FEB12,KXHOT100,2022-02-12,2022-02-03,We Don't Talk About Bruno,We Don't Talk About Bruno,match,match,match,billboard:chart_saturday_minus_9,ok
+HOT100-22FEB19,KXHOT100,2022-02-19,2022-02-10,We Don't Talk About Bruno,We Don't Talk About Bruno,match,match,match,billboard:chart_saturday_minus_9,ok
+HOT100-22FEB26,KXHOT100,2022-02-26,2022-02-17,We Don't Talk About Bruno,We Don't Talk About Bruno,match,match,match,billboard:chart_saturday_minus_9,ok
+HOT100-22MAR05,KXHOT100,2022-03-05,2022-02-24,We Don't Talk About Bruno,We Don't Talk About Bruno,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+HOT100-22MAR12,KXHOT100,2022-03-12,2022-03-03,,Heat Waves,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,ok
+HOT100-22MAR19,KXHOT100,2022-03-19,2022-03-10,Heat Waves,Heat Waves,match,match,match,billboard:chart_saturday_minus_9,ok
+HOT100-22MAR26,KXHOT100,2022-03-26,2022-03-17,Heat Waves,Heat Waves,match,match,match,billboard:chart_saturday_minus_9,ok
+HOT100-22APR02,KXHOT100,2022-04-02,2022-03-24,Heat Waves,Heat Waves,match,match,match,billboard:chart_saturday_minus_9,ok
+HOT100-22APR09,KXHOT100,2022-04-09,2022-03-31,Heat Waves,Heat Waves,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+HOT100-16APR2022,KXHOT100,2022-04-16,2022-04-07,,As It Was,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,ok
+HOT100-23APR2022,KXHOT100,2022-04-23,2022-04-14,,First Class,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,ok
+HOT100-30APR2022,KXHOT100,2022-04-30,2022-04-21,,As It Was,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,ok
+HOT100-07MAY2022,KXHOT100,2022-05-07,2022-04-28,As It Was,As It Was,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+HOT100-14MAY2022,KXHOT100,2022-05-14,2022-05-05,,Wait For U,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,ok
+HOT100-21MAY2022,KXHOT100,2022-05-21,2022-05-12,,First Class,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,ok
+HOT100-28MAY2022,KXHOT100,2022-05-28,2022-05-19,First Class,First Class,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+HOT100-04JUN2022,KXHOT100,2022-06-04,2022-05-26,,As It Was,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,ok
+HOT100-11JUN2022,KXHOT100,2022-06-11,2022-06-02,As It Was,As It Was,match,match,match,billboard:chart_saturday_minus_9,ok
+KXSPOTIFYW-25JAN31,KXSPOTIFYW,2025-01-30,2025-01-30,DtMF,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,date_sources_disagree;date_not_thursday
+KXSPOTIFYW-25FEB07,KXSPOTIFYW,2025-02-06,2025-02-06,Die With A Smile,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,date_not_thursday
+KXSPOTIFYW-25FEB14,KXSPOTIFYW,2025-02-13,2025-02-13,luther (with sza),,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,date_not_thursday
+KXSPOTIFYW-25FEB28,KXSPOTIFYW,2025-02-27,2025-02-27,luther (with sza),,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,date_not_thursday
+KXSPOTIFYW-25MAR07,KXSPOTIFYW,2025-03-06,2025-03-06,luther (with sza),,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,date_sources_disagree;date_not_thursday
+KXSPOTIFYW-25MAR21,KXSPOTIFYW,2025-03-20,2025-03-20,EVIL J0RDAN,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,date_sources_disagree
+KXSPOTIFYW-25MAR27,KXSPOTIFYW,2025-03-27,2025-03-27,luther (with sza),,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25APR03,KXSPOTIFYW,2025-04-03,2025-04-03,luther (with sza),,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25APR10,KXSPOTIFYW,2025-04-10,2025-04-10,NOKIA,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25APR17,KXSPOTIFYW,2025-04-17,2025-04-17,NOKIA,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25APR24,KXSPOTIFYW,2025-04-24,2025-04-24,NOKIA,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25MAY01,KXSPOTIFYW,2025-05-01,2025-05-01,NOKIA,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25MAY08,KXSPOTIFYW,2025-05-08,2025-05-08,Ordinary,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25MAY15,KXSPOTIFYW,2025-05-15,2025-05-15,Ordinary,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25MAY22,KXSPOTIFYW,2025-05-22,2025-05-22,,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-25MAY29,KXSPOTIFYW,2025-05-29,2025-05-29,,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-25JUN05,KXSPOTIFYW,2025-06-05,2025-06-05,What I Want (feat. Tate McRae),,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25JUN12,KXSPOTIFYW,2025-06-12,2025-06-12,Manchild,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25JUN19,KXSPOTIFYW,2025-06-19,2025-06-19,Manchild,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25JUN26,KXSPOTIFYW,2025-06-26,2025-06-26,Manchild,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25JUL03,KXSPOTIFYW,2025-07-03,2025-07-03,Manchild,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25JUL10,KXSPOTIFYW,2025-07-10,2025-07-10,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25JUL17,KXSPOTIFYW,2025-07-17,2025-07-17,,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-25JUL24,KXSPOTIFYW,2025-07-24,2025-07-24,,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-25JUL31,KXSPOTIFYW,2025-07-31,2025-07-31,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25AUG07,KXSPOTIFYW,2025-08-07,2025-08-07,,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-25AUG14,KXSPOTIFYW,2025-08-14,2025-08-14,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25AUG21,KXSPOTIFYW,2025-08-21,2025-08-21,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25AUG28,KXSPOTIFYW,2025-08-28,2025-08-28,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25SEP04,KXSPOTIFYW,2025-09-04,2025-09-04,Tears,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25SEP11,KXSPOTIFYW,2025-09-11,2025-09-11,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25SEP18,KXSPOTIFYW,2025-09-18,2025-09-18,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25SEP25,KXSPOTIFYW,2025-09-25,2025-09-25,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25OCT02,KXSPOTIFYW,2025-10-02,2025-10-02,Golden,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25OCT09,KXSPOTIFYW,2025-10-09,2025-10-09,,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-25OCT16,KXSPOTIFYW,2025-10-16,2025-10-16,,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-25OCT23,KXSPOTIFYW,2025-10-23,2025-10-23,The Fate of Ophelia,,no_truth,no_truth,no_truth,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25OCT30,KXSPOTIFYW,2025-10-30,2025-10-30,The Fate of Ophelia,,no_truth,no_truth,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25NOV06,KXSPOTIFYW,2025-11-06,2025-11-06,The Fate of Ophelia,thefateofophelia,match,no_truth,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25NOV13,KXSPOTIFYW,2025-11-13,2025-11-13,The Fate of Ophelia,thefateofophelia,match,match,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25NOV20,KXSPOTIFYW,2025-11-20,2025-11-20,The Fate of Ophelia,thefateofophelia,match,match,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25NOV27,KXSPOTIFYW,2025-11-27,2025-11-27,The Fate of Ophelia,thefateofophelia,match,match,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25DEC04,KXSPOTIFYW,2025-12-04,2025-12-04,Rockin' Around The Christmas Tree,rockinaroundthechristmastree,match,mismatch,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25DEC11,KXSPOTIFYW,2025-12-11,2025-12-11,Rockin' Around The Christmas Tree,rockinaroundthechristmastree,match,match,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25DEC18,KXSPOTIFYW,2025-12-18,2025-12-18,Rockin' Around The Christmas Tree,rockinaroundthechristmastree,match,match,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-25DEC25,KXSPOTIFYW,2025-12-25,2025-12-25,Rockin' Around The Christmas Tree,rockinaroundthechristmastree,match,match,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JAN01,KXSPOTIFYW,2026-01-01,2026-01-01,The Fate of Ophelia,thefateofophelia,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JAN08,KXSPOTIFYW,2026-01-08,2026-01-08,End of Beginning,endofbeginning,match,mismatch,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JAN15,KXSPOTIFYW,2026-01-15,2026-01-15,End of Beginning,endofbeginning,match,match,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JAN22,KXSPOTIFYW,2026-01-22,2026-01-22,I Just Might,ijustmight,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JAN29,KXSPOTIFYW,2026-01-29,2026-01-29,Aperture,aperture,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26FEB05,KXSPOTIFYW,2026-02-05,2026-02-05,The Great Divide,thegreatdivide,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26FEB12,KXSPOTIFYW,2026-02-12,2026-02-12,DtMF,dtmf,match,mismatch,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26FEB19,KXSPOTIFYW,2026-02-19,2026-02-19,DtMF,dtmf,match,match,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26FEB26,KXSPOTIFYW,2026-02-26,2026-02-26,DtMF,dtmf,match,match,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAR05,KXSPOTIFYW,2026-03-05,2026-03-05,Risk It all,riskitall,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAR12,KXSPOTIFYW,2026-03-12,2026-03-12,American Girls,americangirls,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAR19,KXSPOTIFYW,2026-03-19,2026-03-19,Stateside + Zara Larsson,statesidezaralarsson,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAR26,KXSPOTIFYW,2026-03-26,2026-03-26,Babydoll,babydoll,match,mismatch,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26APR09,KXSPOTIFYW,2026-04-09,2026-04-09,Choosin' Texas,choosintexas,match,mismatch,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26APR16,KXSPOTIFYW,2026-04-16,2026-04-16,Choosin' Texas,choosintexas,match,match,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26APR23,KXSPOTIFYW,2026-04-23,2026-04-23,drop dead,dropdead,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAY02,KXSPOTIFYW,2026-04-30,2026-04-30,Doors,doors,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,date_sources_disagree;date_not_thursday
+KXSPOTIFYW-26MAY07,KXSPOTIFYW,2026-05-07,2026-05-07,drop dead,dropdead,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAY14,KXSPOTIFYW,2026-05-14,2026-05-14,Choosin' Texas,choosintexas,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAY21,KXSPOTIFYW,2026-05-21,2026-05-21,Janice STFU,janicestfu,match,mismatch,match,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26MAY28,KXSPOTIFYW,2026-05-28,2026-05-28,Janice STFU,janicestfu,match,match,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JUN04,KXSPOTIFYW,2026-06-04,2026-06-04,hate that i made you love me,hatethatimadeyouloveme,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JUN11,KXSPOTIFYW,2026-06-11,2026-06-11,Choosin' Texas,choosintexas,match,mismatch,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JUN18,KXSPOTIFYW,2026-06-18,2026-06-18,,stupidsong,no_listed_winner,no_listed_winner,no_listed_winner,spotify_weekly:last_thu_on_or_before,no_listed_winner
+KXSPOTIFYW-26JUN25,KXSPOTIFYW,2026-06-25,2026-06-25,stupid song,stupidsong,match,match,mismatch,spotify_weekly:last_thu_on_or_before,ok
+KXSPOTIFYW-26JUL02,KXSPOTIFYW,2026-07-02,2026-07-02,Choosin' Texas,choosintexas,match,mismatch,match,spotify_weekly:last_thu_on_or_before,ok
+TOPSONG-10JUN2023,KXTOPSONG,2023-06-10,2023-06-01,Last Night by Morgan Wallen,Last Night,match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23JUN22,KXTOPSONG,2023-07-01,2023-06-22,Last Night by Morgan Wallen,Last Night,match,match,match,billboard:tracking_thursday_legacy_2023,legacy_thursday_dated
+TOPSONG-23JUN29,KXTOPSONG,2023-07-08,2023-06-29,Last Night by Morgan Wallen,Last Night,match,match,mismatch,billboard:tracking_thursday_legacy_2023,legacy_thursday_dated
+TOPSONG-23JUL06,KXTOPSONG,2023-07-15,2023-07-06,,Vampire,no_listed_winner,no_listed_winner,no_listed_winner,billboard:tracking_thursday_legacy_2023,legacy_thursday_dated;no_listed_winner
+TOPSONG-23JUL13,KXTOPSONG,2023-07-22,2023-07-13,Last Night by Morgan Wallen,Last Night,match,mismatch,mismatch,billboard:tracking_thursday_legacy_2023,legacy_thursday_dated
+TOPSONG-23JUL29,KXTOPSONG,2023-07-29,2023-07-20,,Seven,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,no_listed_winner
+TOPSONG-23AUG5,KXTOPSONG,2023-08-05,2023-07-27,Try That In A Small Town by Jason Aldean,Try That In A Small Town,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23AUG12,KXTOPSONG,2023-08-12,2023-08-03,Last Night by Morgan Wallen,Last Night,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23AUG19,KXTOPSONG,2023-08-19,2023-08-10,Last Night by Morgan Wallen,Last Night,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23AUG26,KXTOPSONG,2023-08-26,2023-08-17,Rich Men North of Richmond by Oliver Anthony,Rich Men North Of Richmond,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23SEP2,KXTOPSONG,2023-09-02,2023-08-24,Rich Men North of Richmond by Oliver Anthony,Rich Men North Of Richmond,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23SEP9,KXTOPSONG,2023-09-09,2023-08-31,I Remember Everything by Zach Bryan,I Remember Everything,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23SEP16,KXTOPSONG,2023-09-16,2023-09-07,Paint the Town Red by Doja Cat,Paint The Town Red,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23SEP23,KXTOPSONG,2023-09-23,2023-09-14,Vampire by Olivia Rodrigo,Vampire,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23SEP30,KXTOPSONG,2023-09-30,2023-09-21,Slime You Out by Drake,Slime You Out,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23OCT07,KXTOPSONG,2023-10-07,2023-09-28,Paint the Town Red by Doja Cat,Paint The Town Red,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23OCT21,KXTOPSONG,2023-10-21,2023-10-12,First Person Shooter by Drake,First Person Shooter,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23OCT28,KXTOPSONG,2023-10-28,2023-10-19,Cruel Summer by Taylor Swift,Cruel Summer,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23NOV04,KXTOPSONG,2023-11-04,2023-10-26,Cruel Summer by Taylor Swift,Cruel Summer,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23NOV11,KXTOPSONG,2023-11-11,2023-11-02,Is It Over Now? (Taylor's Version) by Taylor Swift,Is It Over Now? (Taylor's Version) [From The Vault],match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23NOV18,KXTOPSONG,2023-11-18,2023-11-09,Cruel Summer by Taylor Swift,Cruel Summer,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23NOV25,KXTOPSONG,2023-11-25,2023-11-16,Cruel Summer by Taylor Swift,Cruel Summer,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23DEC02,KXTOPSONG,2023-12-02,2023-11-23,Lovin on Me by Jack Harlow,Lovin On Me,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23DEC09,KXTOPSONG,2023-12-09,2023-11-30,Rockin' Around The Christmas Tree,Rockin' Around The Christmas Tree,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23DEC16,KXTOPSONG,2023-12-16,2023-12-07,Rockin' Around The Christmas Tree,Rockin' Around The Christmas Tree,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-23DEC23,KXTOPSONG,2023-12-23,2023-12-14,All I Want For Christmas Is You,All I Want For Christmas Is You,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-23DEC30,KXTOPSONG,2023-12-30,2023-12-21,All I Want for Christmas is You,All I Want For Christmas Is You,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JAN06,KXTOPSONG,2024-01-06,2023-12-28,Rockin' Around The Christmas Tree,Rockin' Around The Christmas Tree,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JAN13,KXTOPSONG,2024-01-13,2024-01-04,Lovin On Me,Lovin On Me,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JAN20,KXTOPSONG,2024-01-20,2024-01-11,Lovin On Me,Lovin On Me,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JAN27,KXTOPSONG,2024-01-27,2024-01-18,"yes, and?","Yes, And?",match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24FEB03,KXTOPSONG,2024-02-03,2024-01-25,Lovin on Me,Lovin On Me,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24FEB10,KXTOPSONG,2024-02-10,2024-02-01,Hiss,Hiss,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24FEB17,KXTOPSONG,2024-02-17,2024-02-08,Lovin On Me,Lovin On Me,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24FEB24,KXTOPSONG,2024-02-24,2024-02-15,Lovin On Me,Lovin On Me,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAR02,KXTOPSONG,2024-03-02,2024-02-22,Texas Hold 'Em,Texas Hold 'Em,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAR09,KXTOPSONG,2024-03-09,2024-02-29,Texas Hold 'Em,Texas Hold 'Em,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAR16,KXTOPSONG,2024-03-16,2024-03-07,Carnival,Carnival,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAR23,KXTOPSONG,2024-03-23,2024-03-14,We Can't Be Friends,We Can't Be Friends (Wait For Your Love),match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAR30,KXTOPSONG,2024-03-30,2024-03-21,Lose Control,Lose Control,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24APR06,KXTOPSONG,2024-04-06,2024-03-28,Like That,Like That,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24APR13,KXTOPSONG,2024-04-13,2024-04-04,Like That,Like That,match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24APR20,KXTOPSONG,2024-04-20,2024-04-11,Like That,Like That,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24APR27,KXTOPSONG,2024-04-27,2024-04-18,Too Sweet,Too Sweet,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAY04,KXTOPSONG,2024-05-04,2024-04-25,Fortnight,Fortnight,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAY11,KXTOPSONG,2024-05-11,2024-05-02,Fortnight,Fortnight,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAY18,KXTOPSONG,2024-05-18,2024-05-09,Not Like Us,Not Like Us,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24MAY25,KXTOPSONG,2024-05-25,2024-05-16,I Had Some Help,I Had Some Help,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUN01,KXTOPSONG,2024-06-01,2024-05-23,I Had Some Help,I Had Some Help,match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUN08,KXTOPSONG,2024-06-08,2024-05-30,I Had Some Help,I Had Some Help,match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUN15,KXTOPSONG,2024-06-15,2024-06-06,I Had Some Help,I Had Some Help,match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUN22,KXTOPSONG,2024-06-22,2024-06-13,I Had Some Help,I Had Some Help,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUN29,KXTOPSONG,2024-06-29,2024-06-20,Please Please Please,Please Please Please,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUL06,KXTOPSONG,2024-07-06,2024-06-27,I Had Some Help,I Had Some Help,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUL13,KXTOPSONG,2024-07-13,2024-07-04,A Bar Song (Tipsy),A Bar Song (Tipsy),match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUL20,KXTOPSONG,2024-07-20,2024-07-11,Not Like Us,Not Like Us,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+TOPSONG-24JUL27,KXTOPSONG,2024-07-27,2024-07-18,A Bar Song (Tipsy),A Bar Song (Tipsy),match,mismatch,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24AUG03,KXTOPSONG,2024-08-03,2024-07-25,A Bar Song (Tipsy),A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24AUG10,KXTOPSONG,2024-08-10,2024-08-01,A Bar Song (Tipsy),A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24AUG17,KXTOPSONG,2024-08-17,2024-08-08,A Bar Song (Tipsy),A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24AUG24,KXTOPSONG,2024-08-24,2024-08-15,A Bar Song (Tipsy),A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24AUG31,KXTOPSONG,2024-08-31,2024-08-22,A Bar Song (Tipsy),A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24SEP07,KXTOPSONG,2024-09-07,2024-08-29,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24SEP14,KXTOPSONG,2024-09-14,2024-09-05,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24SEP21,KXTOPSONG,2024-09-21,2024-09-12,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24SEP28,KXTOPSONG,2024-09-28,2024-09-19,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24OCT05,KXTOPSONG,2024-10-05,2024-09-26,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24OCT12,KXTOPSONG,2024-10-12,2024-10-03,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24OCT19,KXTOPSONG,2024-10-19,2024-10-10,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+TOPSONG-24OCT26,KXTOPSONG,2024-10-26,2024-10-17,A Bar Song,A Bar Song (Tipsy),match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24NOV02,KXTOPSONG,2024-11-02,2024-10-24,Love Somebody,Love Somebody,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24NOV09,KXTOPSONG,2024-11-09,2024-10-31,A Bar Song,A Bar Song (Tipsy),match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24NOV16,KXTOPSONG,2024-11-16,2024-11-07,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24NOV23,KXTOPSONG,2024-11-23,2024-11-14,A Bar Song,A Bar Song (Tipsy),match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24NOV30,KXTOPSONG,2024-11-30,2024-11-21,A Bar Song,A Bar Song (Tipsy),match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24DEC07,KXTOPSONG,2024-12-07,2024-11-28,squabble up,Squabble Up,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24DEC14,KXTOPSONG,2024-12-14,2024-12-05,All I Want for Christmas Is You,All I Want For Christmas Is You,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24DEC21,KXTOPSONG,2024-12-21,2024-12-12,All I Want for Christmas Is You,All I Want For Christmas Is You,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-24DEC28,KXTOPSONG,2024-12-28,2024-12-19,All I Want for Christmas Is You,All I Want For Christmas Is You,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JAN04,KXTOPSONG,2025-01-04,2024-12-26,All I Want for Christmas Is You,All I Want For Christmas Is You,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JAN11,KXTOPSONG,2025-01-11,2025-01-02,Die With A Smile,Die With A Smile,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JAN18,KXTOPSONG,2025-01-18,2025-01-09,Die With a Smile,Die With A Smile,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JAN25,KXTOPSONG,2025-01-25,2025-01-16,Die With a Smile,Die With A Smile,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25FEB01,KXTOPSONG,2025-02-01,2025-01-23,Die With A Smile,Die With A Smile,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25FEB08,KXTOPSONG,2025-02-08,2025-01-30,,4X4,no_listed_winner,no_listed_winner,no_listed_winner,billboard:chart_saturday_minus_9,no_listed_winner
+KXTOPSONG-25FEB15,KXTOPSONG,2025-02-15,2025-02-06,Die With A Smile,Die With A Smile,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25FEB22,KXTOPSONG,2025-02-22,2025-02-13,Not Like Us,Not Like Us,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAR01,KXTOPSONG,2025-03-01,2025-02-20,luther,Luther,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAR08,KXTOPSONG,2025-03-08,2025-02-27,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAR15,KXTOPSONG,2025-03-15,2025-03-06,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAR22,KXTOPSONG,2025-03-22,2025-03-13,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAR29,KXTOPSONG,2025-03-29,2025-03-20,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25APR05,KXTOPSONG,2025-04-05,2025-03-27,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25APR12,KXTOPSONG,2025-04-12,2025-04-03,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25APR19,KXTOPSONG,2025-04-19,2025-04-10,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25APR26,KXTOPSONG,2025-04-26,2025-04-17,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAY03,KXTOPSONG,2025-05-03,2025-04-24,Luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAY10,KXTOPSONG,2025-05-10,2025-05-01,Luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAY17,KXTOPSONG,2025-05-17,2025-05-08,luther,Luther,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAY24,KXTOPSONG,2025-05-24,2025-05-15,Luther,Luther,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25MAY31,KXTOPSONG,2025-05-31,2025-05-22,What I Want (feat. Tate McRae),What I Want,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUN07,KXTOPSONG,2025-06-07,2025-05-29,Ordinary,Ordinary,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUN14,KXTOPSONG,2025-06-14,2025-06-05,Ordinary,Ordinary,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUN21,KXTOPSONG,2025-06-21,2025-06-12,Manchild,Manchild,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUN28,KXTOPSONG,2025-06-28,2025-06-19,Ordinary,Ordinary,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUL05,KXTOPSONG,2025-07-05,2025-06-26,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUL12,KXTOPSONG,2025-07-12,2025-07-03,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUL19,KXTOPSONG,2025-07-19,2025-07-10,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25JUL26,KXTOPSONG,2025-07-26,2025-07-17,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25AUG02,KXTOPSONG,2025-08-02,2025-07-24,Ordinary,Ordinary,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25AUG09,KXTOPSONG,2025-08-09,2025-07-31,Ordinary,Ordinary,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25AUG16,KXTOPSONG,2025-08-16,2025-08-07,Golden,Golden,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25AUG23,KXTOPSONG,2025-08-23,2025-08-14,Ordinary,Ordinary,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25AUG30,KXTOPSONG,2025-08-30,2025-08-21,Golden,Golden,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25SEP06,KXTOPSONG,2025-09-06,2025-08-28,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25SEP13,KXTOPSONG,2025-09-13,2025-09-04,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25SEP20,KXTOPSONG,2025-09-20,2025-09-11,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25SEP27,KXTOPSONG,2025-09-27,2025-09-18,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25OCT04,KXTOPSONG,2025-10-04,2025-09-25,Golden,Golden,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25OCT11,KXTOPSONG,2025-10-11,2025-10-02,Golden,Golden,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25OCT18,KXTOPSONG,2025-10-18,2025-10-09,The Fate of Ophelia,The Fate Of Ophelia,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25OCT25,KXTOPSONG,2025-10-25,2025-10-16,The Fate of Ophelia,The Fate Of Ophelia,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25NOV01,KXTOPSONG,2025-11-01,2025-10-23,The Fate Of Ophelia,The Fate Of Ophelia,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25NOV08,KXTOPSONG,2025-11-08,2025-10-30,The Fate Of Ophelia,The Fate Of Ophelia,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25NOV15,KXTOPSONG,2025-11-15,2025-11-06,The Fate Of Ophelia,The Fate Of Ophelia,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25NOV22,KXTOPSONG,2025-11-22,2025-11-13,The Fate Of Ophelia,The Fate Of Ophelia,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25NOV29,KXTOPSONG,2025-11-29,2025-11-20,The Fate Of Ophelia,The Fate Of Ophelia,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25DEC06,KXTOPSONG,2025-12-06,2025-11-27,The Fate Of Ophelia,The Fate Of Ophelia,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25DEC13,KXTOPSONG,2025-12-13,2025-12-04,All I Want For Christmas Is You,All I Want For Christmas Is You,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25DEC20,KXTOPSONG,2025-12-20,2025-12-11,All I Want For Christmas Is You,All I Want For Christmas Is You,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-25DEC27,KXTOPSONG,2025-12-27,2025-12-18,All I Want For Christmas Is You,All I Want For Christmas Is You,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JAN03,KXTOPSONG,2026-01-03,2025-12-25,All I Want For Christmas Is You,All I Want For Christmas Is You,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JAN10,KXTOPSONG,2026-01-10,2026-01-01,The Fate Of Ophelia,The Fate Of Ophelia,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JAN17,KXTOPSONG,2026-01-17,2026-01-08,The Fate Of Ophelia,The Fate Of Ophelia,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JAN24,KXTOPSONG,2026-01-24,2026-01-15,I Just Might,I Just Might,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JAN31,KXTOPSONG,2026-01-31,2026-01-22,I Just Might,I Just Might,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG,KXTOPSONG,2026-02-07,2026-01-29,Aperture,Aperture,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26FEB14,KXTOPSONG,2026-02-14,2026-02-05,Choosin' Texas,Choosin' Texas,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26FEB21,KXTOPSONG,2026-02-21,2026-02-12,DtMF,DTMF,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26FEB28,KXTOPSONG,2026-02-28,2026-02-19,Opalite,Opalite,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAR07,KXTOPSONG,2026-03-07,2026-02-26,Choosin' Texas,Choosin' Texas,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAR14,KXTOPSONG,2026-03-14,2026-03-05,I Just Might,I Just Might,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAR21,KXTOPSONG,2026-03-21,2026-03-12,Choosin' Texas,Choosin' Texas,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAR28,KXTOPSONG,2026-03-28,2026-03-19,Choosin' Texas,Choosin' Texas,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26APR04,KXTOPSONG,2026-04-04,2026-03-26,SWIM,Swim,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26APR11,KXTOPSONG,2026-04-11,2026-04-02,Choosin' Texas,Choosin' Texas,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26APR18,KXTOPSONG,2026-04-18,2026-04-09,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26APR25,KXTOPSONG,2026-04-25,2026-04-16,Choosin' Texas,Choosin' Texas,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAY02,KXTOPSONG,2026-05-02,2026-04-23,drop dead,Drop Dead,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAY09,KXTOPSONG,2026-05-09,2026-04-30,Choosin' Texas,Choosin' Texas,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAY16,KXTOPSONG,2026-05-16,2026-05-07,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAY23,KXTOPSONG,2026-05-23,2026-05-14,Choosin' Texas,Choosin' Texas,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26MAY30,KXTOPSONG,2026-05-30,2026-05-21,Janice STFU,Janice STFU,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUN06,KXTOPSONG,2026-06-06,2026-05-28,Janice STFU,Janice STFU,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUN13,KXTOPSONG,2026-06-13,2026-06-04,hate that i made you love me,Hate That I Made You Love Me,match,mismatch,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUN20,KXTOPSONG,2026-06-20,2026-06-11,"I Knew It, I Knew You","I Knew It, I Knew You",match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUN27,KXTOPSONG,2026-06-27,2026-06-18,"I Knew It, I Knew You","I Knew It, I Knew You",match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUL04,KXTOPSONG,2026-07-04,2026-06-25,Choosin' Texas,Choosin' Texas,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUL11,KXTOPSONG,2026-07-11,2026-07-02,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUL18,KXTOPSONG,2026-07-18,2026-07-09,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26JUL25,KXTOPSONG,2026-07-25,2026-07-16,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26AUG01,KXTOPSONG,2026-08-01,2026-07-23,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26AUG08,KXTOPSONG,2026-08-08,2026-07-30,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26AUG15,KXTOPSONG,2026-08-15,2026-08-06,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26AUG22,KXTOPSONG,2026-08-22,2026-08-13,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26AUG29,KXTOPSONG,2026-08-29,2026-08-20,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26SEP05,KXTOPSONG,2026-09-05,2026-08-27,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26SEP12,KXTOPSONG,2026-09-12,2026-09-03,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26SEP19,KXTOPSONG,2026-09-19,2026-09-10,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26SEP26,KXTOPSONG,2026-09-26,2026-09-17,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26OCT03,KXTOPSONG,2026-10-03,2026-09-24,Choosin' Texas,Choosin' Texas,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26OCT10,KXTOPSONG,2026-10-10,2026-10-01,Patient Zero,Patient Zero,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26OCT10B,KXTOPSONG,2026-10-10,2026-10-01,Taylor Swift,Patient Zero,mismatch,mismatch,mismatch,billboard:chart_saturday_minus_9,variant_question
+KXTOPSONG-26OCT17,KXTOPSONG,2026-10-17,2026-10-08,Patient Zero,Patient Zero,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26OCT24,KXTOPSONG,2026-10-24,2026-10-15,Patient Zero,Patient Zero,match,match,mismatch,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26OCT31,KXTOPSONG,2026-10-31,2026-10-22,Choosin' Texas,Choosin' Texas,match,mismatch,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26NOV07,KXTOPSONG,2026-11-07,2026-10-29,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26NOV14,KXTOPSONG,2026-11-14,2026-11-05,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26NOV21,KXTOPSONG,2026-11-21,2026-11-12,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26NOV28,KXTOPSONG,2026-11-28,2026-11-19,Choosin' Texas,Choosin' Texas,match,match,match,billboard:chart_saturday_minus_9,ok
+KXTOPSONG-26DEC05,KXTOPSONG,2026-12-05,2026-11-26,Choosin' Texas,Choosin' Texas,match,match,no_truth,billboard:chart_saturday_minus_9,ok
